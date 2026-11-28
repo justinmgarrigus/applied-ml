@@ -1,12 +1,65 @@
-# Ising optimizer comparison: SPRING, VMC-SGD, Adam, RMSProp, SA
+# Ising optimizer comparison: SPRING, SGD, momentum, Adam, RMSProp, SA
 
-Small matched experiment: periodic transverse-field Ising ring, `N=6`, `J=h=1`,
-RBM with 12 hidden units. ED energy is used for evaluation only. Gradient methods
-use 250 updates with 128 IID Born draws each. SA uses exact full-basis energy and
-10,000 proposals (the best budget in the [SA results](../../../SA/Ising/results/README.md)),
-so its work per run is not matched to the sampled methods.
+Headline result: **stage 3** (equal tuning budget). Stages 1 and 2 are kept below as history.
+Setup: periodic transverse-field Ising ring, `N=6`, `J=h=1`, RBM with 12 hidden units.
+ED energy is evaluation only. Sampled methods use 250 updates x 128 IID Born draws;
+SA uses 10,000 exact-energy proposals (roughly equal wall time, not equal work).
 
-## Protocol (every tuning trial is recorded)
+## Stage 3 protocol (`fair_comparison.py`)
+
+- 40 random-search trials per method, same tuning seeds 101-105, continuous log-uniform
+  learning rate (method-specific range), update-norm cap from {0.03, 0.1, 0.3, 1, none}
+  for every gradient method.
+- Method-specific knobs: momentum m {0.5,0.8,0.9,0.95,0.99}; Adam b2 {0.9,0.99,0.999};
+  RMSProp decay {0.9,0.99,0.999}; SPRING damping 1e-5..1e-1 and mu {0.5,0.9,0.99};
+  SA T0, Tf, proposal scale schedule.
+- Selection by the **worst** tuning-seed error, not the mean.
+- Final runs: selected config on disjoint seeds 7-16 (10 seeds).
+- Every trial is recorded: [stage3_tune_results.json](stage3_tune_results.json) (1,200 runs),
+  [stage3_selected.json](stage3_selected.json), [stage3_final_results.json](stage3_final_results.json),
+  per-run metrics in `stage3_final/`.
+
+| Method | Selected configuration |
+|---|---|
+| SPRING | lr 0.034, cap 0.1, damping 4.6e-4, mu 0.9 |
+| SGD | lr 0.10, cap 1 |
+| Momentum | lr 0.053, no cap, m 0.9 |
+| Adam | lr 0.069, cap 0.1, b2 0.999 |
+| RMSProp | lr 0.0030, cap 0.1, decay 0.9 |
+| SA | T 1.0e-3 to 1.5e-5, proposal scale 0.049 to 0.011 |
+
+## Stage 3 results (seeds 7-16, final E-E0 in J)
+
+| Method | Mean | Median | Min - max | Fidelity (mean) |
+|---|---:|---:|---|---:|
+| SPRING | 1.8e-07 | 2.9e-08 | 9.9e-12 - 9.0e-07 | 1.000000 |
+| Adam | 4.2e-04 | 2.9e-04 | 1.8e-04 - 1.5e-03 | 0.99989 |
+| SA (best visited) | 4.4e-04 | 4.8e-04 | 3.5e-04 - 8.7e-04 | 0.99995 |
+| SGD | 6.6e-04 | 5.8e-04 | 3.5e-04 - 1.2e-03 | 0.99988 |
+| RMSProp | 1.8e-03 | 1.6e-03 | 6.9e-04 - 4.8e-03 | 0.99944 |
+| Momentum | 1.3e-01 | 3.2e-04 | 2.1e-04 - 1.3 | 0.9618 |
+
+**Momentum caveat.** The selected config (lr 0.053, no cap) was best on the 5 tuning seeds
+(worst 5.5e-04) but diverged on one of the 10 evaluation seeds (seed 15, error 1.26). The other nine
+seeds range from 2.1e-04 to 3.8e-04, comparable to Adam. The mean
+is dominated by that one run, so judge it by the median. This is the same
+failure mode as Adam's uncapped config in stage 2: without a cap, large-step
+configs can look best on few seeds yet be unstable. Results were not re-selected after
+seeing evaluation seeds.
+
+## Limits
+
+Ten evaluation seeds, five tuning seeds, 40 trials per method, one system size and batch
+size, 250 steps (not converged). SA uses exact energies. Wall times (about 1 s) are
+too small to compare. Adam, SA, SGD and momentum (median) overlap in range, so no
+ordering among them is established. Only SPRING's gap is large relative to seed spread.
+RMSProp is the weakest here. Adam b1/eps and RMSProp eps stay at optax defaults.
+
+---
+
+# History: stages 1 and 2
+
+## Protocol
 
 Hyperparameters are chosen on tuning seeds 101-103 by lowest mean final error;
 the chosen configuration is then run on separate seeds 7-11.

@@ -8,6 +8,7 @@ Monte Carlo (VMC) framework; SA currently uses exact full-basis Ising energy.
 |---|---|---|
 | SPRING | Sample-space reconfiguration with remembered directions | [SPRING](SPRING/README.md) |
 | VMC | Ordinary stochastic gradient descent on energy | [VMC](VMC/README.md) |
+| Momentum (Ising only) | SGD with heavy-ball momentum, with update-norm cap | [Momentum](Momentum/README.md) |
 | Adam (Ising only) | Adam on the energy gradient, with update-norm cap | [Adam](Adam/README.md) |
 | RMSProp (Ising only) | RMSProp on the energy gradient, with update-norm cap | [RMSProp](RMSProp/README.md) |
 | MinSR | Memory-free, damped minimum-norm/SR control | [MinSR](MinSR/README.md) |

@@ -153,7 +153,12 @@ def make_rmsprop(learning_rate: float = 0.01, max_norm: float = 0.1, decay: floa
     return optax.chain(optax.rmsprop(learning_rate, decay=decay), optax.clip_by_global_norm(max_norm))
 
 
-FIRST_ORDER = {"sgd": make_sgd, "adam": make_adam, "rmsprop": make_rmsprop}
+def make_momentum(learning_rate: float = 0.01, max_norm: float = 0.1, momentum: float = 0.9):
+    """SGD with heavy-ball momentum on the physical gradient, then an update-norm cap."""
+    return optax.chain(optax.sgd(learning_rate, momentum=momentum), optax.clip_by_global_norm(max_norm))
+
+
+FIRST_ORDER = {"sgd": make_sgd, "adam": make_adam, "rmsprop": make_rmsprop, "momentum": make_momentum}
 
 
 def gradient_diagnostics(params: dict, states: jax.Array, H: jax.Array,
@@ -214,7 +219,8 @@ def run(args: argparse.Namespace) -> dict:
                  if args.optimizer in ("spring", "damped-minsr")
                  else FIRST_ORDER[args.optimizer](args.learning_rate, args.max_norm,
                                                   *{"adam": (args.adam_beta2,),
-                                                    "rmsprop": (args.rmsprop_decay,)}.get(args.optimizer, ())))
+                                                    "rmsprop": (args.rmsprop_decay,),
+                                                    "momentum": (args.momentum,)}.get(args.optimizer, ())))
     optimizer_state = optimizer.init(params)
     key = jax.random.PRNGKey(args.seed + 1)
 
@@ -283,6 +289,7 @@ def run(args: argparse.Namespace) -> dict:
         "optimizer_description": {
             "spring": "JaQMC SPRING, covariance force and previous-direction memory",
             "sgd": "VMC with SGD on the full physical energy gradient and an applied-update norm cap",
+            "momentum": "VMC with heavy-ball SGD momentum (--momentum) on the full physical energy gradient and an applied-update norm cap",
             "adam": "VMC with Adam (b1=0.9, b2=--adam-beta2, default 0.999) on the full physical energy gradient and an applied-update norm cap",
             "rmsprop": "VMC with RMSProp (decay=--rmsprop-decay, default 0.9) on the full physical energy gradient and an applied-update norm cap",
             "damped-minsr": "Damped sample-space SR/MinSR control with mu=0; not eigenvalue-truncated MinSR",
@@ -347,7 +354,7 @@ def run_algorithm(optimizer: str, results_root: Path, argv=None) -> dict:
     """Fixed-algorithm entry point; every default run uses a fresh directory."""
     cli = parser()
     cli.set_defaults(optimizer=optimizer)
-    if optimizer in ("adam", "rmsprop"):
+    if optimizer in ("adam", "rmsprop", "momentum"):
         cli.set_defaults(learning_rate=0.01)  # adaptive step sizes are per-parameter
     if optimizer == "damped-minsr":
         cli.set_defaults(mu=0.0)
@@ -374,11 +381,12 @@ def parser() -> argparse.ArgumentParser:
     cli.add_argument("--damping", type=float, default=0.001)
     cli.add_argument("--mu", type=float, default=0.9)
     cli.add_argument("--max-norm", type=float, default=0.1)
+    cli.add_argument("--momentum", type=float, default=0.9, help="Heavy-ball coefficient; momentum optimizer only")
     cli.add_argument("--adam-beta2", type=float, default=0.999, help="Adam second-moment decay; Adam only")
     cli.add_argument("--rmsprop-decay", type=float, default=0.9, help="RMSProp squared-gradient decay; RMSProp only")
     cli.add_argument("--seed", type=int, default=7)
     cli.add_argument("--log-every", type=int, default=5)
-    cli.add_argument("--optimizer", choices=("spring", "sgd", "adam", "rmsprop", "damped-minsr"), default="spring")
+    cli.add_argument("--optimizer", choices=("spring", "sgd", "momentum", "adam", "rmsprop", "damped-minsr"), default="spring")
     cli.add_argument("--output", default=None)
     return cli
 
