@@ -1,0 +1,6 @@
+source/
+work/
+logs/
+.venv/
+__pycache__/
+pipeline_check/
