@@ -1,0 +1,63 @@
+# MinSR data behind the presentation slides
+
+Everything shown on the two MinSR discussion slides, with the raw results, so other parts of the
+presentation and the report can reuse them. All numbers come from exact evaluation of trained models
+(no exact data enters training).
+
+| File | What it holds |
+|---|---|
+| `ising_summary.csv` | 6-spin Ising, equal-budget comparison: median / mean / best / worst final error over 10 test seeds for every optimizer |
+| `ne8_summary.csv` | Ne = 8 quantum Hall with floor sampling: error at 12k and 102k updates and final fidelity, per seed |
+| `ising_stage3/` | MinSR added to Yiming's stage-3 Ising protocol: script, all 40 tuning trials, selected setting, 10 test runs |
+| `ne8_floor/` | MinSR on Ne = 8 (floor a = 1/3), 4 runs of 102k updates: curves, metrics, final parameters |
+| `slides/` | `make_figures.py` and the two figures used on the slides |
+
+## Ising (slide 1)
+
+Protocol from Yiming-dev `7fb690a` (`benchmarks/ising/optimizer_comparison/fair_comparison.py`), unchanged:
+N = 6 periodic ring, J = h = 1, positive RBM with 12 hidden units (73 parameters), 250 updates of 128 Born samples.
+Each method gets 40 tuning trials on seeds 101-105 (learning rate included), the setting with the lowest
+worst-seed error is kept, and it is run on test seeds 7-16.
+
+MinSR searched exactly SPRING's 40 recorded settings with the memory turned off (mu = 0), so MinSR and SPRING
+differ only in memory. Selected: lr 0.10428, damping 3.46e-5, max_norm 1.0.
+
+| Method | Median error (J) | Worst seed (J) |
+|---|---:|---:|
+| SPRING | 2.9e-8 | 9.0e-7 |
+| MinSR | 2.7e-7 | 2.7e-5 |
+| Adam | 2.9e-4 | 1.5e-3 |
+| SGD | 5.8e-4 | 1.2e-3 |
+
+`ising_stage3/results/yiming_stage3_final_results.json` is a copy of Yiming's final results for the other
+methods (needed by the figure script); the MinSR files are ours. Note: on Ising the network has fewer
+parameters (73) than samples per batch (128), so MinSR gives the same step as SR without a cost advantage there.
+
+## Quantum Hall, Ne = 8 (slide 2)
+
+Same model and sampler as the group's SPRING run `ne8_cartesian_floor_102k`: 8 electrons, flux 21, Lz = 0
+(8,512 configurations), 6-layer 64-wide MLP with Cartesian amplitude (23,042 parameters), floor sampling
+a = 1/3, batch 32, damping 0.01, step cap (max_norm) 0.03, 102,000 updates, initialization seed 7,
+sampling seeds 71 and 137. Code: SPRING branch commit `17622b5` (floor sampling).
+
+| Run folder | Optimizer | lr | Error at 102k (V1) | Fidelity |
+|---|---|---:|---:|---:|
+| `minsr-matched-i7-s71` / `s137` | MinSR (mu = 0), same settings as SPRING | 0.01 | 2.03 / 2.15 | 0.067 / 0.072 |
+| `minsr-stepcap-i7-s71` / `s137` | MinSR (mu = 0), 10x lr | 0.1 | 0.48 / 0.58 | 0.47 / 0.42 |
+| (group SPRING runs) | SPRING (mu = 0.9) | 0.01 | 0.263 / 0.428 | 0.83 / 0.60 |
+
+Per run: `curve.csv` and `metrics.json` (exact energy and fidelity every 250 updates), `endpoint_diagnostics.json`
+(including the L = 0 weight), `input.json`, and `train/` (Monte Carlo log `metrics.csv`, `run_config.json`,
+`training_summary.json`, `trained_parameters.npz`). `analysis/partial_curves.json` has the exact energy every
+1,000 updates for all four runs (used for the slide figure).
+
+The scripts (`harness.py`, `study.py`, `partial_eval.py`, `smoke.py`) are the ones that produced these runs and
+expect a local copy of the SPRING code at `17622b5` in `source/`. To rerun on other GPUs, use the self-contained
+package in `../ne8_floor_compute/` (branch `minsr/ne8-floor-compute`, PR #7), which also adds SPRING runs and
+more seeds.
+
+## Figures
+
+```bash
+cd slides && python make_figures.py   # needs numpy and matplotlib; writes figures/*.png
+```

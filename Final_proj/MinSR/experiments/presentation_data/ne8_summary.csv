@@ -1,0 +1,7 @@
+optimizer,learning_rate,init_seed,sampling_seed,error_V1_at_12k,error_V1_at_102k,fidelity_at_102k,source
+MinSR,0.01,7,71,3.2035,2.0278,0.0674,ne8_floor/runs/minsr-matched-i7-s71
+MinSR,0.01,7,137,3.1803,2.1479,0.0715,ne8_floor/runs/minsr-matched-i7-s137
+MinSR,0.1,7,71,1.3345,0.4815,0.4662,ne8_floor/runs/minsr-stepcap-i7-s71
+MinSR,0.1,7,137,1.1599,0.5819,0.4191,ne8_floor/runs/minsr-stepcap-i7-s137
+SPRING,0.01,(not stated),71,1.0586,0.2628,0.8301,group SPRING runs ne8_cartesian_floor_102k / _comparison_12k (REPORT.md)
+SPRING,0.01,(not stated),137,1.1653,0.4282,0.6023,group SPRING runs ne8_cartesian_floor_102k / _comparison_12k (REPORT.md)

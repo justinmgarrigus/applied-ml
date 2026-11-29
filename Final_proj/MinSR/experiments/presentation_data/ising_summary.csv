@@ -1,0 +1,8 @@
+method,n_test_seeds,median_error_J,mean_error_J,best_error_J,worst_error_J,median_fidelity,source
+SPRING,10,2.8742e-08,1.7725e-07,9.8890e-12,8.9521e-07,1.00000000,Yiming-dev 7fb690a stage3_final_results.json
+MinSR,10,2.7491e-07,3.5080e-06,7.2387e-11,2.6921e-05,0.99999997,ising_stage3/results/minsr_final_results.json
+Adam,10,2.8799e-04,4.1679e-04,1.7534e-04,1.4730e-03,0.99993851,Yiming-dev 7fb690a stage3_final_results.json
+SGD + momentum,10,3.1590e-04,1.2588e-01,2.0668e-04,1.2561e+00,0.99994360,Yiming-dev 7fb690a stage3_final_results.json
+RMSProp,10,1.6078e-03,1.8336e-03,6.8907e-04,4.8299e-03,0.99956410,Yiming-dev 7fb690a stage3_final_results.json
+SGD,10,5.8032e-04,6.5527e-04,3.4759e-04,1.1594e-03,0.99990590,Yiming-dev 7fb690a stage3_final_results.json
+Simulated annealing,10,4.7697e-04,5.2098e-04,3.4931e-04,8.7123e-04,0.99995062,Yiming-dev 7fb690a stage3_final_results.json
