@@ -10,7 +10,8 @@ presentation and the report can reuse them. All numbers come from exact evaluati
 | `ne8_summary.csv` | Ne = 8 quantum Hall with floor sampling: error at 12k and 102k updates and final fidelity, per seed |
 | `ising_stage3/` | MinSR added to Yiming's stage-3 Ising protocol: script, all 40 tuning trials, selected setting, 10 test runs |
 | `ne8_floor/` | MinSR on Ne = 8 (floor a = 1/3), 4 runs of 102k updates: curves, metrics, final parameters |
-| `slides/` | `make_figures.py` and the two figures used on the slides |
+| `ne8_floor/analysis/model_selection.csv` | Choosing a checkpoint by its sampled training energy vs its exact energy (Q&A backup) |
+| `slides/` | `make_figures.py` and the figures used on the slides |
 
 ## Ising (slide 1)
 
@@ -56,7 +57,22 @@ expect a local copy of the SPRING code at `17622b5` in `source/`. To rerun on ot
 package in `../ne8_floor_compute/` (branch `minsr/ne8-floor-compute`, PR #7), which also adds SPRING runs and
 more seeds.
 
+## Sampled vs exact energy (model selection)
+
+`ne8_floor/analysis/model_selection.py` asks whether picking the checkpoint with the lowest sampled energy
+(the 32-sample estimate used during training) picks the best model. Over the 201 checkpoints from 52k to 102k
+updates of each run, it does not: for MinSR lr 0.1, seed 137, the lowest sampled energy is 0.21 V1, but that
+checkpoint's exact energy is 0.60 V1, worse than the best exact checkpoint (0.57 V1). Taking the minimum of noisy
+estimates is biased low; chosen models must be re-evaluated with fresh samples (or exactly, when possible).
+
 ## Figures
+
+| Figure | Used on |
+|---|---|
+| `ising_gain.png` | slide "Why SR-type updates beat SGD and Adam" (left) |
+| `schematic.png` | same slide (right): schematic of gradient steps vs solving least squares, not data |
+| `fqhe_same.png` | slide "On quantum Hall, memory matters" (MinSR and SPRING with identical settings) |
+| `fqhe_curves.png` | backup on the larger-learning-rate check (adds MinSR at lr 0.1) |
 
 ```bash
 cd slides && python make_figures.py   # needs numpy and matplotlib; writes figures/*.png

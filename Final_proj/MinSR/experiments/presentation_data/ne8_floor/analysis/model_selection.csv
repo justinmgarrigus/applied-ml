@@ -1,0 +1,5 @@
+run,checkpoints,lowest_sampled_energy,picked_step,exact_energy_of_pick,best_exact_energy,best_step
+minsr-matched-i7-s137,201,1.5424,84000,2.2576,2.1479,102000
+minsr-matched-i7-s71,201,1.2595,91000,2.1059,2.0278,102000
+minsr-stepcap-i7-s137,201,0.2147,91500,0.5983,0.5747,101250
+minsr-stepcap-i7-s71,201,0.2795,100750,0.4798,0.4656,101500
