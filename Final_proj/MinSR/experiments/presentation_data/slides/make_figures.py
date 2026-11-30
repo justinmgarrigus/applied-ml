@@ -1,7 +1,9 @@
 """Figures on the MinSR slides.
 
-ising_gain.png   slide 13, left       schematic.png    slide 13, right
-fqhe_same.png    slide 14             fqhe_curves.png  backup "Does MinSR just need a larger learning rate?"
+ising_gain.png   "Why SR-type updates beat SGD and Adam", left
+schematic.png    same slide, right (schematic, not data)
+fqhe_same.png    "On quantum Hall, memory matters"
+fqhe_curves.png  backup "Does MinSR just need a larger learning rate?"
 """
 import json
 import statistics as st
@@ -107,70 +109,60 @@ def schematic():
     ang = np.deg2rad(32)
     R = np.array([[np.cos(ang), -np.sin(ang)], [np.sin(ang), np.cos(ang)]])
     H = R @ np.diag([1.0, 14.0]) @ R.T           # one flat and one steep direction, mixed across both weights
-    x_star = np.array([0.0, 0.0])
-    f = lambda p: 0.5 * p @ H @ p
-    fig, ax = plt.subplots(figsize=(3.0, 2.15))
-    gx, gy = np.meshgrid(np.linspace(-3.4, 1.7, 300), np.linspace(-2.0, 1.1, 300))
+    fig, ax = plt.subplots(figsize=(4.0, 2.05))
+    gx, gy = np.meshgrid(np.linspace(-3.8, 2.4, 400), np.linspace(-2.1, 1.3, 300))
     Z = 0.5 * (H[0, 0] * gx**2 + 2 * H[0, 1] * gx * gy + H[1, 1] * gy**2)
     ax.contour(gx, gy, Z, levels=[0.3, 1.2, 3, 6, 11, 18], colors="#C8C2B8", linewidths=0.9)
-    start = np.array([-2.9, 0.35])
-    lr = 0.1
-    path = [start]
+    start = np.array([-2.9, 0.35]); path = [start]
     for _ in range(12):
-        p = path[-1]
-        path.append(p - lr * (H @ p))
+        path.append(path[-1] - 0.1 * (H @ path[-1]))
     path = np.array(path)
     ax.plot(path[:, 0], path[:, 1], color=GRAY_DARK, lw=1.5, marker="o", markersize=3.2, zorder=3)
-    ax.annotate("", xy=x_star + (start - x_star) * 0.05, xytext=start,
+    ax.annotate("", xy=start * 0.05, xytext=start,
                 arrowprops=dict(arrowstyle="-|>", color=MINSR, lw=2.4, mutation_scale=14), zorder=4)
     ax.scatter([0], [0], marker="*", s=150, color=SPRING, zorder=5, edgecolor="white", linewidth=0.6)
     ax.scatter([start[0]], [start[1]], s=30, color=INK, zorder=5)
-    ax.text(start[0] - 0.05, start[1] + 0.22, "start", fontsize=10, color=INK, ha="center")
-    ax.text(0.15, -0.38, "best fit", fontsize=10, color=SPRING, ha="left")
+    ax.text(start[0] - 0.15, start[1], "start", fontsize=10, color=INK, ha="right", va="center")
+    ax.text(0.2, -0.12, "best fit", fontsize=10, color=SPRING, ha="left", va="center")
+    box = dict(boxstyle="square,pad=0.08", facecolor="white", edgecolor="none", alpha=0.85)
+    ax.text(-2.75, 0.5, "MinSR: solve least squares, one step", fontsize=10, color=MINSR, ha="left",
+            va="bottom", fontweight="bold", bbox=box, zorder=6)
+    ax.text(-1.05, -1.62, "SGD: gradient steps,\none learning rate", fontsize=10, color=GRAY_DARK,
+            ha="left", va="center", fontweight="bold", linespacing=1.0, bbox=box, zorder=6)
     ax.set_xticks([]); ax.set_yticks([])
-    ax.set_xlabel("weight 1", fontsize=10); ax.set_ylabel("weight 2", fontsize=10)
+    ax.set_xlabel("weight 1", fontsize=10, labelpad=2); ax.set_ylabel("weight 2", fontsize=10, labelpad=2)
     for sp in ax.spines.values():
         sp.set_visible(False)
-    ax.set_xlim(-3.3, 1.6); ax.set_ylim(-1.95, 1.0)
-    handles = [Line2D([], [], color=GRAY_DARK, lw=1.5, marker="o", markersize=3.2,
-                      label="SGD: gradient steps, one learning rate"),
-               Line2D([], [], color=MINSR, lw=2.4, label="MinSR: solve least squares, one step")]
-    ax.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=1, frameon=False,
-              fontsize=10.5, handlelength=1.6)
+    ax.set_xlim(-3.7, 2.3); ax.set_ylim(-2.0, 1.25)
     fig.savefig(FIG / "schematic.png", bbox_inches="tight", pad_inches=0.04, facecolor="white")
     plt.close(fig)
-    print("loss after 12 gradient steps / start:", f(path[-1]) / f(start))
-
 
 def fqhe_same_settings():
-    """Only the same-settings comparison: MinSR (no memory) vs SPRING (memory)."""
-    curves = json.loads((EXP / "ne8_floor/analysis/partial_curves.json").read_text())
+    """MinSR (no memory) vs SPRING (memory): same code, settings and initial weights, 2 sampling seeds each."""
+    import csv
     fig, ax = plt.subplots(figsize=(5.0, 2.75))
-    finals = []
-    for key, rows in curves.items():
-        if not key.startswith("matched"):
-            continue
-        ax.plot([r["step"] / 1000 for r in rows], [r["energy"] for r in rows], color=MINSR, lw=2.2)
-        finals.append(rows[-1]["energy"])
-    for x, ys in ((12, (1.06, 1.17)), (102, (0.263, 0.428))):
-        ax.scatter([x] * 2, ys, marker="o", s=60, color=SPRING, zorder=5, edgecolor="white", linewidth=1)
-    lo, hi = sorted(finals)
-    ax.text(105, (lo * hi) ** 0.5, f"{lo:.2f}–{hi:.2f}", va="center", fontsize=9.5, color=MINSR, fontweight="bold")
-    ax.text(105, (0.263 * 0.428) ** 0.5, "0.26–0.43", va="center", fontsize=9.5, color=SPRING, fontweight="bold")
-    ax.set_yscale("log"); ax.set_ylim(0.18, 14); ax.set_xlim(0, 124)
+    finals = {}
+    for name, color in (("minsr-matched", MINSR), ("spring", SPRING)):
+        for seed in (71, 137):
+            with open(EXP / f"ne8_floor/runs/{name}-i7-s{seed}/curve.csv") as stream:
+                rows = list(csv.DictReader(stream))
+            y = [float(r["energy"]) for r in rows]
+            ax.plot([int(r["step"]) / 1000 for r in rows], y, color=color, lw=1.8, solid_capstyle="round")
+            finals.setdefault(color, []).append(y[-1])
+    for color, values in finals.items():
+        lo, hi = sorted(values)
+        ax.text(104, (lo * hi) ** 0.5, f"{lo:.2f}–{hi:.2f}", va="center", fontsize=9.5, color=color, fontweight="bold")
+    ax.text(55, 3.35, "MinSR (no memory)", fontsize=10, color=MINSR, fontweight="bold", ha="center")
+    ax.text(33, 0.33, "SPRING (memory)", fontsize=10, color=SPRING, fontweight="bold", ha="center")
+    ax.set_yscale("log"); ax.set_ylim(0.2, 10); ax.set_xlim(0, 122)
     ax.set_yticks([0.2, 0.5, 1, 2, 5]); ax.set_yticklabels(["0.2", "0.5", "1", "2", "5"])
     ax.yaxis.set_minor_formatter(NullFormatter())
     ax.set_xticks([0, 20, 40, 60, 80, 100]); ax.set_xticklabels(["0", "20k", "40k", "60k", "80k", "100k"])
     ax.set_xlabel("Training updates")
     ax.set_ylabel("Energy error (log scale)\nlower is better, 0 = exact", fontsize=10)
     ax.grid(axis="y", color=GRID, lw=0.8); ax.spines[["top", "right"]].set_visible(False)
-    handles = [Line2D([], [], color=MINSR, lw=2.2, label="MinSR: no memory"),
-               Line2D([], [], color=SPRING, marker="o", lw=0, markersize=8, label="SPRING: memory (at 12k and 102k)")]
-    ax.legend(handles=handles, loc="upper right", frameon=True, facecolor="white", edgecolor="none", framealpha=0.95,
-              fontsize=9.5, handlelength=2.2, borderaxespad=0.2, title="same settings, 2 seeds each", title_fontsize=9)
     fig.savefig(FIG / "fqhe_same.png", bbox_inches="tight", pad_inches=0.04, facecolor="white")
     plt.close(fig)
-
 
 if __name__ == "__main__":
     print(ising_gain()); fqhe_curves(); schematic(); fqhe_same_settings()
