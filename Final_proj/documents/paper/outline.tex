@@ -1,0 +1,65 @@
+% User-confirmed scope: both Ising and FQHE, with optimizers as the main
+% comparison. Architectures are a secondary axis of investigation.
+
+\section{Experiments and Results}
+\label{sec:results}
+\draftnote{Reserved for the experimental protocol, training results, and
+figures. Specify the A100 system, software, precision, models, sampling,
+initialization, seed count, tuning budget, and stopping criteria. Compare
+optimizers under matched conditions within each architecture. Report
+energy error, variance, fidelity where exact references exist, uncertainty,
+and cost versus both updates and elapsed time. Keep exact evaluation and
+Monte Carlo estimates distinct.}
+% Suggested subsections:
+% 3.1 Experimental Setup and Evaluation
+% 3.2 Ising Optimizer Comparison
+% 3.3 FQHE Optimizer Comparison
+% 3.4 Architecture Dependence and Targeted Ablations
+% Reserve the following figure roles without inventing data:
+% - Optimizer convergence, separately for Ising and FQHE.
+% - Accuracy versus elapsed time, with timing boundaries specified.
+% - Architecture dependence and/or SPRING-memory ablation if supported.
+% Reserve a configuration table and a final-metric/cost table.
+% The user reports separate A100 MLP/Transformer/GNN runs. Do not fill in
+% their hyperparameters or metrics from unrelated local checkpoints.
+% Evaluation references do not enter baseline training or initialization.
+
+\section{Conclusion and Discussion}
+\label{sec:conclusion}
+We have successfully implemented and run the optimization of neural
+quantum states within the variational Monte Carlo framework considered
+in this work. The transverse-field Ising and fractional quantum Hall
+models provide physically distinct settings for a common task: adjusting
+a neural wavefunction to approximate a low-energy quantum state. Our
+formulation connects energy-based parameter updates with stochastic
+reconfiguration methods that fit the state displacement prescribed by
+imaginary-time evolution. This connection provides a shared basis for
+examining how the optimizer and wavefunction representation affect the
+optimization process.
+
+The accuracy and efficiency of these methods depend on finite system
+size, sampling quality, the expressive capacity of the neural
+representation, and the computational budget. Energy error, energy
+variance, and ground-state fidelity where exact references are available
+provide complementary checks of the learned state. Successful execution
+establishes a practical foundation for the study; quantitative conclusions
+about convergence or optimizer advantages require matched comparisons
+across initializations, sampling conditions, and computational budgets.
+A priority for further work is to determine when retaining information
+from previous updates improves optimization across architectures and
+physical systems.
+
+We expect that the framework and optimization ideas developed here can
+be generalized to many other problems in physics and artificial
+intelligence. Other interacting quantum systems, including frustrated
+magnets and lattice fermion models, are natural candidates for extending
+neural variational optimization. More broadly, fitting a desired change
+in a model's output and retaining useful information from earlier
+updates suggest possible applications to scientific machine learning,
+inverse problems, and generative modeling. These extensions would require
+an appropriate objective, model geometry, and sampling procedure for
+each task; the imaginary-time target used here is specific to the
+quantum problem. Our successful optimization runs provide a starting
+point for investigating this broader potential.
+% Add acknowledgments and an impact statement, if required for the final
+% destination, after the main text and before the bibliography.
