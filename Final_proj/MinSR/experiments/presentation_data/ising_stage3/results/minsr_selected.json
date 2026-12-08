@@ -1,0 +1,18 @@
+{
+  "params": {
+    "damping": 3.46e-05,
+    "lr": 0.10428,
+    "max_norm": 1.0,
+    "mu": 0.0
+  },
+  "worst_tuning_error": 1.139084803369883e-06,
+  "mean_tuning_error": 2.7522421870429524e-07,
+  "tuning_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "trials": 40
+}

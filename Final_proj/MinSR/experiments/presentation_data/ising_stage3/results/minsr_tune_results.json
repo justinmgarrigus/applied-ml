@@ -1,0 +1,3002 @@
+[
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02014,
+      "max_norm": 0.03,
+      "damping": 0.0007397,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 2.8789504533222043e-05,
+    "best_error": 2.8789504533222043e-05,
+    "fidelity": 0.9999973770775357,
+    "seconds": 1.1778427730000658
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02014,
+      "max_norm": 0.03,
+      "damping": 0.0007397,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.4758057736006265e-05,
+    "best_error": 3.4758057736006265e-05,
+    "fidelity": 0.999996771858698,
+    "seconds": 1.1676264779998746
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02014,
+      "max_norm": 0.03,
+      "damping": 0.0007397,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 1.5254277369258773e-05,
+    "best_error": 1.5254277369258773e-05,
+    "fidelity": 0.999998632440792,
+    "seconds": 1.154413876000035
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02014,
+      "max_norm": 0.03,
+      "damping": 0.0007397,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.8663267473684186e-05,
+    "best_error": 1.8663267473684186e-05,
+    "fidelity": 0.9999983687284648,
+    "seconds": 1.2098365459996785
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02014,
+      "max_norm": 0.03,
+      "damping": 0.0007397,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.459806850525382e-05,
+    "best_error": 3.459806850525382e-05,
+    "fidelity": 0.9999965894743337,
+    "seconds": 1.298461228999713
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04261,
+      "max_norm": 1.0,
+      "damping": 0.0145236,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 6.0999775663539424e-05,
+    "best_error": 6.0999775663539424e-05,
+    "fidelity": 0.9999942637377685,
+    "seconds": 1.1913533689998985
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04261,
+      "max_norm": 1.0,
+      "damping": 0.0145236,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00011660477916031198,
+    "best_error": 0.00011660477916031198,
+    "fidelity": 0.999986900181706,
+    "seconds": 1.1025676180001938
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04261,
+      "max_norm": 1.0,
+      "damping": 0.0145236,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 6.232024503027844e-05,
+    "best_error": 6.232024503027844e-05,
+    "fidelity": 0.9999934207452191,
+    "seconds": 1.1086232450002171
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04261,
+      "max_norm": 1.0,
+      "damping": 0.0145236,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 6.579492988301183e-05,
+    "best_error": 6.579492988301183e-05,
+    "fidelity": 0.9999930298948734,
+    "seconds": 1.1101229030000468
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04261,
+      "max_norm": 1.0,
+      "damping": 0.0145236,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00010420986937731413,
+    "best_error": 0.00010420986937731413,
+    "fidelity": 0.9999893501199624,
+    "seconds": 1.1003479420000986
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.34499,
+      "max_norm": 1.0,
+      "damping": 0.0040845,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.010866498743620667,
+    "best_error": 0.010866498743620667,
+    "fidelity": 0.9981357252926878,
+    "seconds": 1.1769563910002034
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.34499,
+      "max_norm": 1.0,
+      "damping": 0.0040845,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0027860333360987255,
+    "best_error": 0.0027860333360987255,
+    "fidelity": 0.9995783689043234,
+    "seconds": 0.98758520399997
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.34499,
+      "max_norm": 1.0,
+      "damping": 0.0040845,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.006923990725827167,
+    "best_error": 0.006923990725827167,
+    "fidelity": 0.9987121024482558,
+    "seconds": 1.08337610999979
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.34499,
+      "max_norm": 1.0,
+      "damping": 0.0040845,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 0.008161939777107108,
+    "best_error": 0.008161939777107108,
+    "fidelity": 0.9986126124299465,
+    "seconds": 1.1216104350000933
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.34499,
+      "max_norm": 1.0,
+      "damping": 0.0040845,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.011467167962035063,
+    "best_error": 0.011467167962035063,
+    "fidelity": 0.9979103096909097,
+    "seconds": 1.1116084139998748
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03212,
+      "max_norm": 0.03,
+      "damping": 0.047797,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.00017295234748360144,
+    "best_error": 0.00017295234748360144,
+    "fidelity": 0.9999820344903871,
+    "seconds": 1.1951703200002157
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03212,
+      "max_norm": 0.03,
+      "damping": 0.047797,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0006546458316458725,
+    "best_error": 0.0006546458316458725,
+    "fidelity": 0.9999211984935564,
+    "seconds": 1.0765860639999119
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03212,
+      "max_norm": 0.03,
+      "damping": 0.047797,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.00019919292449888104,
+    "best_error": 0.00019919292449888104,
+    "fidelity": 0.9999790765212098,
+    "seconds": 1.1759851990000243
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03212,
+      "max_norm": 0.03,
+      "damping": 0.047797,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 0.00014024263061518383,
+    "best_error": 0.00014024263061518383,
+    "fidelity": 0.9999847490992602,
+    "seconds": 1.1414247949996934
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03212,
+      "max_norm": 0.03,
+      "damping": 0.047797,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.0002597644185504677,
+    "best_error": 0.0002597644185504677,
+    "fidelity": 0.9999726018759717,
+    "seconds": 1.2076707710002665
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.12032,
+      "max_norm": 1.0,
+      "damping": 0.0011498,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.348340754425692e-05,
+    "best_error": 1.348340754425692e-05,
+    "fidelity": 0.9999982449711236,
+    "seconds": 0.981669786999646
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.12032,
+      "max_norm": 1.0,
+      "damping": 0.0011498,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 2.3534283619675023e-05,
+    "best_error": 2.3534283619675023e-05,
+    "fidelity": 0.9999971041290501,
+    "seconds": 1.1128360059997249
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.12032,
+      "max_norm": 1.0,
+      "damping": 0.0011498,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 2.0116567247541184e-06,
+    "best_error": 2.0116567247541184e-06,
+    "fidelity": 0.9999997829949592,
+    "seconds": 0.9665587239996967
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.12032,
+      "max_norm": 1.0,
+      "damping": 0.0011498,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.0060837407621648e-05,
+    "best_error": 1.0060837407621648e-05,
+    "fidelity": 0.9999985851391247,
+    "seconds": 0.8705458069998713
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.12032,
+      "max_norm": 1.0,
+      "damping": 0.0011498,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 1.865698883740663e-05,
+    "best_error": 1.865698883740663e-05,
+    "fidelity": 0.999997454463243,
+    "seconds": 1.1388794159997815
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.25303,
+      "max_norm": 1.0,
+      "damping": 0.0002266,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.0013624891881844903,
+    "best_error": 0.0013624891881844903,
+    "fidelity": 0.9997304680824497,
+    "seconds": 1.1415112750000844
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.25303,
+      "max_norm": 1.0,
+      "damping": 0.0002266,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0014594020355538362,
+    "best_error": 0.0014594020355538362,
+    "fidelity": 0.999772033479136,
+    "seconds": 0.9459346889998415
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.25303,
+      "max_norm": 1.0,
+      "damping": 0.0002266,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.0017528924189402773,
+    "best_error": 0.0017528924189402773,
+    "fidelity": 0.9996650988305897,
+    "seconds": 0.9745639900002061
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.25303,
+      "max_norm": 1.0,
+      "damping": 0.0002266,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 0.000500852635636484,
+    "best_error": 0.000500852635636484,
+    "fidelity": 0.9999256561033087,
+    "seconds": 0.9439829459997782
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.25303,
+      "max_norm": 1.0,
+      "damping": 0.0002266,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.0022689598347946927,
+    "best_error": 0.0022689598347946927,
+    "fidelity": 0.9996126061274487,
+    "seconds": 1.0163744669998778
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02966,
+      "max_norm": 0.03,
+      "damping": 0.0012684,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 2.9689795875142977e-05,
+    "best_error": 2.9689795875142977e-05,
+    "fidelity": 0.9999972139433234,
+    "seconds": 1.2321626269999797
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02966,
+      "max_norm": 0.03,
+      "damping": 0.0012684,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.6142804426653186e-05,
+    "best_error": 3.6142804426653186e-05,
+    "fidelity": 0.9999966352425271,
+    "seconds": 1.0509048959997926
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02966,
+      "max_norm": 0.03,
+      "damping": 0.0012684,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 1.4602702111510268e-05,
+    "best_error": 1.4602702111510268e-05,
+    "fidelity": 0.9999986550063693,
+    "seconds": 1.0198948060001385
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02966,
+      "max_norm": 0.03,
+      "damping": 0.0012684,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.6943669074009904e-05,
+    "best_error": 1.6943669074009904e-05,
+    "fidelity": 0.9999985082526109,
+    "seconds": 0.910438172999875
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02966,
+      "max_norm": 0.03,
+      "damping": 0.0012684,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 4.083238014818136e-05,
+    "best_error": 4.083238014818136e-05,
+    "fidelity": 0.9999958962266152,
+    "seconds": 0.9674643519997517
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05396,
+      "max_norm": 0.1,
+      "damping": 1.13e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 3.4242092903369326e-06,
+    "best_error": 3.4242092903369326e-06,
+    "fidelity": 0.9999995435295678,
+    "seconds": 0.9640468140000849
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05396,
+      "max_norm": 0.1,
+      "damping": 1.13e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 4.229941401590054e-07,
+    "best_error": 4.229941401590054e-07,
+    "fidelity": 0.9999999507157787,
+    "seconds": 0.8759997910001402
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05396,
+      "max_norm": 0.1,
+      "damping": 1.13e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 9.022823190818485e-07,
+    "best_error": 9.022823190818485e-07,
+    "fidelity": 0.9999999038332944,
+    "seconds": 1.1377414540002064
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05396,
+      "max_norm": 0.1,
+      "damping": 1.13e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.7900467730314062e-06,
+    "best_error": 1.7900467730314062e-06,
+    "fidelity": 0.9999997756314972,
+    "seconds": 1.0615540610001517
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05396,
+      "max_norm": 0.1,
+      "damping": 1.13e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 1.5959871646487045e-08,
+    "best_error": 1.5959871646487045e-08,
+    "fidelity": 0.9999999980833325,
+    "seconds": 0.9001007570000183
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05763,
+      "max_norm": 1000.0,
+      "damping": 6.05e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 3.1849810815387514e-06,
+    "best_error": 3.1849810815387514e-06,
+    "fidelity": 0.9999995622845138,
+    "seconds": 1.037091923999924
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05763,
+      "max_norm": 1000.0,
+      "damping": 6.05e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 1.3128371669779426e-06,
+    "best_error": 1.3128371669779426e-06,
+    "fidelity": 0.9999998371866596,
+    "seconds": 0.7141292010001052
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05763,
+      "max_norm": 1000.0,
+      "damping": 6.05e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 2.1290565133114114e-07,
+    "best_error": 2.1290565133114114e-07,
+    "fidelity": 0.9999999755141161,
+    "seconds": 1.2540927889999693
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05763,
+      "max_norm": 1000.0,
+      "damping": 6.05e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.5585993988764812e-05,
+    "best_error": 1.5585993988764812e-05,
+    "fidelity": 0.9999978608847939,
+    "seconds": 1.0280070329999944
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05763,
+      "max_norm": 1000.0,
+      "damping": 6.05e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 2.9521859623571345e-08,
+    "best_error": 2.9521859623571345e-08,
+    "fidelity": 0.9999999958270145,
+    "seconds": 1.0102573699996356
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10248,
+      "max_norm": 0.1,
+      "damping": 0.0001585,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 5.277859150609743e-06,
+    "best_error": 5.277859150609743e-06,
+    "fidelity": 0.9999991885297913,
+    "seconds": 0.9947105300002477
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10248,
+      "max_norm": 0.1,
+      "damping": 0.0001585,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 2.948191113461007e-07,
+    "best_error": 2.948191113461007e-07,
+    "fidelity": 0.9999999641542613,
+    "seconds": 1.0095033620000322
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10248,
+      "max_norm": 0.1,
+      "damping": 0.0001585,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 6.187188184014758e-08,
+    "best_error": 6.187188184014758e-08,
+    "fidelity": 0.999999992899685,
+    "seconds": 0.9014110830003119
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10248,
+      "max_norm": 0.1,
+      "damping": 0.0001585,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 2.6240707443392353e-05,
+    "best_error": 2.6240707443392353e-05,
+    "fidelity": 0.9999961128373483,
+    "seconds": 0.9365924300000188
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10248,
+      "max_norm": 0.1,
+      "damping": 0.0001585,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 2.7491342535768126e-09,
+    "best_error": 2.7491342535768126e-09,
+    "fidelity": 0.9999999995950415,
+    "seconds": 1.0225694559999283
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02269,
+      "max_norm": 1000.0,
+      "damping": 0.0154828,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 9.978930734177993e-05,
+    "best_error": 9.978930734177993e-05,
+    "fidelity": 0.9999901067073057,
+    "seconds": 0.8934636600001795
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02269,
+      "max_norm": 1000.0,
+      "damping": 0.0154828,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0002383534006105137,
+    "best_error": 0.0002383534006105137,
+    "fidelity": 0.9999726478756312,
+    "seconds": 1.0089029519999713
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02269,
+      "max_norm": 1000.0,
+      "damping": 0.0154828,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.00010158431527607092,
+    "best_error": 0.00010158431527607092,
+    "fidelity": 0.9999894377375841,
+    "seconds": 0.8799242659997617
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02269,
+      "max_norm": 1000.0,
+      "damping": 0.0154828,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 9.835021710458136e-05,
+    "best_error": 9.835021710458136e-05,
+    "fidelity": 0.9999895404559268,
+    "seconds": 0.9736073939998278
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02269,
+      "max_norm": 1000.0,
+      "damping": 0.0154828,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00017106113719833616,
+    "best_error": 0.00017106113719833616,
+    "fidelity": 0.9999825530270027,
+    "seconds": 0.9470775730001151
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10734,
+      "max_norm": 0.1,
+      "damping": 0.0612744,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 8.613948309754704e-05,
+    "best_error": 8.613948309754704e-05,
+    "fidelity": 0.9999909102030373,
+    "seconds": 1.3118584920002831
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10734,
+      "max_norm": 0.1,
+      "damping": 0.0612744,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00017096161708707314,
+    "best_error": 0.00017096161708707314,
+    "fidelity": 0.9999813414844027,
+    "seconds": 1.2244931120003457
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10734,
+      "max_norm": 0.1,
+      "damping": 0.0612744,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 8.911720178872429e-05,
+    "best_error": 8.911720178872429e-05,
+    "fidelity": 0.9999898950017415,
+    "seconds": 0.8706274920000396
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10734,
+      "max_norm": 0.1,
+      "damping": 0.0612744,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 8.872259785963621e-05,
+    "best_error": 8.872259785963621e-05,
+    "fidelity": 0.999989737400938,
+    "seconds": 0.9321697860000313
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10734,
+      "max_norm": 0.1,
+      "damping": 0.0612744,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00014422573699768293,
+    "best_error": 0.00014422573699768293,
+    "fidelity": 0.999983642794664,
+    "seconds": 0.9505121809997945
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.09061,
+      "max_norm": 0.3,
+      "damping": 0.0399759,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 7.07217313893338e-05,
+    "best_error": 7.07217313893338e-05,
+    "fidelity": 0.9999927542425266,
+    "seconds": 0.9396488229999704
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.09061,
+      "max_norm": 0.3,
+      "damping": 0.0399759,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00013614214278589998,
+    "best_error": 0.00013614214278589998,
+    "fidelity": 0.9999850832127447,
+    "seconds": 1.0628229260000808
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.09061,
+      "max_norm": 0.3,
+      "damping": 0.0399759,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 7.465796706274119e-05,
+    "best_error": 7.465796706274119e-05,
+    "fidelity": 0.999991711930435,
+    "seconds": 0.9688740740002686
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.09061,
+      "max_norm": 0.3,
+      "damping": 0.0399759,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 8.020473659353655e-05,
+    "best_error": 8.020473659353655e-05,
+    "fidelity": 0.9999908351058789,
+    "seconds": 1.02640156499956
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.09061,
+      "max_norm": 0.3,
+      "damping": 0.0399759,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00012085712033105267,
+    "best_error": 0.00012085712033105267,
+    "fidelity": 0.99998658207413,
+    "seconds": 0.9404049400000076
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03488,
+      "max_norm": 0.3,
+      "damping": 0.00018,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.149914185027967e-05,
+    "best_error": 1.149914185027967e-05,
+    "fidelity": 0.9999987344502949,
+    "seconds": 1.1284672480001063
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03488,
+      "max_norm": 0.3,
+      "damping": 0.00018,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 1.915379406369766e-05,
+    "best_error": 1.915379406369766e-05,
+    "fidelity": 0.9999980584231499,
+    "seconds": 1.0142856870002106
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03488,
+      "max_norm": 0.3,
+      "damping": 0.00018,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 4.3806904992393925e-06,
+    "best_error": 4.3806904992393925e-06,
+    "fidelity": 0.9999995656261392,
+    "seconds": 1.037167655000303
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03488,
+      "max_norm": 0.3,
+      "damping": 0.00018,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.8259719973379163e-05,
+    "best_error": 1.8259719973379163e-05,
+    "fidelity": 0.9999981315372649,
+    "seconds": 1.1083785600003466
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03488,
+      "max_norm": 0.3,
+      "damping": 0.00018,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.3121596079155324e-06,
+    "best_error": 3.3121596079155324e-06,
+    "fidelity": 0.9999996215923752,
+    "seconds": 0.9027298510000037
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02782,
+      "max_norm": 0.03,
+      "damping": 8.16e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 6.100998072078312e-06,
+    "best_error": 6.100998072078312e-06,
+    "fidelity": 0.9999993020520491,
+    "seconds": 0.8922040730003573
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02782,
+      "max_norm": 0.03,
+      "damping": 8.16e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 1.2439444190270876e-05,
+    "best_error": 1.2439444190270876e-05,
+    "fidelity": 0.9999987470403161,
+    "seconds": 0.8218102559999352
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02782,
+      "max_norm": 0.03,
+      "damping": 8.16e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 5.128275070376276e-06,
+    "best_error": 5.128275070376276e-06,
+    "fidelity": 0.9999994921395406,
+    "seconds": 0.8858989099999235
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02782,
+      "max_norm": 0.03,
+      "damping": 8.16e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 2.1612992742170434e-05,
+    "best_error": 2.1612992742170434e-05,
+    "fidelity": 0.9999977630322598,
+    "seconds": 1.0690811569998004
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.02782,
+      "max_norm": 0.03,
+      "damping": 8.16e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.5560448941041045e-06,
+    "best_error": 3.5560448941041045e-06,
+    "fidelity": 0.9999996125266029,
+    "seconds": 1.120572858000287
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06883,
+      "max_norm": 0.3,
+      "damping": 5.7e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.705342997482262e-06,
+    "best_error": 1.705342997482262e-06,
+    "fidelity": 0.9999997443014185,
+    "seconds": 1.0108906830000706
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06883,
+      "max_norm": 0.3,
+      "damping": 5.7e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 4.444513308499154e-07,
+    "best_error": 4.444513308499154e-07,
+    "fidelity": 0.9999999437709216,
+    "seconds": 0.9928977670001586
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06883,
+      "max_norm": 0.3,
+      "damping": 5.7e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 1.6341817410392423e-07,
+    "best_error": 1.6341817410392423e-07,
+    "fidelity": 0.9999999824315596,
+    "seconds": 0.9031971690001228
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06883,
+      "max_norm": 0.3,
+      "damping": 5.7e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.5198171500863111e-05,
+    "best_error": 1.5198171500863111e-05,
+    "fidelity": 0.9999977587193627,
+    "seconds": 0.8480029750003268
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06883,
+      "max_norm": 0.3,
+      "damping": 5.7e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 5.411896708551467e-09,
+    "best_error": 5.411896708551467e-09,
+    "fidelity": 0.9999999992346522,
+    "seconds": 0.9570262140000523
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.17473,
+      "max_norm": 1000.0,
+      "damping": 0.0030621,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.546192133350388e-05,
+    "best_error": 1.546192133350388e-05,
+    "fidelity": 0.9999978674102342,
+    "seconds": 1.027374147000046
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.17473,
+      "max_norm": 1000.0,
+      "damping": 0.0030621,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 4.0609086029874675e-05,
+    "best_error": 4.0609086029874675e-05,
+    "fidelity": 0.9999948626506359,
+    "seconds": 0.9923746310000752
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.17473,
+      "max_norm": 1000.0,
+      "damping": 0.0030621,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 4.140455156509404e-06,
+    "best_error": 4.140455156509404e-06,
+    "fidelity": 0.9999995687921727,
+    "seconds": 1.0511427830001594
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.17473,
+      "max_norm": 1000.0,
+      "damping": 0.0030621,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 5.095721819614596e-06,
+    "best_error": 5.095721819614596e-06,
+    "fidelity": 0.9999994230989696,
+    "seconds": 1.0938723399999617
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.17473,
+      "max_norm": 1000.0,
+      "damping": 0.0030621,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 2.726167045175032e-05,
+    "best_error": 2.726167045175032e-05,
+    "fidelity": 0.9999961926361214,
+    "seconds": 0.8411258209998778
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04288,
+      "max_norm": 0.1,
+      "damping": 0.0009535,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 2.479175017633395e-05,
+    "best_error": 2.479175017633395e-05,
+    "fidelity": 0.99999747158501,
+    "seconds": 0.9136346000000231
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04288,
+      "max_norm": 0.1,
+      "damping": 0.0009535,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.1288179276778294e-05,
+    "best_error": 3.1288179276778294e-05,
+    "fidelity": 0.9999970260330053,
+    "seconds": 1.0050466319999032
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04288,
+      "max_norm": 0.1,
+      "damping": 0.0009535,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 8.324191883346543e-06,
+    "best_error": 8.324191883346543e-06,
+    "fidelity": 0.999999211884898,
+    "seconds": 1.0369528639998862
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04288,
+      "max_norm": 0.1,
+      "damping": 0.0009535,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.3454810743773749e-05,
+    "best_error": 1.3454810743773749e-05,
+    "fidelity": 0.9999987721983349,
+    "seconds": 1.0701105500002086
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.04288,
+      "max_norm": 0.1,
+      "damping": 0.0009535,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 2.6356083203893377e-05,
+    "best_error": 2.6356083203893377e-05,
+    "fidelity": 0.9999970723386221,
+    "seconds": 0.9939203519998046
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06287,
+      "max_norm": 0.03,
+      "damping": 0.0020357,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 2.910429776026291e-05,
+    "best_error": 2.910429776026291e-05,
+    "fidelity": 0.999996934929749,
+    "seconds": 1.0710653070000262
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06287,
+      "max_norm": 0.03,
+      "damping": 0.0020357,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.31766587882143e-05,
+    "best_error": 3.31766587882143e-05,
+    "fidelity": 0.9999967703711564,
+    "seconds": 0.8500607850000961
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06287,
+      "max_norm": 0.03,
+      "damping": 0.0020357,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 1.0282332388200643e-05,
+    "best_error": 1.0282332388200643e-05,
+    "fidelity": 0.9999990164996588,
+    "seconds": 0.9341616080000676
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06287,
+      "max_norm": 0.03,
+      "damping": 0.0020357,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.486037386388972e-05,
+    "best_error": 1.486037386388972e-05,
+    "fidelity": 0.9999986115422811,
+    "seconds": 0.9618242279998412
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.06287,
+      "max_norm": 0.03,
+      "damping": 0.0020357,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.834831839100161e-05,
+    "best_error": 3.834831839100161e-05,
+    "fidelity": 0.9999956588085569,
+    "seconds": 1.2358826370000315
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05096,
+      "max_norm": 1.0,
+      "damping": 0.0150011,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 5.574789755158349e-05,
+    "best_error": 5.574789755158349e-05,
+    "fidelity": 0.9999947329700333,
+    "seconds": 1.0455058269999427
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05096,
+      "max_norm": 1.0,
+      "damping": 0.0150011,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00010250221240237778,
+    "best_error": 0.00010250221240237778,
+    "fidelity": 0.9999884648070689,
+    "seconds": 1.05669838599988
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05096,
+      "max_norm": 1.0,
+      "damping": 0.0150011,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 5.513515679211878e-05,
+    "best_error": 5.513515679211878e-05,
+    "fidelity": 0.9999941915834568,
+    "seconds": 0.8036476770002992
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05096,
+      "max_norm": 1.0,
+      "damping": 0.0150011,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 5.9742644658911104e-05,
+    "best_error": 5.9742644658911104e-05,
+    "fidelity": 0.9999936270856306,
+    "seconds": 0.8377570759998889
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.05096,
+      "max_norm": 1.0,
+      "damping": 0.0150011,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 9.431622739164425e-05,
+    "best_error": 9.431622739164425e-05,
+    "fidelity": 0.9999902770942412,
+    "seconds": 1.018607344999964
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.07628,
+      "max_norm": 1.0,
+      "damping": 0.0009996,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.885264962453448e-05,
+    "best_error": 1.885264962453448e-05,
+    "fidelity": 0.9999978673966564,
+    "seconds": 0.9793158679999578
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.07628,
+      "max_norm": 1.0,
+      "damping": 0.0009996,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 2.9069481080057358e-05,
+    "best_error": 2.9069481080057358e-05,
+    "fidelity": 0.9999968928302179,
+    "seconds": 1.1759505529998933
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.07628,
+      "max_norm": 1.0,
+      "damping": 0.0009996,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 4.53226229346626e-06,
+    "best_error": 4.53226229346626e-06,
+    "fidelity": 0.999999535099852,
+    "seconds": 0.8890958059996592
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.07628,
+      "max_norm": 1.0,
+      "damping": 0.0009996,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 9.870159931146816e-06,
+    "best_error": 9.870159931146816e-06,
+    "fidelity": 0.999998956537334,
+    "seconds": 0.9122710490000827
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.07628,
+      "max_norm": 1.0,
+      "damping": 0.0009996,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 1.8137569790965813e-05,
+    "best_error": 1.8137569790965813e-05,
+    "fidelity": 0.9999976874781633,
+    "seconds": 1.0737893340001392
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01441,
+      "max_norm": 0.03,
+      "damping": 0.0909797,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.0005233733491492032,
+    "best_error": 0.0005233733491492032,
+    "fidelity": 0.9999341360762399,
+    "seconds": 0.966174172999672
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01441,
+      "max_norm": 0.03,
+      "damping": 0.0909797,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0016371967634043472,
+    "best_error": 0.0016371967634043472,
+    "fidelity": 0.9997978603787853,
+    "seconds": 1.0033403249999537
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01441,
+      "max_norm": 0.03,
+      "damping": 0.0909797,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.0010209043761619796,
+    "best_error": 0.0010209043761619796,
+    "fidelity": 0.9998756161070741,
+    "seconds": 1.0157308349998857
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01441,
+      "max_norm": 0.03,
+      "damping": 0.0909797,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 0.0005491032524433948,
+    "best_error": 0.0005491032524433948,
+    "fidelity": 0.9999181658779103,
+    "seconds": 1.1580634269998882
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01441,
+      "max_norm": 0.03,
+      "damping": 0.0909797,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.0005252327949811786,
+    "best_error": 0.0005252327949811786,
+    "fidelity": 0.9999397755718046,
+    "seconds": 0.8950329700001021
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01258,
+      "max_norm": 0.1,
+      "damping": 0.0083226,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.0001221193741640647,
+    "best_error": 0.0001221193741640647,
+    "fidelity": 0.9999843979299883,
+    "seconds": 1.0537437969996972
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01258,
+      "max_norm": 0.1,
+      "damping": 0.0083226,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0002605316591681728,
+    "best_error": 0.0002605316591681728,
+    "fidelity": 0.9999647890525823,
+    "seconds": 0.991497678000087
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01258,
+      "max_norm": 0.1,
+      "damping": 0.0083226,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.00010504534580135783,
+    "best_error": 0.00010504534580135783,
+    "fidelity": 0.9999885438870371,
+    "seconds": 1.0481789620002928
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01258,
+      "max_norm": 0.1,
+      "damping": 0.0083226,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 0.00011570401053706547,
+    "best_error": 0.00011570401053706547,
+    "fidelity": 0.9999820335576681,
+    "seconds": 0.9690250649996415
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01258,
+      "max_norm": 0.1,
+      "damping": 0.0083226,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00020378261687703514,
+    "best_error": 0.00020378261687703514,
+    "fidelity": 0.9999744724272752,
+    "seconds": 0.9555797789998906
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03419,
+      "max_norm": 0.1,
+      "damping": 0.0004637,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 2.089481458966702e-05,
+    "best_error": 2.089481458966702e-05,
+    "fidelity": 0.9999978464096357,
+    "seconds": 0.9819937849997586
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03419,
+      "max_norm": 0.1,
+      "damping": 0.0004637,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 2.8037137369096854e-05,
+    "best_error": 2.8037137369096854e-05,
+    "fidelity": 0.9999973041171026,
+    "seconds": 0.8672928030000548
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03419,
+      "max_norm": 0.1,
+      "damping": 0.0004637,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 7.5473040643814215e-06,
+    "best_error": 7.5473040643814215e-06,
+    "fidelity": 0.9999992872507388,
+    "seconds": 0.8839049060002253
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03419,
+      "max_norm": 0.1,
+      "damping": 0.0004637,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.56642303865695e-05,
+    "best_error": 1.56642303865695e-05,
+    "fidelity": 0.9999985307683877,
+    "seconds": 0.9873423170001843
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03419,
+      "max_norm": 0.1,
+      "damping": 0.0004637,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 1.4170865370033425e-05,
+    "best_error": 1.4170865370033425e-05,
+    "fidelity": 0.9999984490463342,
+    "seconds": 1.2555527479999
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.20671,
+      "max_norm": 0.3,
+      "damping": 0.0357752,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 6.522306511325127e-05,
+    "best_error": 6.522306511325127e-05,
+    "fidelity": 0.9999918038585472,
+    "seconds": 1.065848212000219
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.20671,
+      "max_norm": 0.3,
+      "damping": 0.0357752,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 8.392361008535687e-05,
+    "best_error": 8.392361008535687e-05,
+    "fidelity": 0.9999895268537671,
+    "seconds": 0.9454997919997368
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.20671,
+      "max_norm": 0.3,
+      "damping": 0.0357752,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 2.970166766047555e-05,
+    "best_error": 2.970166766047555e-05,
+    "fidelity": 0.9999967135004404,
+    "seconds": 0.8678472320002584
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.20671,
+      "max_norm": 0.3,
+      "damping": 0.0357752,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 5.24815092308728e-05,
+    "best_error": 5.24815092308728e-05,
+    "fidelity": 0.9999929505828571,
+    "seconds": 0.9705153559998507
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.20671,
+      "max_norm": 0.3,
+      "damping": 0.0357752,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 8.003937777090187e-05,
+    "best_error": 8.003937777090187e-05,
+    "fidelity": 0.9999907922032141,
+    "seconds": 0.950841570999728
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11349,
+      "max_norm": 0.1,
+      "damping": 0.0614113,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 8.38923853336837e-05,
+    "best_error": 8.38923853336837e-05,
+    "fidelity": 0.9999910689678246,
+    "seconds": 0.9898653440000089
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11349,
+      "max_norm": 0.1,
+      "damping": 0.0614113,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00016162860186419437,
+    "best_error": 0.00016162860186419437,
+    "fidelity": 0.9999823159931511,
+    "seconds": 0.8368869909995738
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11349,
+      "max_norm": 0.1,
+      "damping": 0.0614113,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 8.589581044571304e-05,
+    "best_error": 8.589581044571304e-05,
+    "fidelity": 0.9999902208110933,
+    "seconds": 1.2042507770001976
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11349,
+      "max_norm": 0.1,
+      "damping": 0.0614113,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 8.69921317487865e-05,
+    "best_error": 8.69921317487865e-05,
+    "fidelity": 0.9999898336707886,
+    "seconds": 0.9422244219999811
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11349,
+      "max_norm": 0.1,
+      "damping": 0.0614113,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.0001403733568388077,
+    "best_error": 0.0001403733568388077,
+    "fidelity": 0.9999839880624171,
+    "seconds": 1.0237964009997995
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01097,
+      "max_norm": 0.03,
+      "damping": 0.0001338,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 3.400614552262482e-05,
+    "best_error": 3.400614552262482e-05,
+    "fidelity": 0.9999910139793271,
+    "seconds": 0.8988131830001294
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01097,
+      "max_norm": 0.03,
+      "damping": 0.0001338,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.621395461550492e-05,
+    "best_error": 3.621395461550492e-05,
+    "fidelity": 0.9999923906217443,
+    "seconds": 1.0868567349998557
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01097,
+      "max_norm": 0.03,
+      "damping": 0.0001338,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 3.004913384874186e-05,
+    "best_error": 3.004913384874186e-05,
+    "fidelity": 0.9999910948158,
+    "seconds": 0.9260717380002461
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01097,
+      "max_norm": 0.03,
+      "damping": 0.0001338,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 5.031094078500331e-05,
+    "best_error": 5.031094078500331e-05,
+    "fidelity": 0.9999854943661455,
+    "seconds": 1.0084537799998543
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01097,
+      "max_norm": 0.03,
+      "damping": 0.0001338,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.933135674571986e-05,
+    "best_error": 3.933135674571986e-05,
+    "fidelity": 0.9999881815216208,
+    "seconds": 0.8582468879999396
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.13849,
+      "max_norm": 0.03,
+      "damping": 2.35e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 7.759786440963978e-06,
+    "best_error": 7.759786440963978e-06,
+    "fidelity": 0.999998875209026,
+    "seconds": 1.0994732029998886
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.13849,
+      "max_norm": 0.03,
+      "damping": 2.35e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 9.046228699460812e-07,
+    "best_error": 9.046228699460812e-07,
+    "fidelity": 0.9999998881005405,
+    "seconds": 0.9986606150000625
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.13849,
+      "max_norm": 0.03,
+      "damping": 2.35e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 3.8502645782756417e-07,
+    "best_error": 3.8502645782756417e-07,
+    "fidelity": 0.9999999572455565,
+    "seconds": 0.8834757859999627
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.13849,
+      "max_norm": 0.03,
+      "damping": 2.35e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 2.4835314267335207e-06,
+    "best_error": 2.4835314267335207e-06,
+    "fidelity": 0.99999963729577,
+    "seconds": 0.978791493999779
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.13849,
+      "max_norm": 0.03,
+      "damping": 2.35e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 2.116983832678443e-08,
+    "best_error": 2.116983832678443e-08,
+    "fidelity": 0.9999999978514216,
+    "seconds": 1.1186556550001114
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01052,
+      "max_norm": 1000.0,
+      "damping": 0.0009246,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 6.179524719840401e-05,
+    "best_error": 6.179524719840401e-05,
+    "fidelity": 0.9999859865107062,
+    "seconds": 0.9566343510000479
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01052,
+      "max_norm": 1000.0,
+      "damping": 0.0009246,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 6.423123931398322e-05,
+    "best_error": 6.423123931398322e-05,
+    "fidelity": 0.9999873415099844,
+    "seconds": 0.9376124929999605
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01052,
+      "max_norm": 1000.0,
+      "damping": 0.0009246,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 4.4620437327225204e-05,
+    "best_error": 4.4620437327225204e-05,
+    "fidelity": 0.9999887947538157,
+    "seconds": 0.9998602149998987
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01052,
+      "max_norm": 1000.0,
+      "damping": 0.0009246,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 6.109848392998884e-05,
+    "best_error": 6.109848392998884e-05,
+    "fidelity": 0.9999806341411658,
+    "seconds": 1.078368620999754
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01052,
+      "max_norm": 1000.0,
+      "damping": 0.0009246,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 8.099197289990201e-05,
+    "best_error": 8.099197289990201e-05,
+    "fidelity": 0.9999806685877644,
+    "seconds": 0.9300833580000472
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10513,
+      "max_norm": 0.3,
+      "damping": 0.0364617,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 6.30140891670905e-05,
+    "best_error": 6.30140891670905e-05,
+    "fidelity": 0.9999934123688049,
+    "seconds": 1.041864374999932
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10513,
+      "max_norm": 0.3,
+      "damping": 0.0364617,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00011161893460798211,
+    "best_error": 0.00011161893460798211,
+    "fidelity": 0.999987687219371,
+    "seconds": 1.0151805919999788
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10513,
+      "max_norm": 0.3,
+      "damping": 0.0364617,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 6.231083152741235e-05,
+    "best_error": 6.231083152741235e-05,
+    "fidelity": 0.9999930740675789,
+    "seconds": 0.9794697610000185
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10513,
+      "max_norm": 0.3,
+      "damping": 0.0364617,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 7.096296938247093e-05,
+    "best_error": 7.096296938247093e-05,
+    "fidelity": 0.9999916605322758,
+    "seconds": 0.9043083120000119
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10513,
+      "max_norm": 0.3,
+      "damping": 0.0364617,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00010484272580235654,
+    "best_error": 0.00010484272580235654,
+    "fidelity": 0.999988306665343,
+    "seconds": 1.2104109110000536
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.36335,
+      "max_norm": 0.03,
+      "damping": 0.0586791,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.00011471596629064607,
+    "best_error": 0.00011471596629064607,
+    "fidelity": 0.9999834228064398,
+    "seconds": 1.2611066630001915
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.36335,
+      "max_norm": 0.03,
+      "damping": 0.0586791,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.00019675603080315796,
+    "best_error": 0.00019675603080315796,
+    "fidelity": 0.9999689976388414,
+    "seconds": 1.1235754099998303
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.36335,
+      "max_norm": 0.03,
+      "damping": 0.0586791,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 3.34387300595651e-05,
+    "best_error": 3.34387300595651e-05,
+    "fidelity": 0.9999962995012148,
+    "seconds": 1.140685577000113
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.36335,
+      "max_norm": 0.03,
+      "damping": 0.0586791,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 7.212525157296312e-05,
+    "best_error": 7.212525157296312e-05,
+    "fidelity": 0.9999891062304265,
+    "seconds": 0.9815298379999149
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.36335,
+      "max_norm": 0.03,
+      "damping": 0.0586791,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.00011025679079335049,
+    "best_error": 0.00011025679079335049,
+    "fidelity": 0.9999854841317256,
+    "seconds": 0.89745098100002
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.21793,
+      "max_norm": 0.3,
+      "damping": 0.0043494,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 3.812666375324625e-05,
+    "best_error": 3.812666375324625e-05,
+    "fidelity": 0.9999944840252478,
+    "seconds": 0.9849169979997896
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.21793,
+      "max_norm": 0.3,
+      "damping": 0.0043494,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 6.007775274685656e-05,
+    "best_error": 6.007775274685656e-05,
+    "fidelity": 0.9999920058991439,
+    "seconds": 1.1853470410001137
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.21793,
+      "max_norm": 0.3,
+      "damping": 0.0043494,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 3.531035017267925e-06,
+    "best_error": 3.531035017267925e-06,
+    "fidelity": 0.9999996221386187,
+    "seconds": 1.0077347379997263
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.21793,
+      "max_norm": 0.3,
+      "damping": 0.0043494,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.4744246797704363e-05,
+    "best_error": 1.4744246797704363e-05,
+    "fidelity": 0.9999980945414795,
+    "seconds": 1.117820660000234
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.21793,
+      "max_norm": 0.3,
+      "damping": 0.0043494,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 4.10832417578888e-05,
+    "best_error": 4.10832417578888e-05,
+    "fidelity": 0.9999944033008227,
+    "seconds": 0.9376904589998958
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08467,
+      "max_norm": 1.0,
+      "damping": 8.57e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 3.0601843565847275e-06,
+    "best_error": 3.0601843565847275e-06,
+    "fidelity": 0.9999995317986909,
+    "seconds": 1.1329967540000325
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08467,
+      "max_norm": 1.0,
+      "damping": 8.57e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.8500939236740805e-07,
+    "best_error": 3.8500939236740805e-07,
+    "fidelity": 0.9999999518742112,
+    "seconds": 0.8579046970003219
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08467,
+      "max_norm": 1.0,
+      "damping": 8.57e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 1.0620859125509696e-07,
+    "best_error": 1.0620859125509696e-07,
+    "fidelity": 0.9999999889101283,
+    "seconds": 0.9953613399998176
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08467,
+      "max_norm": 1.0,
+      "damping": 8.57e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 9.614114615530411e-07,
+    "best_error": 9.614114615530411e-07,
+    "fidelity": 0.9999998679183667,
+    "seconds": 0.958314454000174
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08467,
+      "max_norm": 1.0,
+      "damping": 8.57e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.798711567526425e-09,
+    "best_error": 3.798711567526425e-09,
+    "fidelity": 0.9999999995197484,
+    "seconds": 0.9205524620001597
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "damping": 3.46e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.3735506509959805e-07,
+    "best_error": 1.3735506509959805e-07,
+    "fidelity": 0.9999999769658848,
+    "seconds": 1.0221805780001887
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "damping": 3.46e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 2.8116293293578565e-08,
+    "best_error": 2.8116293293578565e-08,
+    "fidelity": 0.9999999965433728,
+    "seconds": 0.9370199379995938
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "damping": 3.46e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 7.072208152436588e-08,
+    "best_error": 7.072208152436588e-08,
+    "fidelity": 0.9999999927177627,
+    "seconds": 0.7940344849998837
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "damping": 3.46e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.139084803369883e-06,
+    "best_error": 1.139084803369883e-06,
+    "fidelity": 0.9999998348300317,
+    "seconds": 1.0170449990000634
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "damping": 3.46e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 8.428502340507293e-10,
+    "best_error": 8.428502340507293e-10,
+    "fidelity": 0.9999999999217342,
+    "seconds": 0.9442863549998037
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.1111,
+      "max_norm": 0.03,
+      "damping": 0.0115917,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 4.7668477848539226e-05,
+    "best_error": 4.7668477848539226e-05,
+    "fidelity": 0.9999946634779924,
+    "seconds": 0.9938767560001907
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.1111,
+      "max_norm": 0.03,
+      "damping": 0.0115917,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 6.18643630527771e-05,
+    "best_error": 6.18643630527771e-05,
+    "fidelity": 0.9999931851538882,
+    "seconds": 1.0160990800000036
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.1111,
+      "max_norm": 0.03,
+      "damping": 0.0115917,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 2.195371185642614e-05,
+    "best_error": 2.195371185642614e-05,
+    "fidelity": 0.9999977981571989,
+    "seconds": 0.854854400000022
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.1111,
+      "max_norm": 0.03,
+      "damping": 0.0115917,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 3.53715569669788e-05,
+    "best_error": 3.53715569669788e-05,
+    "fidelity": 0.9999958898987422,
+    "seconds": 0.9263580880001427
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.1111,
+      "max_norm": 0.03,
+      "damping": 0.0115917,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 6.782952651196439e-05,
+    "best_error": 6.782952651196439e-05,
+    "fidelity": 0.9999926259689756,
+    "seconds": 1.05692202299997
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01303,
+      "max_norm": 0.1,
+      "damping": 0.0268111,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 0.000271502928763212,
+    "best_error": 0.000271502928763212,
+    "fidelity": 0.9999632056418434,
+    "seconds": 1.0282712690000153
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01303,
+      "max_norm": 0.1,
+      "damping": 0.0268111,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 0.0009966017495530721,
+    "best_error": 0.0009966017495530721,
+    "fidelity": 0.9998641268561852,
+    "seconds": 0.9433796729999813
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01303,
+      "max_norm": 0.1,
+      "damping": 0.0268111,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 0.00029141570733237643,
+    "best_error": 0.00029141570733237643,
+    "fidelity": 0.9999670894608182,
+    "seconds": 1.0983338259998163
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01303,
+      "max_norm": 0.1,
+      "damping": 0.0268111,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 0.00023502123936758323,
+    "best_error": 0.00023502123936758323,
+    "fidelity": 0.9999611444699821,
+    "seconds": 1.0153415109998605
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.01303,
+      "max_norm": 0.1,
+      "damping": 0.0268111,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 0.0003522763189014455,
+    "best_error": 0.0003522763189014455,
+    "fidelity": 0.999954898990872,
+    "seconds": 1.0447884250002062
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11683,
+      "max_norm": 1000.0,
+      "damping": 0.0041994,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 3.07359377185179e-05,
+    "best_error": 3.07359377185179e-05,
+    "fidelity": 0.9999962416552256,
+    "seconds": 1.0350215009998465
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11683,
+      "max_norm": 1000.0,
+      "damping": 0.0041994,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.459256078031103e-05,
+    "best_error": 3.459256078031103e-05,
+    "fidelity": 0.9999963002634243,
+    "seconds": 1.0741640800001733
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11683,
+      "max_norm": 1000.0,
+      "damping": 0.0041994,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 6.883520362599427e-06,
+    "best_error": 6.883520362599427e-06,
+    "fidelity": 0.999999310484213,
+    "seconds": 0.9974447659997168
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11683,
+      "max_norm": 1000.0,
+      "damping": 0.0041994,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.652034236254707e-05,
+    "best_error": 1.652034236254707e-05,
+    "fidelity": 0.9999981992528553,
+    "seconds": 0.918320150999989
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.11683,
+      "max_norm": 1000.0,
+      "damping": 0.0041994,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 4.151167150467927e-05,
+    "best_error": 4.151167150467927e-05,
+    "fidelity": 0.9999950073630314,
+    "seconds": 0.8488358519998656
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03754,
+      "max_norm": 0.3,
+      "damping": 3.26e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 4.509218565651452e-06,
+    "best_error": 4.509218565651452e-06,
+    "fidelity": 0.999999428727865,
+    "seconds": 0.954784514000039
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03754,
+      "max_norm": 0.3,
+      "damping": 3.26e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 2.8507434652880193e-06,
+    "best_error": 2.8507434652880193e-06,
+    "fidelity": 0.9999996806013578,
+    "seconds": 0.9694346289998066
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03754,
+      "max_norm": 0.3,
+      "damping": 3.26e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 1.6019898314567627e-06,
+    "best_error": 1.6019898314567627e-06,
+    "fidelity": 0.9999998258103642,
+    "seconds": 1.0112415210001018
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03754,
+      "max_norm": 0.3,
+      "damping": 3.26e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 1.0996139156560503e-05,
+    "best_error": 1.0996139156560503e-05,
+    "fidelity": 0.999998688760916,
+    "seconds": 0.910974073000034
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.03754,
+      "max_norm": 0.3,
+      "damping": 3.26e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 3.311302059216814e-07,
+    "best_error": 3.311302059216814e-07,
+    "fidelity": 0.9999999585697039,
+    "seconds": 0.9782123859999956
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.0299,
+      "max_norm": 0.1,
+      "damping": 2.17e-05,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 4.897655048630156e-06,
+    "best_error": 4.897655048630156e-06,
+    "fidelity": 0.9999993803745603,
+    "seconds": 0.8616044569998849
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.0299,
+      "max_norm": 0.1,
+      "damping": 2.17e-05,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 4.915069012234596e-06,
+    "best_error": 4.915069012234596e-06,
+    "fidelity": 0.9999994916720099,
+    "seconds": 0.8902430699999968
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.0299,
+      "max_norm": 0.1,
+      "damping": 2.17e-05,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 3.0002049138388998e-06,
+    "best_error": 3.0002049138388998e-06,
+    "fidelity": 0.9999996867628068,
+    "seconds": 0.9641683590002685
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.0299,
+      "max_norm": 0.1,
+      "damping": 2.17e-05,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 9.281134164318416e-06,
+    "best_error": 9.281134164318416e-06,
+    "fidelity": 0.9999989855037232,
+    "seconds": 0.9313848609999695
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.0299,
+      "max_norm": 0.1,
+      "damping": 2.17e-05,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 5.876656796743873e-07,
+    "best_error": 5.876656796743873e-07,
+    "fidelity": 0.9999999313530573,
+    "seconds": 0.9231153540004016
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08761,
+      "max_norm": 0.3,
+      "damping": 0.0011597,
+      "mu": 0.0
+    },
+    "seed": 101,
+    "phase": "tune",
+    "final_error": 1.959992368050223e-05,
+    "best_error": 1.959992368050223e-05,
+    "fidelity": 0.9999977182286082,
+    "seconds": 0.8893593870002405
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08761,
+      "max_norm": 0.3,
+      "damping": 0.0011597,
+      "mu": 0.0
+    },
+    "seed": 102,
+    "phase": "tune",
+    "final_error": 3.0460524455655502e-05,
+    "best_error": 3.0460524455655502e-05,
+    "fidelity": 0.9999966452074774,
+    "seconds": 1.037212296999769
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08761,
+      "max_norm": 0.3,
+      "damping": 0.0011597,
+      "mu": 0.0
+    },
+    "seed": 103,
+    "phase": "tune",
+    "final_error": 4.287084196974433e-06,
+    "best_error": 4.287084196974433e-06,
+    "fidelity": 0.9999995551621903,
+    "seconds": 0.8435582209999666
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08761,
+      "max_norm": 0.3,
+      "damping": 0.0011597,
+      "mu": 0.0
+    },
+    "seed": 104,
+    "phase": "tune",
+    "final_error": 9.234646229039356e-06,
+    "best_error": 9.234646229039356e-06,
+    "fidelity": 0.9999990231133514,
+    "seconds": 0.9216003440001259
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "lr": 0.08761,
+      "max_norm": 0.3,
+      "damping": 0.0011597,
+      "mu": 0.0
+    },
+    "seed": 105,
+    "phase": "tune",
+    "final_error": 1.833501003822846e-05,
+    "best_error": 1.833501003822846e-05,
+    "fidelity": 0.9999975825714914,
+    "seconds": 0.6194914339998832
+  }
+]

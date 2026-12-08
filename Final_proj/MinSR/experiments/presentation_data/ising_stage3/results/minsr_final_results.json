@@ -1,0 +1,152 @@
+[
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 7,
+    "phase": "final",
+    "final_error": 2.6920863950508078e-05,
+    "best_error": 2.6920863950508078e-05,
+    "fidelity": 0.9999964435640089,
+    "seconds": 1.2721207270001287
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 8,
+    "phase": "final",
+    "final_error": 9.915387622072558e-09,
+    "best_error": 9.915387622072558e-09,
+    "fidelity": 0.9999999988161277,
+    "seconds": 1.234697125999901
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 9,
+    "phase": "final",
+    "final_error": 3.557432801670757e-07,
+    "best_error": 3.557432801670757e-07,
+    "fidelity": 0.9999999544494463,
+    "seconds": 1.3227010850000624
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 10,
+    "phase": "final",
+    "final_error": 2.1996220649356246e-06,
+    "best_error": 2.1996220649356246e-06,
+    "fidelity": 0.999999679339288,
+    "seconds": 1.1934893369998463
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 11,
+    "phase": "final",
+    "final_error": 2.5251596724729097e-07,
+    "best_error": 2.5251596724729097e-07,
+    "fidelity": 0.9999999670921416,
+    "seconds": 1.251117640999837
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 12,
+    "phase": "final",
+    "final_error": 1.2257306725160788e-07,
+    "best_error": 1.2257306725160788e-07,
+    "fidelity": 0.9999999855953428,
+    "seconds": 1.2891650920000757
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 13,
+    "phase": "final",
+    "final_error": 2.972997901196095e-07,
+    "best_error": 2.972997901196095e-07,
+    "fidelity": 0.9999999661068694,
+    "seconds": 0.7882713180001701
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 14,
+    "phase": "final",
+    "final_error": 7.238742938397991e-11,
+    "best_error": 7.238742938397991e-11,
+    "fidelity": 0.9999999999910718,
+    "seconds": 0.8441702790000818
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 15,
+    "phase": "final",
+    "final_error": 4.8561633780863644e-06,
+    "best_error": 4.8561633780863644e-06,
+    "fidelity": 0.9999993986713838,
+    "seconds": 0.8569129610000346
+  },
+  {
+    "method": "damped-minsr",
+    "params": {
+      "damping": 3.46e-05,
+      "lr": 0.10428,
+      "max_norm": 1.0,
+      "mu": 0.0
+    },
+    "seed": 16,
+    "phase": "final",
+    "final_error": 6.515575456944589e-08,
+    "best_error": 6.515575456944589e-08,
+    "fidelity": 0.9999999921052996,
+    "seconds": 0.8388000919999286
+  }
+]

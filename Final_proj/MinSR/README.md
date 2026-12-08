@@ -26,11 +26,17 @@ The resulting real matrix $A$ and residual $b$ enter the damped
 sample-space solve below. MinSR uses the half-gradient force and recomputes
 the direction for each batch. [FQHE parameters](FQHE/training/PARAMETERS.md)
 
+The [paired optimizer experiments](experiments/README.md) report accuracy,
+time to target, and computational cost for MinSR, SPRING, and VMC-SGD.
+The data and figures behind the presentation and the report (MinSR in the
+equal-budget Ising comparison, and MinSR vs SPRING from identical weights on
+Ne = 8 FQHE) are in [presentation_data](experiments/presentation_data/README.md).
+
 ## Imaginary-time evolution and the network tangent space
 
-Let $x$ be a spin or occupation configuration and $\theta\in\mathbb R^P$
+Let $`x`$ be a spin or occupation configuration and $`\theta\in\mathbb R^P`$
 the network parameters. Write the normalized state as
-$|\Psi\rangle=|\psi_\theta\rangle/\|\psi_\theta\|$. The energy and the
+$`|\Psi\rangle=|\psi_\theta\rangle/\|\psi_\theta\|`$. The energy and the
 probability of a configuration are
 
 ```math
@@ -39,8 +45,8 @@ p_\theta(x)=|\Psi(x)|^2,\qquad
 E_{\rm loc}(x)=\frac{(H\psi_\theta)(x)}{\psi_\theta(x)}.
 ```
 
-Expand the evolution operator $e^{-\Delta\tau H}$ and renormalize its output.
-The normalization contributes $+\Delta\tau E|\Psi\rangle$, giving
+Expand the evolution operator $`e^{-\Delta\tau H}`$ and renormalize its output.
+The normalization contributes $`+\Delta\tau E|\Psi\rangle`$, giving
 
 ```math
 \frac{e^{-\Delta\tau H}|\Psi\rangle}
@@ -48,11 +54,11 @@ The normalization contributes $+\Delta\tau E|\Psi\rangle$, giving
 =|\Psi\rangle-\Delta\tau(H-E)|\Psi\rangle+O(\Delta\tau^2).
 ```
 
-The relative amplitude change at configuration $x$ is therefore
-$-\Delta\tau[E_{\rm loc}(x)-E]$ to first order. A parameter step
-$-\Delta\tau\phi$ changes the log wavefunction through the derivatives
-$O_j(x)=\partial_{\theta_j}\log\psi_\theta(x)$. Projecting its tangent
-vectors with $Q=I-|\Psi\rangle\langle\Psi|$ removes the direction that only
+The relative amplitude change at configuration $`x`$ is therefore
+$`-\Delta\tau[E_{\rm loc}(x)-E]`$ to first order. A parameter step
+$`-\Delta\tau\phi`$ changes the log wavefunction through the derivatives
+$`O_j(x)=\partial_{\theta_j}\log\psi_\theta(x)`$. Projecting its tangent
+vectors with $`Q=I-|\Psi\rangle\langle\Psi|`$ removes the direction that only
 changes overall normalization or phase:
 
 ```math
@@ -61,7 +67,7 @@ changes overall normalization or phase:
 ```
 
 Squaring the difference between the two projected state changes and dividing
-by $\Delta\tau^2$ gives an expectation under the Born distribution:
+by $`\Delta\tau^2`$ gives an expectation under the Born distribution:
 
 ```math
 \mathbb E_{p_\theta}\left[
@@ -72,7 +78,7 @@ by $\Delta\tau^2$ gives an expectation under the Born distribution:
 ```
 
 The fit computes a local direction for an energy update. Its target is
-constructed from the current network and $H$. ED supplies a reference for
+constructed from the current network and $`H`$. ED supplies a reference for
 evaluating the trained state. [Shared ED benchmarks](../benchmarks/README.md)
 
 ## From configurations to the linear system
@@ -92,13 +98,13 @@ b=\frac{1}{\sqrt B}
 \begin{pmatrix}\operatorname{Re}e\\\operatorname{Im}e\end{pmatrix}.
 ```
 
-For real $\phi$, this stacking preserves the sum of squared complex
-residual magnitudes. With $S=A^\top A$ and $f=A^\top b$,
-$S=\operatorname{Re}(M^\dagger M)/B$ is the sampled metric and
-$f=\operatorname{Re}(M^\dagger e)/B$ is the covariance force.
+For real $`\phi`$, this stacking preserves the sum of squared complex
+residual magnitudes. With $`S=A^\top A`$ and $`f=A^\top b`$,
+$`S=\operatorname{Re}(M^\dagger M)/B`$ is the sampled metric and
+$`f=\operatorname{Re}(M^\dagger e)/B`$ is the covariance force.
 Differentiating the normalized energy gives
-$\partial_{\theta_j}E=2\operatorname{Re}\langle Q\partial_{\theta_j}\Psi|(H-E)|\Psi\rangle$.
-Thus the sampled physical gradient is $2f$. The SR equation uses $f$
+$`\partial_{\theta_j}E=2\operatorname{Re}\langle Q\partial_{\theta_j}\Psi|(H-E)|\Psi\rangle`$.
+Thus the sampled physical gradient is $`2f`$. The SR equation uses $`f`$
 because it fits the imaginary-time state change directly.
 
 The regularized least-squares problem and its normal equation are
@@ -109,20 +115,20 @@ The regularized least-squares problem and its normal equation are
 (A^\top A+\delta I_P)\phi_\delta=A^\top b.
 ```
 
-Here $\delta>0$ is the `damping` parameter. To solve in sample space,
-use $(A^\top A+\delta I_P)A^\top=A^\top(AA^\top+\delta I_m)$,
-where $m$ is the row count of $A$. Factoring the $m\times m$ system
-and multiplying back by $A^\top$ gives the same direction:
+Here $`\delta>0`$ is the `damping` parameter. To solve in sample space,
+use $`(A^\top A+\delta I_P)A^\top=A^\top(AA^\top+\delta I_m)`$,
+where $`m`$ is the row count of $`A`$. Factoring the $`m\times m`$ system
+and multiplying back by $`A^\top`$ gives the same direction:
 
 ```math
 (AA^\top+\delta I_m)z=b,\qquad \phi_\delta=A^\top z.
 ```
 
-If $A=U\Sigma V^\top$, singular value $\sigma_i>0$ contributes the
-direction $v_i(u_i^\top b)\sigma_i/(\sigma_i^2+\delta)$. The
-zero-damping limit is the Moore–Penrose solution $A^+b$. Among all
+If $`A=U\Sigma V^\top`$, singular value $`\sigma_i>0`$ contributes the
+direction $`v_i(u_i^\top b)\sigma_i/(\sigma_i^2+\delta)`$. The
+zero-damping limit is the Moore–Penrose solution $`A^+b`$. Among all
 vectors minimizing the residual, it has the smallest Euclidean norm because
-its component in $\ker A$ is zero. Positive damping smoothly reduces
+its component in $`\ker A`$ is zero. Positive damping smoothly reduces
 amplification from small singular values. The paper's numerical experiments
 use a spectrally regularized pseudoinverse. Our configurations use
 diagonal damping and a Cholesky solve. [MinSR paper, Methods](https://arxiv.org/pdf/2302.01941)
@@ -143,13 +149,13 @@ diagonal damping and a Cholesky solve. [MinSR paper, Methods](https://arxiv.org/
    result in `prev_delta` so trainers can report its norm.
    [Ising backend](../shared/ising_backend.py) · [FQHE trainer](../shared/fqh_spring/train.py) · [FQHE optimizer](../shared/fqh_spring/optimizer.py)
 4. Apply the capped update
-   $\theta\leftarrow\theta-\alpha\phi_\delta$, where
-   $\alpha=\min(\eta,r/(\|\phi_\delta\|+10^{-8}))$.
-   `learning_rate` sets $\eta$ and `max_norm` sets the parameter-update
-   radius $r$. The next update draws a batch at the new parameters.
+   $`\theta\leftarrow\theta-\alpha\phi_\delta`$, where
+   $`\alpha=\min(\eta,r/(\|\phi_\delta\|+10^{-8}))`$.
+   `learning_rate` sets $`\eta`$ and `max_norm` sets the parameter-update
+   radius $`r`$. The next update draws a batch at the new parameters.
 
-The $z$ equation above derives the direction from $b$. The vendor receives
-$f$ and evaluates the equivalent Woodbury form for the supplied damping
+The $`z`$ equation above derives the direction from $`b`$. The vendor receives
+$`f`$ and evaluates the equivalent Woodbury form for the supplied damping
 values:
 
 ```math
@@ -158,23 +164,23 @@ values:
 ```
 
 Its factorization lifts the constant sample mode in each centered quadrature
-and uses a $10^{-8}$ floor in the reciprocal damping factor. The constant
-modes are orthogonal to $Af$ because the score rows are centered.
+and uses a $`10^{-8}`$ floor in the reciprocal damping factor. The constant
+modes are orthogonal to $`Af`$ because the score rows are centered.
 [Pinned JaQMC implementation](../shared/vendor/jaqmc_spring/src/jaqmc/optimizer/sr/jasr.py)
 
 ## Matrix sizes and comparison
 
-The $m$ rows comprise $B$ real samples for Ising or $2B$ quadrature
-rows for FQHE. Centering gives rank at most $\min(P,B-1)$ or
-$\min(P,2B-2)$, respectively. Repeated configurations can reduce the
+The $`m`$ rows comprise $`B`$ real samples for Ising or $`2B`$ quadrature
+rows for FQHE. Centering gives rank at most $`\min(P,B-1)`$ or
+$`\min(P,2B-2)`$, respectively. Repeated configurations can reduce the
 rank further. Damping makes the Gram system invertible even in those cases.
 
 | Dense calculation | Gram storage | Gram formation | Factorization |
 |---|---:|---:|---:|
-| Parameter space, $A^\top A$ | $O(P^2)$ | $O(mP^2)$ | $O(P^3)$ |
-| Sample space, $AA^\top$ | $O(m^2)$ | $O(m^2P)$ | $O(m^3)$ |
+| Parameter space, $`A^\top A`$ | $`O(P^2)`$ | $`O(mP^2)`$ | $`O(P^3)`$ |
+| Sample space, $`AA^\top`$ | $`O(m^2)`$ | $`O(m^2P)`$ | $`O(m^3)`$ |
 
-The score matrix itself takes $O(mP)$ storage. These costs describe only
+The score matrix itself takes $`O(mP)`$ storage. These costs describe only
 the linear algebra. Sampling, Hamiltonian connections and differentiation
 also contribute to each iteration. The default six-site Ising model has
 73 parameters and 128 sample rows. The Ne4 FQHE check has 22,274 parameters
