@@ -1,0 +1,104 @@
+{
+ "mlp/vmc_sgd": {
+  "size": "S",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.3
+  },
+  "median_energy": 1.571471135162489
+ },
+ "mlp/adam": {
+  "size": "S",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.292344408206414
+ },
+ "mlp/minsr": {
+  "size": "S",
+  "values": {
+   "learning_rate": 1.35,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.2380842382130965
+ },
+ "mlp/spring": {
+  "size": "M",
+  "values": {
+   "learning_rate": 0.45,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.0425083777290163
+ },
+ "transformer/vmc_sgd": {
+  "size": "M",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9215220456066306
+ },
+ "transformer/adam": {
+  "size": "M",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.1239305731556537
+ },
+ "transformer/minsr": {
+  "size": "S",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9579084533805342
+ },
+ "transformer/spring": {
+  "size": "M",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.7307378302164715
+ },
+ "gnn/vmc_sgd": {
+  "size": "S",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.018455892989385
+ },
+ "gnn/adam": {
+  "size": "M",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4404492341934954
+ },
+ "gnn/minsr": {
+  "size": "L",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.3
+  },
+  "median_energy": 4.7974645887493725
+ },
+ "gnn/spring": {
+  "size": "S",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.2349760325012937
+ }
+}

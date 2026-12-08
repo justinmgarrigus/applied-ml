@@ -7,10 +7,15 @@ projection. Both log magnitude and phase are trainable real neural outputs.
 from __future__ import annotations
 import jax
 import jax.numpy as jnp
-from . import base_model, legacy_model, structured_model
+from . import arch_models, base_model, legacy_model, structured_model
+
+STANDALONE = tuple(arch_models.PREFIX)
 
 
 def variant(params):
+    standalone = arch_models.variant(params)
+    if standalone is not None:
+        return standalone
     if any(name.startswith('attn_') for name in params):
         return 'attention'
     if any(name.startswith('dense_') for name in params):
@@ -19,6 +24,8 @@ def variant(params):
 
 
 def log_psi(params, occupation):
+    if variant(params) in STANDALONE:
+        return arch_models.log_psi(params, occupation)
     if variant(params) == 'mlp':
         implementation = base_model if readout_kind(params) == 'final' else legacy_model
         return implementation.log_psi(params, occupation)
@@ -36,10 +43,14 @@ def score_tree(params, occupations):
 
 def readout_kind(params):
     """Parameter names identify the schema without reinterpreting old states."""
+    if arch_models.variant(params) is not None:
+        return 'final'
     return 'final' if 'final_out' in params else 'legacy_additive'
 
 
 def architecture(params):
+    if variant(params) in STANDALONE:
+        return arch_models.architecture(params)
     if variant(params) != 'mlp':
         if readout_kind(params) == 'final':
             raise ValueError('Final-readout MLP cannot contain legacy correction branches')
@@ -58,6 +69,10 @@ def architecture(params):
 
 def initialize(norb, width=64, layers=6, kind='mlp', seed=1729, readout='final'):
     """Fresh final-readout state by default; legacy models require opt-in."""
+    if kind in STANDALONE:
+        if readout != 'final':
+            raise ValueError(f'{kind} models use readout="final"')
+        return arch_models.initialize(norb, width=width, layers=layers, kind=kind, seed=seed)
     if readout == 'final':
         if kind != 'mlp':
             raise ValueError('Final readout requires variant="mlp"; correction branches are legacy models')
@@ -82,6 +97,12 @@ def prepare(params, *, norb, width, layers, kind, seed=1729, readout='final'):
     Existing structured parameters are retained exactly. Changing variant or
     discarding existing layers is rejected instead of silently resetting them.
     """
+    if kind in STANDALONE:
+        params = {name: jnp.asarray(value, dtype=jnp.float64) for name, value in params.items()}
+        info = arch_models.architecture(params)
+        if (info['variant'], info['orbitals'], info['base_width'], info['base_layers']) != (kind, norb, width, layers):
+            raise ValueError('Source architecture does not match the configuration')
+        return params
     if kind not in ('mlp', 'dense', 'attention'):
         raise ValueError('Unknown network variant')
     if any(jnp.asarray(value).dtype.kind != 'f' for value in params.values()):

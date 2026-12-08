@@ -1,0 +1,9 @@
+{
+ "size": "S",
+ "values": {
+  "learning_rate": 0.05,
+  "damping": 0.01,
+  "max_norm": 0.1
+ },
+ "median_energy_100k": 0.8415995790713782
+}

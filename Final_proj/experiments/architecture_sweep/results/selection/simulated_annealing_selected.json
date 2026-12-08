@@ -1,0 +1,42 @@
+{
+ "schedule": {
+  "final_proposal_scale": 0.085396,
+  "final_temperature": 3.511e-05,
+  "proposal_scale": 0.19039,
+  "temperature": 0.080837
+ },
+ "scores": {
+  "{\"final_proposal_scale\": 0.004996, \"final_temperature\": 0.00051932, \"proposal_scale\": 0.22074, \"temperature\": 0.011608}": [
+   5.124693102114848,
+   5.173298463464338
+  ],
+  "{\"final_proposal_scale\": 0.022224, \"final_temperature\": 0.00079595, \"proposal_scale\": 0.03215, \"temperature\": 0.090856}": [
+   7.2654703549914466,
+   6.489770832587418
+  ],
+  "{\"final_proposal_scale\": 0.001068, \"final_temperature\": 6.82e-06, \"proposal_scale\": 0.03767, \"temperature\": 0.022138}": [
+   8.058533996173356,
+   7.954107557532467
+  ],
+  "{\"final_proposal_scale\": 0.085396, \"final_temperature\": 3.511e-05, \"proposal_scale\": 0.19039, \"temperature\": 0.080837}": [
+   4.3383379468814605,
+   4.033683349978322
+  ],
+  "{\"final_proposal_scale\": 0.018165, \"final_temperature\": 4.25e-06, \"proposal_scale\": 0.03236, \"temperature\": 0.020227}": [
+   5.261176417787717,
+   5.232142132961491
+  ],
+  "{\"final_proposal_scale\": 0.000573, \"final_temperature\": 9.762e-05, \"proposal_scale\": 0.05402, \"temperature\": 0.037796}": [
+   8.212711477336894,
+   8.272643339109086
+  ],
+  "{\"final_proposal_scale\": 0.006465, \"final_temperature\": 3.86e-06, \"proposal_scale\": 0.04176, \"temperature\": 0.022035}": [
+   6.135862879366854,
+   6.142648412108237
+  ],
+  "{\"final_proposal_scale\": 0.006743, \"final_temperature\": 2.522e-05, \"proposal_scale\": 0.12242, \"temperature\": 0.003442}": [
+   4.737144534888949,
+   4.8018029601772785
+  ]
+ }
+}

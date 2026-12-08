@@ -1,0 +1,8 @@
+{
+ "size": "L",
+ "values": {
+  "learning_rate": 0.001,
+  "max_norm": 0.03
+ },
+ "median_energy_100k": 0.20095622390184467
+}
