@@ -63,4 +63,10 @@ def make_optimizer(method, *, learning_rate=.01, damping=.01, mu=.9, max_norm=.0
         # theta -= min(learning_rate, max_norm/|d|) d, the same cap rule as SPRING/MinSR
         # and identical to optax.adam(learning_rate) followed by global-norm clipping.
         return optax.scale_by_adam()
-    raise ValueError('Unknown method; implemented: spring, vmc_sgd, minsr, adam')
+    if method == 'momentum':
+        # Heavy-ball direction d_k = g_k + 0.9 d_{k-1}; the trainer applies the shared step cap.
+        return optax.trace(decay=0.9)
+    if method == 'rmsprop':
+        # Gradient divided by its running RMS (decay 0.9); the trainer applies the shared step cap.
+        return optax.scale_by_rms(decay=0.9)
+    raise ValueError('Unknown method; implemented: spring, vmc_sgd, minsr, adam, momentum, rmsprop')

@@ -1,4 +1,4 @@
-"""Standalone transformer/GNN wavefunctions, Adam, and opt-in floor sampling."""
+"""Standalone transformer/GNN wavefunctions, Adam/momentum/RMSProp, and opt-in floor sampling."""
 import json
 
 import jax
@@ -61,6 +61,20 @@ def test_adam_direction_matches_optax_adam():
     assert jnp.allclose(-0.01 * raw['w'], expected['w'])
 
 
+@pytest.mark.parametrize('method,reference', [('momentum', 'sgd_momentum'), ('rmsprop', 'rmsprop')])
+def test_momentum_and_rmsprop_directions_match_optax(method, reference):
+    import optax
+    params = dict(w=jnp.ones(4, dtype=jnp.float64))
+    gradients = [dict(w=jnp.arange(1.0, 5.0)), dict(w=jnp.array([2.0, -1.0, 0.5, 3.0]))]
+    ours = make_optimizer(method)
+    ref = optax.sgd(1.0, momentum=0.9) if reference == 'sgd_momentum' else optax.rmsprop(1.0, decay=0.9)
+    ours_state, ref_state = ours.init(params), ref.init(params)
+    for g in gradients:
+        raw, ours_state = ours.update(g, ours_state, params)
+        expected, ref_state = ref.update(g, ref_state, params)
+        assert jnp.allclose(-raw['w'], expected['w'])
+
+
 def _config(tmp_path, name, **overrides):
     config = dict(method='spring', ne=4, flux=9, amplitude_map='cartesian', sampling_floor=1 / 3,
                   variant='mlp', readout='legacy_additive', width=8, layers=2, steps=3, batch=4,
@@ -84,7 +98,7 @@ def test_floor_validation(tmp_path):
 
 
 @pytest.mark.parametrize('variant,readout', [('mlp', 'legacy_additive'), ('transformer', 'final'), ('gnn', 'final')])
-@pytest.mark.parametrize('method', ['spring', 'minsr', 'vmc_sgd', 'adam'])
+@pytest.mark.parametrize('method', ['spring', 'minsr', 'vmc_sgd', 'adam', 'momentum', 'rmsprop'])
 def test_every_architecture_trains_with_every_optimizer(tmp_path, variant, readout, method):
     from fqh_spring.evaluate import evaluate
     from fqh_spring.references import build_reference

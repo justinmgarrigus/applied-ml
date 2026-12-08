@@ -71,8 +71,8 @@ def load_config(path, overrides=None):
             raise ValueError(f'{name} must be positive and finite')
     if not math.isfinite(config['v3']) or not 0 <= config['mu'] < 1:
         raise ValueError('Require finite v3 and 0 <= mu < 1')
-    if config['method'] not in ('spring', 'vmc_sgd', 'minsr', 'adam'):
-        raise ValueError('Implemented methods are spring, vmc_sgd, minsr, adam')
+    if config['method'] not in ('spring', 'vmc_sgd', 'minsr', 'adam', 'momentum', 'rmsprop'):
+        raise ValueError('Implemented methods are spring, vmc_sgd, minsr, adam, momentum, rmsprop')
     mode, floor = config['amplitude_map'], config['sampling_floor']
     if mode not in ('exponential', 'cartesian'):
         raise ValueError('amplitude_map must be exponential or cartesian')
@@ -180,7 +180,7 @@ def run(config, *, resume=False):
     if not config.get('sampling_floor'):
         config.pop('sampling_floor', None)
     floor = config.get('sampling_floor', 0.)
-    first_order = config['method'] in ('vmc_sgd', 'adam')
+    first_order = config['method'] in ('vmc_sgd', 'adam', 'momentum', 'rmsprop')
     _set_runtime(config)
     import jax
     jax.config.update('jax_enable_x64', True)
@@ -282,7 +282,7 @@ def run(config, *, resume=False):
                              local_energy_variance=jnp.mean(jnp.abs(residual)**2))
         if first_order:
             physical_gradient = jax.tree.map(lambda value: 2.*value, force)
-            if config['method'] == 'adam':
+            if config['method'] in ('adam', 'momentum', 'rmsprop'):
                 raw, state = optimizer.update(physical_gradient, state, params)
                 direction = ravel_pytree(raw)[0]
                 adam_scale = jnp.minimum(eta, radius / (jnp.linalg.norm(direction) + 1e-8))
