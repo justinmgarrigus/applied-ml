@@ -1,0 +1,76 @@
+{
+ "momentum": {
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy_tune": 0.961958361101696,
+  "table": [
+   {
+    "values": {
+     "learning_rate": 0.01,
+     "max_norm": 0.03
+    },
+    "median": 0.961958361101696
+   },
+   {
+    "values": {
+     "learning_rate": 0.01,
+     "max_norm": 0.1
+    },
+    "median": 1.4240642257734266
+   },
+   {
+    "values": {
+     "learning_rate": 0.03,
+     "max_norm": 0.03
+    },
+    "median": 0.9655777633513956
+   },
+   {
+    "values": {
+     "learning_rate": 0.03,
+     "max_norm": 0.1
+    },
+    "median": 1.4117667977468082
+   }
+  ]
+ },
+ "rmsprop": {
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy_tune": 0.8588656601660254,
+  "table": [
+   {
+    "values": {
+     "learning_rate": 0.0003,
+     "max_norm": 0.03
+    },
+    "median": 1.27233585948197
+   },
+   {
+    "values": {
+     "learning_rate": 0.0003,
+     "max_norm": 0.1
+    },
+    "median": 1.6031024050941318
+   },
+   {
+    "values": {
+     "learning_rate": 0.001,
+     "max_norm": 0.03
+    },
+    "median": 1.4014937334491626
+   },
+   {
+    "values": {
+     "learning_rate": 0.001,
+     "max_norm": 0.1
+    },
+    "median": 0.8588656601660254
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "families": {
+  "mlp": {
+   "variant": "mlp",
+   "readout": "legacy_additive",
+   "sizes": {
+    "S": [
+     32,
+     6
+    ],
+    "M": [
+     64,
+     4
+    ],
+    "L": [
+     64,
+     6
+    ]
+   }
+  },
+  "transformer": {
+   "variant": "transformer",
+   "readout": "final",
+   "sizes": {
+    "S": [
+     16,
+     3
+    ],
+    "M": [
+     28,
+     2
+    ],
+    "L": [
+     28,
+     3
+    ]
+   }
+  },
+  "gnn": {
+   "variant": "gnn",
+   "readout": "final",
+   "sizes": {
+    "S": [
+     32,
+     2
+    ],
+    "M": [
+     36,
+     3
+    ],
+    "L": [
+     48,
+     3
+    ]
+   }
+  }
+ },
+ "grids": {
+  "vmc_sgd": {
+   "learning_rate": [
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+   ],
+   "max_norm": [
+    0.03,
+    0.1
+   ]
+  },
+  "adam": {
+   "learning_rate": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03
+   ],
+   "max_norm": [
+    0.03,
+    0.1
+   ]
+  },
+  "minsr": {
+   "learning_rate": [
+    0.01,
+    0.05
+   ],
+   "damping": [
+    0.001,
+    0.01,
+    0.1
+   ],
+   "max_norm": [
+    0.03,
+    0.1
+   ]
+  },
+  "spring": {
+   "learning_rate": [
+    0.01,
+    0.05
+   ],
+   "damping": [
+    0.001,
+    0.01,
+    0.1
+   ],
+   "max_norm": [
+    0.03,
+    0.1
+   ]
+  }
+ },
+ "extend": {
+  "learning_rate": 3.0,
+  "damping": 10.0,
+  "max_norm": 3.0
+ },
+ "tuning_pairs": [
+  [
+   7,
+   71
+  ],
+  [
+   11,
+   111
+  ]
+ ],
+ "production_pairs": [
+  [
+   17,
+   171
+  ],
+  [
+   29,
+   291
+  ],
+  [
+   43,
+   431
+  ],
+  [
+   59,
+   591
+  ],
+  [
+   83,
+   831
+  ]
+ ],
+ "base": {
+  "ne": 8,
+  "flux": 21,
+  "two_lz": 0,
+  "v3": 0.0,
+  "amplitude_map": "cartesian",
+  "sampling_floor": 0.3333333333333333,
+  "batch": 32,
+  "sweeps": 2,
+  "burn_sweeps": 50,
+  "refresh_every": 25,
+  "pair_chunk": 2,
+  "mu": 0.9,
+  "damping": 0.01,
+  "native_threads": 1,
+  "cpus": null,
+  "backend": "auto",
+  "source": null,
+  "max_runtime_seconds": null,
+  "log_every": 250
+ },
+ "budget": {
+  "tune": {
+   "steps": 5000,
+   "every": 1000
+  },
+  "produce": {
+   "steps": 20000,
+   "every": 250
+  }
+ },
+ "selection": "per (family, optimizer): lowest median final exact energy over tuning pairs, across sizes and settings"
+}

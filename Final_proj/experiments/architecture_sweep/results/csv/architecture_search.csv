@@ -1,0 +1,13 @@
+architecture,optimizer,mean_energy_error,std_energy_error,median_energy_error,best_seed_energy_error,worst_seed_energy_error,mean_fidelity,n_seeds,selected_size,parameters,shape,learning_rate,step_cap,damping,memory_mu
+MLP,SGD,0.52743,0.17613,0.516178,0.30531,0.779802,0.54662,10,M,14466,64 wide x 4 layers,0.03,0.1,,
+MLP,Adam,0.21806,0.063421,0.201687,0.145447,0.33644,0.883853,10,L,23042,64 wide x 6 layers,0.001,0.03,,
+MLP,MinSR,0.728505,0.105246,0.741522,0.579781,0.90553,0.292131,10,S,6402,32 wide x 6 layers,0.05,0.03,0.001,
+MLP,SPRING,0.446125,0.117888,0.431004,0.27666,0.665456,0.555747,10,M,14466,64 wide x 4 layers,0.01,0.03,0.001,0.9
+Attention (transformer),SGD,0.986902,0.472444,0.803733,0.539825,2.085,0.323546,10,M,14002,width 28 x 2 blocks,0.01,0.03,,
+Attention (transformer),Adam,1.07691,0.368819,1.00585,0.660746,1.58669,0.20632,10,M,14002,width 28 x 2 blocks,0.0003,0.03,,
+Attention (transformer),MinSR,0.940775,0.0998603,0.950086,0.783528,1.10663,0.354336,10,S,7154,width 16 x 3 blocks,0.05,0.1,0.01,
+Attention (transformer),SPRING,1.35848,0.474404,1.33853,0.702633,2.14667,0.286762,10,M,14002,width 28 x 2 blocks,0.01,0.1,0.1,0.9
+GNN,SGD,3.98193,1.16195,3.66076,2.73857,6.01741,0.00285097,10,M,13718,width 36 x 3 rounds,0.03,0.03,,
+GNN,Adam,0.719253,0.521309,0.658597,0.18192,1.51349,0.486024,10,M,13718,width 36 x 3 rounds,0.01,0.03,,
+GNN,MinSR,1.89202,0.777962,1.64215,1.41675,4.0418,0.172875,10,M,13718,width 36 x 3 rounds,0.05,0.1,0.1,
+GNN,SPRING,0.623482,0.302041,0.575331,0.191578,1.1356,0.621786,10,S,7682,width 32 x 2 rounds,0.05,0.03,0.1,0.9

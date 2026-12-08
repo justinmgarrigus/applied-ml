@@ -1,0 +1,7138 @@
+[
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.008285935205079,
+  "energies": [
+   6.007952717242681,
+   6.008619153167476
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.008285935205077,
+  "energies": [
+   6.00795271724268,
+   6.008619153167475
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.042558972604906,
+  "energies": [
+   6.075904473831791,
+   6.00921347137802
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.026414158454596,
+  "energies": [
+   6.030793161658513,
+   6.02203515525068
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.218472495342654,
+  "energies": [
+   6.0296332439761455,
+   4.407311746709164
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.716441048758428,
+  "energies": [
+   6.016528894640221,
+   3.4163532028766364
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.7053634042356505,
+  "energies": [
+   5.99241009047929,
+   3.41831671799201
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.699617499149092,
+  "energies": [
+   3.38307427795341,
+   6.016160720344773
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.662751287498409,
+  "energies": [
+   5.687641419169012,
+   3.6378611558278062
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.988973254543778,
+  "energies": [
+   5.964469450528022,
+   6.013477058559534
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.140460656647868,
+  "energies": [
+   4.911764201416133,
+   3.3691571118796024
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.980281902683706,
+  "energies": [
+   5.977636349012158,
+   5.982927456355254
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.453764886554033,
+  "energies": [
+   5.473388042823736,
+   5.434141730284331
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.409962561401951,
+  "energies": [
+   5.410984445288257,
+   5.408940677515644
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.902577968223882,
+  "energies": [
+   4.904917373188797,
+   4.900238563258967
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.493997904369741,
+  "energies": [
+   6.178204125330556,
+   6.8097916834089265
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.428088904452336,
+  "energies": [
+   5.449361146056297,
+   5.406816662848374
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.4223381520479315,
+  "energies": [
+   5.4294692785390035,
+   5.4152070255568585
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.350451203337633,
+  "energies": [
+   5.700182076745921,
+   5.0007203299293455
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.89398875620665,
+  "energies": [
+   4.913334726257804,
+   4.874642786155497
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.3",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.3
+  },
+  "median_energy": 4.7974645887493725,
+  "energies": [
+   4.793956011050233,
+   4.800973166448512
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.9",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.9
+  },
+  "median_energy": 5.388690174537837,
+  "energies": [
+   5.881270584393047,
+   4.8961097646826275
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.15_ma0.1",
+  "values": {
+   "learning_rate": 0.15,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.71046812241023,
+  "energies": [
+   4.905876596615527,
+   6.515059648204934
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.449533573341752,
+  "energies": [
+   5.4593729405144735,
+   5.43969420616903
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.4495336901686064,
+  "energies": [
+   5.4593729405144735,
+   5.439694439822739
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.009491374295193,
+  "energies": [
+   4.895073033448853,
+   5.123909715141532
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.51148995047201,
+  "energies": [
+   4.977487538682684,
+   6.045492362261334
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.092965265386317,
+  "energies": [
+   4.3754738668546,
+   3.810456663918033
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.912539522942912,
+  "energies": [
+   4.62671135921577,
+   3.198367686670054
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.021096425713492,
+  "energies": [
+   3.738180095483431,
+   4.304012755943553
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.3778250959417484,
+  "energies": [
+   2.445366092614537,
+   4.31028409926896
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9729585798978153,
+  "energies": [
+   3.2648093512945713,
+   4.681107808501059
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.9660986967536243,
+  "energies": [
+   4.95565351423295,
+   2.9765438792742978
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.5894499027711517,
+  "energies": [
+   2.804099889890742,
+   2.3747999156515616
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.422719825333018,
+  "energies": [
+   2.633291742277306,
+   2.2121479083887303
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.6849269055590295,
+  "energies": [
+   4.691364649268946,
+   4.678489161849113
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.6002388362422195,
+  "energies": [
+   4.527718813078555,
+   4.672758859405883
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.091052583840597,
+  "energies": [
+   3.524257985969687,
+   4.657847181711506
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4550972232081234,
+  "energies": [
+   2.0234559765516043,
+   2.886738469864643
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 7.236297081035987,
+  "energies": [
+   6.163961651452579,
+   8.308632510619397
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 7.207242632873665,
+  "energies": [
+   6.098924993612626,
+   8.315560272134704
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.182731726823997,
+  "energies": [
+   6.248611763384265,
+   6.116851690263729
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.1559111634402,
+  "energies": [
+   6.064902184014065,
+   6.246920142866333
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.062692771149534,
+  "energies": [
+   6.089036506854777,
+   6.036349035444291
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.080001462952229,
+  "energies": [
+   6.130799560260872,
+   6.0292033656435855
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.055388671319056,
+  "energies": [
+   6.05052198353426,
+   6.060255359103853
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.031305140497093,
+  "energies": [
+   6.029115337790665,
+   6.033494943203522
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.0338576320608945,
+  "energies": [
+   6.038590546099442,
+   6.029124718022347
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.056476299447892,
+  "energies": [
+   6.06360748504009,
+   6.049345113855695
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.042528292404349,
+  "energies": [
+   6.062716786508486,
+   6.022339798300211
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.0273967879576045,
+  "energies": [
+   6.035927951944384,
+   6.018865623970825
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.041576776493001,
+  "energies": [
+   6.047779195986314,
+   6.035374356999687
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.041576776492998,
+  "energies": [
+   6.047779195986311,
+   6.035374356999685
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.918111660858592,
+  "energies": [
+   5.823425263285621,
+   6.012798058431564
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.078069682308487,
+  "energies": [
+   6.014152596680923,
+   6.141986767936052
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.017029294556024,
+  "energies": [
+   6.022443842716127,
+   6.011614746395921
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.011724265903078,
+  "energies": [
+   6.0059438405884835,
+   6.017504691217674
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.097084146177663,
+  "energies": [
+   4.526670084581079,
+   3.667498207774246
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.3478245436117335,
+  "energies": [
+   4.703629240137847,
+   1.99201984708562
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.829278674198962,
+  "energies": [
+   3.900605592164431,
+   3.757951756233493
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4404492341934954,
+  "energies": [
+   2.169260620355499,
+   2.7116378480314918
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.3",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.3
+  },
+  "median_energy": 4.980295628793729,
+  "energies": [
+   6.013825476741068,
+   3.9467657808463903
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9171449096084054,
+  "energies": [
+   4.1535024803359235,
+   3.6807873388808874
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.493441281930032,
+  "energies": [
+   2.332134362704953,
+   2.6547482011551113
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.540435877102359,
+  "energies": [
+   5.463554526164987,
+   5.61731722803973
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.699743653250582,
+  "energies": [
+   5.455806260505793,
+   5.943681045995372
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.531947523373028,
+  "energies": [
+   5.786360757431697,
+   5.277534289314359
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.615810256077463,
+  "energies": [
+   4.52743498133464,
+   6.704185530820286
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.629435693750378,
+  "energies": [
+   5.5089198026099115,
+   5.7499515848908445
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.624666582452495,
+  "energies": [
+   5.5069787256014875,
+   5.742354439303503
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.680714270653086,
+  "energies": [
+   5.8649727705416375,
+   5.496455770764533
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.966683925762285,
+  "energies": [
+   6.06525081047286,
+   5.86811704105171
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.570829906843043,
+  "energies": [
+   5.450667153452102,
+   5.690992660233984
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.57082990008842,
+  "energies": [
+   5.4506671534521045,
+   5.690992646724736
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.5363045834791835,
+  "energies": [
+   5.5476633989284005,
+   5.5249457680299665
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.487188569477776,
+  "energies": [
+   5.561795402343862,
+   5.412581736611689
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.722951107725164,
+  "energies": [
+   5.869125823571197,
+   5.5767763918791315
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.452516660704057,
+  "energies": [
+   4.350519709209848,
+   2.554513612198266
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.717705598557007,
+  "energies": [
+   5.692584568761812,
+   5.742826628352201
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.299105196712865,
+  "energies": [
+   2.4487927457073835,
+   2.1494176477183466
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.461743648905918,
+  "energies": [
+   4.135150416639019,
+   4.788336881172816
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.060339577093286,
+  "energies": [
+   5.349801222624644,
+   4.7708779315619285
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.2524291177974805,
+  "energies": [
+   4.197219705926982,
+   2.3076385296679787
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.210971558178881,
+  "energies": [
+   6.130952635486797,
+   2.2909904808709647
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.298618405719559,
+  "energies": [
+   4.270149745519818,
+   4.3270870659193
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.272178656687572,
+  "energies": [
+   4.223908995262278,
+   4.3204483181128674
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9280904678105073,
+  "energies": [
+   5.825712406165577,
+   2.0304685294554377
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.025756288638254,
+  "energies": [
+   2.844684063059017,
+   5.206828514217491
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.189772031064198,
+  "energies": [
+   6.327328753423531,
+   6.052215308704866
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 8.111229217577003,
+  "energies": [
+   7.900360919276372,
+   8.322097515877633
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.052251429092269,
+  "energies": [
+   6.03468084488525,
+   6.06982201329929
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.534621644298511,
+  "energies": [
+   6.816452622246094,
+   6.252790666350928
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.0231381691108155,
+  "energies": [
+   6.028004651685722,
+   6.0182716865359085
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 7.165695357996473,
+  "energies": [
+   8.311267430265213,
+   6.020123285727733
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.025557210064203,
+  "energies": [
+   6.038444414225461,
+   6.012670005902946
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.047789223936919,
+  "energies": [
+   6.028625346239669,
+   6.066953101634168
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.097067015984984,
+  "energies": [
+   6.107446285312204,
+   6.0866877466577645
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.061394436634698,
+  "energies": [
+   6.069679963013559,
+   6.053108910255838
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.050602274739074,
+  "energies": [
+   6.054768618499551,
+   6.046435930978595
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.047208452073865,
+  "energies": [
+   6.049260315673811,
+   6.045156588473919
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.0500982670841,
+  "energies": [
+   6.057318402055987,
+   6.042878132112213
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.0500982670841,
+  "energies": [
+   6.057318402055987,
+   6.042878132112213
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.065396531404032,
+  "energies": [
+   6.057044139813852,
+   6.073748922994212
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.020126958465822,
+  "energies": [
+   6.017873775382391,
+   6.022380141549252
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.0066556782773475,
+  "energies": [
+   6.004396090929385,
+   6.00891526562531
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.992747605685637,
+  "energies": [
+   6.006600307484327,
+   5.978894903886948
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.4525997770741474,
+  "energies": [
+   2.8895265677001984,
+   6.015672986448097
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.010549800473178,
+  "energies": [
+   6.018345117608916,
+   6.002754483337439
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.233359141614288,
+  "energies": [
+   2.4894599744967394,
+   5.977258308731837
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.279610578950175,
+  "energies": [
+   2.528024169916269,
+   6.031196987984081
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.750342609299692,
+  "energies": [
+   3.5234269098649382,
+   5.977258308734447
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.235216323245401,
+  "energies": [
+   2.4444247226036424,
+   6.0260079238871604
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.52321719573078,
+  "energies": [
+   5.454100302450432,
+   5.592334089011127
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.585846171485922,
+  "energies": [
+   5.486686296247932,
+   5.685006046723912
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.57654132064544,
+  "energies": [
+   4.7638711047255935,
+   6.389211536565285
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.518555313104994,
+  "energies": [
+   6.14692209157201,
+   6.890188534637978
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.520103295901075,
+  "energies": [
+   5.459624745259108,
+   5.580581846543042
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.527766514906244,
+  "energies": [
+   5.451884423075684,
+   5.603648606736804
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.667759268045206,
+  "energies": [
+   4.794853080083649,
+   6.540665456006763
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.062442051071303,
+  "energies": [
+   5.830864916565167,
+   6.294019185577439
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.514470294108909,
+  "energies": [
+   5.428025675413562,
+   5.600914912804255
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.514470272444635,
+  "energies": [
+   5.4280256754135605,
+   5.60091486947571
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.022619580581337,
+  "energies": [
+   5.535192234569885,
+   6.51004692659279
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.651242431835808,
+  "energies": [
+   5.0581075433865585,
+   6.244377320285057
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.272967843761161,
+  "energies": [
+   2.8732488728968195,
+   5.672686814625502
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.9238853865296806,
+  "energies": [
+   2.761806984281722,
+   3.0859637887776388
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.932970856082032,
+  "energies": [
+   3.868065743717878,
+   5.997875968446186
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.283189774307091,
+  "energies": [
+   5.572374660462626,
+   2.994004888151555
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.607069938805152,
+  "energies": [
+   4.217219579263968,
+   4.996920298346336
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.472332349821289,
+  "energies": [
+   3.4547555737847406,
+   3.489909125857837
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.289420394689116,
+  "energies": [
+   2.5773573769689655,
+   6.001483412409266
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.8414394642318492,
+  "energies": [
+   2.113551900344273,
+   3.5693270281194254
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.370144308886413,
+  "energies": [
+   4.354491414139476,
+   4.38579720363335
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.364581696908608,
+  "energies": [
+   4.359206255765695,
+   4.369957138051521
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.4625958642333163,
+  "energies": [
+   2.54683631068751,
+   4.378355417779123
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.2349760325012937,
+  "energies": [
+   2.2045526886013027,
+   2.2653993764012843
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.3",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.3
+  },
+  "median_energy": 2.7045128479316976,
+  "energies": [
+   1.5488027582303596,
+   3.860222937633035
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.15_ma0.1",
+  "values": {
+   "learning_rate": 0.15,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.341548284449153,
+  "energies": [
+   1.57567216402461,
+   3.107424404873696
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "spring",
+  "setting": "da1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.309285608164368,
+  "energies": [
+   2.5445203061836614,
+   2.074050910145074
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.540436269040747,
+  "energies": [
+   6.14511269264872,
+   6.935759845432774
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 8.329570766520359,
+  "energies": [
+   8.307538282120209,
+   8.35160325092051
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.135121197963077,
+  "energies": [
+   6.18026810579558,
+   6.089974290130574
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.283722678245615,
+  "energies": [
+   6.162575415386787,
+   6.404869941104443
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.040816575511245,
+  "energies": [
+   6.054502804916277,
+   6.027130346106214
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.169704499113955,
+  "energies": [
+   6.199579274751692,
+   6.139829723476217
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.080453490412019,
+  "energies": [
+   6.124517131876122,
+   6.036389848947917
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.04494819302691,
+  "energies": [
+   6.057592406587351,
+   6.032303979466469
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.01",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.01
+  },
+  "median_energy": 6.3224314960371215,
+  "energies": [
+   6.502784265175158,
+   6.142078726899085
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.018455892989385,
+  "energies": [
+   6.025067028082448,
+   6.011844757896322
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.03277554508071,
+  "energies": [
+   6.022080980221999,
+   6.043470109939421
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 6.091693250520178,
+  "energies": [
+   6.076735998337077,
+   6.106650502703279
+  ]
+ },
+ {
+  "family": "gnn",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.086018639043422,
+  "energies": [
+   6.023889532007043,
+   6.1481477460797995
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.667463702692015,
+  "energies": [
+   3.4206973014503372,
+   3.9142301039336926
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.667463702692015,
+  "energies": [
+   3.4206973014503372,
+   3.9142301039336926
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.438495160142679,
+  "energies": [
+   2.09406548403377,
+   2.782924836251588
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4290017289072563,
+  "energies": [
+   2.436116834937679,
+   2.4218866228768334
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.3972118877404385,
+  "energies": [
+   1.1531666885393757,
+   1.6412570869415015
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.4766117522315714,
+  "energies": [
+   1.5936403714891378,
+   1.359583132974005
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.4100624905241779,
+  "energies": [
+   1.2733116268521267,
+   1.546813354196229
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.129490569241774,
+  "energies": [
+   4.474715246026299,
+   3.7842658924572508
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.4100624905241779,
+  "energies": [
+   1.2733116268521267,
+   1.546813354196229
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.4611167375613507,
+  "energies": [
+   1.9334471200667345,
+   4.988786355055967
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.8695052765955162,
+  "energies": [
+   1.2733116268521267,
+   2.4656989263389057
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.2382714769798184,
+  "energies": [
+   2.799193323650342,
+   3.677349630309295
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.157295631066207,
+  "energies": [
+   4.5053527056746505,
+   3.8092385564577635
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.376223423738818,
+  "energies": [
+   4.477531153974197,
+   4.274915693503438
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.914750665178881,
+  "energies": [
+   2.8680639668362726,
+   2.9614373635214895
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.731025100430528,
+  "energies": [
+   2.7633883937682024,
+   2.698661807092854
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9882940782848033,
+  "energies": [
+   3.908403837251401,
+   4.068184319318206
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.34257121908972,
+  "energies": [
+   4.370697854713335,
+   4.3144445834661065
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9940375780191726,
+  "energies": [
+   2.9269093903806724,
+   3.0611657656576727
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.699293490620904,
+  "energies": [
+   2.826239214064801,
+   2.572347767177006
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.196894936567121,
+  "energies": [
+   4.619557131054933,
+   3.7742327420793096
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.196894936566978,
+  "energies": [
+   4.619557131054983,
+   3.7742327420789725
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.952677183589709,
+  "energies": [
+   2.872679532156078,
+   3.0326748350233403
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.5864336531028624,
+  "energies": [
+   2.628566745486249,
+   2.544300560719476
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.5466972628879505,
+  "energies": [
+   2.5454676065360498,
+   2.5479269192398513
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.0422362514477728,
+  "energies": [
+   2.3858966383147813,
+   1.6985758645807643
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.3143517680667058,
+  "energies": [
+   1.3362753048564013,
+   1.2924282312770103
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.8860331393764658,
+  "energies": [
+   1.7760517026470775,
+   1.9960145761058543
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.1357922338444286,
+  "energies": [
+   2.6201061509033394,
+   1.6514783167855174
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.541526961903382,
+  "energies": [
+   2.370961106338811,
+   2.7120928174679526
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.215564205735499,
+  "energies": [
+   1.2839313332790578,
+   1.1471970781919403
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.8401521322536463,
+  "energies": [
+   1.9386555376342691,
+   1.7416487268730234
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.0559137632069495,
+  "energies": [
+   2.4329353870326473,
+   1.6788921393812515
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9709103503286123,
+  "energies": [
+   2.316723346457232,
+   1.6250973541999927
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.068400547590138,
+  "energies": [
+   0.9875601427126446,
+   1.1492409524676312
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.3382843229014725,
+  "energies": [
+   1.7484448280969782,
+   2.928123817705967
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.2311890484329715,
+  "energies": [
+   3.355124086832676,
+   3.107254010033267
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.0571393263795272,
+  "energies": [
+   2.9831092923954254,
+   3.1311693603636286
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.059778981874886,
+  "energies": [
+   3.015137268092881,
+   3.104420695656891
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.6251496093052813,
+  "energies": [
+   2.608383212969628,
+   2.6419160056409345
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.966946755803609,
+  "energies": [
+   2.9236311496425764,
+   3.0102623619646414
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.721580087108436,
+  "energies": [
+   1.6208967520250555,
+   1.8222634221918161
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9669467558034937,
+  "energies": [
+   2.923631149642558,
+   3.0102623619644295
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.050062578927801,
+  "energies": [
+   2.143169978611378,
+   1.9569551792442235
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9669467558035807,
+  "energies": [
+   2.923631149642602,
+   3.010262361964559
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.212572998859768,
+  "energies": [
+   2.390386451602441,
+   2.0347595461170944
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9669467558035523,
+  "energies": [
+   2.923631149642518,
+   3.0102623619645863
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.211232684141134,
+  "energies": [
+   2.3273674530371777,
+   2.0950979152450895
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.720702316837153,
+  "energies": [
+   3.6020752792870296,
+   3.839329354387277
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.720702316837153,
+  "energies": [
+   3.6020752792870296,
+   3.839329354387277
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.6515852101469948,
+  "energies": [
+   2.579193724740373,
+   2.723976695553617
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.834481361109324,
+  "energies": [
+   3.1237198904954777,
+   2.5452428317231703
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.5656453683444682,
+  "energies": [
+   1.5572516508428735,
+   1.5740390858460627
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.5462772114997505,
+  "energies": [
+   1.7442655961222908,
+   1.34828882687721
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.5292661633612163,
+  "energies": [
+   1.7621159279560958,
+   1.2964163987663366
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.7375283970840893,
+  "energies": [
+   2.8020792421317626,
+   2.672977552036416
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.5292661633612163,
+  "energies": [
+   1.7621159279560958,
+   1.2964163987663366
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.5489207415517354,
+  "energies": [
+   2.31665306709787,
+   2.7811884160056013
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.5292661633612163,
+  "energies": [
+   1.7621159279560958,
+   1.2964163987663366
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.2418415581687015,
+  "energies": [
+   2.5391857055571494,
+   1.9444974107802535
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.894019038914204,
+  "energies": [
+   3.9427792182838326,
+   3.8452588595445754
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.286645359383135,
+  "energies": [
+   4.3206392704174155,
+   4.252651448348853
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9355143435644,
+  "energies": [
+   2.951349082630692,
+   2.919679604498108
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.8388216109994437,
+  "energies": [
+   3.0079859160374705,
+   2.669657305961417
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.366474052221671,
+  "energies": [
+   4.416480289978825,
+   4.316467814464516
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.066522995695351,
+  "energies": [
+   4.327403489551052,
+   3.8056425018396496
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0471085975925076,
+  "energies": [
+   3.1355384283112877,
+   2.958678766873727
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.86021609157247,
+  "energies": [
+   2.78839123720021,
+   2.9320409459447303
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.328006467498081,
+  "energies": [
+   4.222357302678308,
+   4.433655632317856
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.328006467498081,
+  "energies": [
+   4.222357302678308,
+   4.433655632317856
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.862949974416022,
+  "energies": [
+   2.9850546367182944,
+   2.74084531211375
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.8148074698820214,
+  "energies": [
+   2.878392529813993,
+   2.75122240995005
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.119704875721907,
+  "energies": [
+   1.9812878918858168,
+   2.258121859557997
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.586627561725018,
+  "energies": [
+   2.9816580511509767,
+   2.1915970722990594
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.1741718430428247,
+  "energies": [
+   1.2625979047809643,
+   1.0857457813046854
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.7884647960631856,
+  "energies": [
+   1.9213044122567513,
+   1.65562517986962
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.312976375081238,
+  "energies": [
+   2.551447466236885,
+   2.0745052839255904
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.362858996500873,
+  "energies": [
+   2.176454950155126,
+   2.5492630428466203
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.3614141353370113,
+  "energies": [
+   1.2487824253738573,
+   1.474045845300165
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.7882698233245609,
+  "energies": [
+   1.7678809294814033,
+   1.8086587171677184
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.2410831426707127,
+  "energies": [
+   2.5063745853611374,
+   1.9757916999802883
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.2488639018085417,
+  "energies": [
+   2.3788196087353684,
+   2.118908194881715
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.01",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.01
+  },
+  "median_energy": 2.1646384071985163,
+  "energies": [
+   2.4209620772073626,
+   1.9083147371896703
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.0655014114796733,
+  "energies": [
+   1.050444413842771,
+   1.0805584091165752
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.7104881522915172,
+  "energies": [
+   1.5352660974350687,
+   1.8857102071479657
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.15_ma0.03",
+  "values": {
+   "learning_rate": 0.15,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.0425083777292063,
+  "energies": [
+   1.0056223496748626,
+   1.0793944057835498
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.45_ma0.03",
+  "values": {
+   "learning_rate": 0.45,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.0425083777290163,
+  "energies": [
+   1.0056223496744827,
+   1.0793944057835498
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le1.35_ma0.03",
+  "values": {
+   "learning_rate": 1.35,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.0425083777292063,
+  "energies": [
+   1.0056223496748626,
+   1.0793944057835498
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "spring",
+  "setting": "da1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.1266994552414973,
+  "energies": [
+   1.045425307445154,
+   1.2079736030378403
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.223308828476486,
+  "energies": [
+   3.226467133081957,
+   3.220150523871015
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.9922034222421,
+  "energies": [
+   2.9484320545110383,
+   3.0359747899731615
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0256450272043494,
+  "energies": [
+   2.9602011841107525,
+   3.091088870297946
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4470032610329664,
+  "energies": [
+   2.6361130622721767,
+   2.2578934597937557
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.938914195577446,
+  "energies": [
+   2.877711798079671,
+   3.0001165930752207
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.0662774921086027,
+  "energies": [
+   1.905133384258756,
+   2.2274215999584497
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9389141955774276,
+  "energies": [
+   2.8777117980795315,
+   3.000116593075324
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.257721052614017,
+  "energies": [
+   2.436851545653136,
+   2.0785905595748977
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9389141955773264,
+  "energies": [
+   2.877711798079461,
+   3.0001165930751923
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.3093769648702014,
+  "energies": [
+   2.4610871613766965,
+   2.1576667683637063
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.938914195577401,
+  "energies": [
+   2.877711798079554,
+   3.0001165930752483
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.2328627839457824,
+  "energies": [
+   2.4306801851386184,
+   2.0350453827529464
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.8449245925980686,
+  "energies": [
+   4.061784136475478,
+   3.628065048720659
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.8449245925980686,
+  "energies": [
+   4.061784136475478,
+   3.628065048720659
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.008263614989681,
+  "energies": [
+   3.0782916636732844,
+   2.938235566306077
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.9738872676067647,
+  "energies": [
+   3.009538968907452,
+   2.938235566306077
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.9033533903146638,
+  "energies": [
+   2.681659763084654,
+   1.1250470175446736
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.753293222343005,
+  "energies": [
+   1.6400589819261935,
+   1.8665274627598167
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.01",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.01
+  },
+  "median_energy": 2.4740463348157364,
+  "energies": [
+   2.570193995522521,
+   2.377898674108952
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.292344408206414,
+  "energies": [
+   1.2553200586734785,
+   1.3293687577393496
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.9984164544493837,
+  "energies": [
+   2.813330089102009,
+   3.183502819796758
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.531485782697581,
+  "energies": [
+   1.8303215227886953,
+   1.2326500426064668
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.5485866397351917,
+  "energies": [
+   3.595160386966519,
+   3.5020128925038643
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.531485782697581,
+  "energies": [
+   1.8303215227886953,
+   1.2326500426064668
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.2333942201881785,
+  "energies": [
+   2.153122908075739,
+   4.313665532300618
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.697441948576276,
+  "energies": [
+   3.3712253200561477,
+   4.023658577096405
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.94026467717258,
+  "energies": [
+   3.8797490951397613,
+   4.000780259205399
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.2794065789533002,
+  "energies": [
+   2.1959662148355417,
+   2.3628469430710592
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4509245117135343,
+  "energies": [
+   2.215094159474722,
+   2.686754863952346
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.011697671505885,
+  "energies": [
+   3.8706320963935097,
+   4.152763246618261
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.0200751015530685,
+  "energies": [
+   3.9864199545616144,
+   4.053730248544523
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.8651455499471394,
+  "energies": [
+   2.9857007548502974,
+   2.7445903450439815
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.190792101488489,
+  "energies": [
+   1.9252066782735973,
+   2.4563775247033806
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.3",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.3
+  },
+  "median_energy": 2.3922439706597816,
+  "energies": [
+   2.3108986998280443,
+   2.4735892414915184
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.15_ma0.1",
+  "values": {
+   "learning_rate": 0.15,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.4014282589046996,
+  "energies": [
+   1.39253366749524,
+   1.4103228503141594
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.45_ma0.1",
+  "values": {
+   "learning_rate": 0.45,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.2731976611013205,
+  "energies": [
+   1.0785373510729637,
+   1.4678579711296775
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le1.35_ma0.1",
+  "values": {
+   "learning_rate": 1.35,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.2380842382130965,
+  "energies": [
+   1.119827682139741,
+   1.3563407942864518
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.7928493365044984,
+  "energies": [
+   3.5640136941070746,
+   4.021684978901923
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.817438214520208,
+  "energies": [
+   3.5640136941070746,
+   4.070862734933341
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.4264592550193473,
+  "energies": [
+   2.265811805347114,
+   2.58710670469158
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.3520043831836395,
+  "energies": [
+   2.1197768613866654,
+   2.584231904980613
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.8149235111862536,
+  "energies": [
+   1.4680227331395568,
+   2.1618242892329502
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.5209970609822685,
+  "energies": [
+   1.6118697145631433,
+   1.4301244074013935
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.1362528150520959,
+  "energies": [
+   1.051463028764548,
+   1.2210426013396436
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.540004063010861,
+  "energies": [
+   3.319420028465212,
+   1.7605880975565102
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.8716967658536732,
+  "energies": [
+   2.0590182303435385,
+   1.6843753013638079
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9978054310530275,
+  "energies": [
+   1.2941560163310304,
+   2.7014548457750247
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.0900878603704232,
+  "energies": [
+   1.1649241995722928,
+   1.0152515211685536
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.932047071560691,
+  "energies": [
+   2.095336306880963,
+   1.768757836240419
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.9606774210778706,
+  "energies": [
+   1.9930268910690592,
+   1.928327951086682
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.8131512699757784,
+  "energies": [
+   1.836446400782383,
+   1.7898561391691736
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.1299880822973607,
+  "energies": [
+   1.0707444982477186,
+   1.1892316663470028
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.000760243547739,
+  "energies": [
+   2.12378198785869,
+   1.8777384992367878
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9584361139725295,
+  "energies": [
+   2.666445802802994,
+   3.250426425142065
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.901645574250317,
+  "energies": [
+   2.6655810310332666,
+   3.137710117467367
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.760224807909906,
+  "energies": [
+   2.4755729593868305,
+   3.044876656432982
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.459654266675958,
+  "energies": [
+   2.3486402079983595,
+   2.5706683253535565
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0096831769996633,
+  "energies": [
+   2.8907208372512008,
+   3.1286455167481257
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.05652178815605,
+  "energies": [
+   1.9149812376943551,
+   2.1980623386177447
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0096831770072066,
+  "energies": [
+   2.890720837251209,
+   3.128645516763204
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.710879384247484,
+  "energies": [
+   1.648556080294352,
+   1.7732026882006162
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.3",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.3
+  },
+  "median_energy": 1.571471135162489,
+  "energies": [
+   1.7173138975850737,
+   1.4256283727399042
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.9",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.9
+  },
+  "median_energy": 2.9693232183581255,
+  "energies": [
+   3.1242489010328445,
+   2.8143975356834066
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.009683177008175,
+  "energies": [
+   2.890720837251208,
+   3.128645516765142
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.021179550018779,
+  "energies": [
+   2.2528593453705525,
+   1.7894997546670055
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0096831770013015,
+  "energies": [
+   2.8907208372511985,
+   3.128645516751404
+  ]
+ },
+ {
+  "family": "mlp",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9116537884376168,
+  "energies": [
+   2.1103635473733475,
+   1.7129440295018863
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.604149445794275,
+  "energies": [
+   4.255611507892007,
+   4.952687383696543
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.548361194173125,
+  "energies": [
+   4.255611507765648,
+   4.841110880580601
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.175285270169764,
+  "energies": [
+   4.4449833169939374,
+   3.9055872233455893
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.716291680951887,
+  "energies": [
+   8.320192592857584,
+   3.112390769046189
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.1940606544837253,
+  "energies": [
+   3.582511599064949,
+   2.8056097099025017
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.385681743451591,
+  "energies": [
+   8.307696953773766,
+   4.463666533129416
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.3065050457070875,
+  "energies": [
+   3.5894697566800646,
+   3.0235403347341103
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.9489959346829053,
+  "energies": [
+   3.6950870862101644,
+   4.202904783155646
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.411061195039634,
+  "energies": [
+   3.955476021247721,
+   4.866646368831548
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.275769423110445,
+  "energies": [
+   4.899140637445873,
+   7.652398208775017
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.30032266897053,
+  "energies": [
+   4.593101411300369,
+   6.0075439266406905
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.43274309754541,
+  "energies": [
+   4.332101433138669,
+   4.533384761952152
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.604665716041705,
+  "energies": [
+   4.690387209537791,
+   4.518944222545618
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.362045835398968,
+  "energies": [
+   4.290678630759488,
+   4.433413040038447
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.5778175852835643,
+  "energies": [
+   2.5570333975135733,
+   2.5986017730535558
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.5591289253118195,
+  "energies": [
+   2.287549342603815,
+   2.8307085080198235
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.4983921353334875,
+  "energies": [
+   4.522434548433536,
+   4.474349722233438
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.339591750621064,
+  "energies": [
+   4.026212063691733,
+   4.652971437550395
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.637301592189444,
+  "energies": [
+   2.512778648384807,
+   2.7618245359940805
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.70359997283904,
+  "energies": [
+   2.244007253472649,
+   3.1631926922054316
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.59993557656245,
+  "energies": [
+   4.5648429435663,
+   4.635028209558599
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.60086972769925,
+  "energies": [
+   4.5653005409800125,
+   4.636438914418487
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.526594138210128,
+  "energies": [
+   2.596493019540859,
+   2.456695256879397
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.2953401410310885,
+  "energies": [
+   2.2019375623003263,
+   2.388742719761851
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.6089677630721804,
+  "energies": [
+   2.6318982157322774,
+   2.586037310412083
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.5537571040043257,
+  "energies": [
+   2.3014897038929054,
+   2.806024504115746
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.230506635439295,
+  "energies": [
+   3.0109852978525837,
+   5.450027973026006
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.62225208313819,
+  "energies": [
+   3.2145624841262213,
+   2.029941682150159
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.8578727648092874,
+  "energies": [
+   2.064806405394012,
+   3.6509391242245623
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.7082694671059873,
+  "energies": [
+   2.404931439491325,
+   3.0116074947206495
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.1030456779775095,
+  "energies": [
+   2.7819590118258026,
+   3.4241323441292164
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.8249251775294235,
+  "energies": [
+   3.8059301110677075,
+   3.843920243991139
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.489717921430472,
+  "energies": [
+   2.760274353358581,
+   2.219161489502363
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.275875057252089,
+  "energies": [
+   2.9801953243204213,
+   3.5715547901837565
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.8787999482159954,
+  "energies": [
+   2.023350016257683,
+   1.7342498801743078
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.391406449111491,
+  "energies": [
+   4.834897583419789,
+   3.9479153148031925
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.599424780454664,
+  "energies": [
+   3.3977906875264035,
+   3.8010588733829245
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.637246763698547,
+  "energies": [
+   4.523167011607206,
+   4.751326515789889
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.693302700567764,
+  "energies": [
+   3.224391504250263,
+   2.162213896885265
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.571393159079237,
+  "energies": [
+   4.199755547560798,
+   4.9430307705976775
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.6122353093072395,
+  "energies": [
+   3.2047495050988037,
+   4.019721113515675
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.509907917303135,
+  "energies": [
+   4.076530766000235,
+   2.943285068606035
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.1131567704480343,
+  "energies": [
+   3.036471175511538,
+   3.1898423653845307
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.7778164052175027,
+  "energies": [
+   3.2307889910708734,
+   2.324843819364132
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.2733940106547026,
+  "energies": [
+   3.2412468685049247,
+   3.30554115280448
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.418503056171838,
+  "energies": [
+   3.086165667477375,
+   1.7508404448663013
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.432112957426278,
+  "energies": [
+   3.466705534086357,
+   3.3975203807661982
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "L",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.1946121122509514,
+  "energies": [
+   2.94343739458453,
+   3.445786829917373
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.3599809302718127,
+  "energies": [
+   2.862487725856809,
+   3.8574741346868167
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.3599809391630537,
+  "energies": [
+   2.8624877436393645,
+   3.857474134686743
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0018907955495937,
+  "energies": [
+   2.995945175025916,
+   3.0078364160732716
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.323274217516093,
+  "energies": [
+   3.2300719367625716,
+   3.4164764982696147
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.8664692425046905,
+  "energies": [
+   3.1119052490711723,
+   6.621033235938208
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 6.899621877118502,
+  "energies": [
+   5.481067675289368,
+   8.318176078947637
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9914633632723993,
+  "energies": [
+   3.0955248910039956,
+   2.8874018355408033
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.527400439481383,
+  "energies": [
+   3.8205026255570367,
+   3.2342982534057287
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.135273767358967,
+  "energies": [
+   4.581264340481188,
+   1.6892831942367452
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.6322584815358105,
+  "energies": [
+   4.403055074760914,
+   4.861461888310708
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.01",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.01
+  },
+  "median_energy": 2.864183198078846,
+  "energies": [
+   3.1870779617591554,
+   2.5412884343985365
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.1239305731556537,
+  "energies": [
+   2.495142378037984,
+   1.7527187682733236
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.543620782829242,
+  "energies": [
+   4.156138203351995,
+   4.931103362306489
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "adam",
+  "setting": "le0.09_ma0.03",
+  "values": {
+   "learning_rate": 0.09,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.5985836037804324,
+  "energies": [
+   3.2365831514332237,
+   1.9605840561276415
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.475183682258073,
+  "energies": [
+   4.614848375924869,
+   4.335518988591276
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.526527918022936,
+  "energies": [
+   4.610571724303146,
+   4.442484111742726
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.3028945149679987,
+  "energies": [
+   2.5269013175492248,
+   4.078887712386773
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.4145382870780416,
+  "energies": [
+   2.726658014978486,
+   4.102418559177598
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.617418938530608,
+  "energies": [
+   4.598744980857667,
+   4.636092896203548
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.570603462512899,
+  "energies": [
+   4.572584746932504,
+   4.568622178093293
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.549503574075413,
+  "energies": [
+   3.051324866311882,
+   4.047682281838944
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.0415402968341,
+  "energies": [
+   2.526906760100436,
+   3.556173833567764
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.48341902728043,
+  "energies": [
+   4.478818474765946,
+   4.488019579794913
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.483419027284123,
+  "energies": [
+   4.478818474762673,
+   4.488019579805573
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.8297562807628536,
+  "energies": [
+   2.7159200808061073,
+   2.9435924807195994
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.0804713054811605,
+  "energies": [
+   2.322403342902905,
+   3.838539268059416
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.5214515197215386,
+  "energies": [
+   3.3942607793163955,
+   3.6486422601266817
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.8181528235018445,
+  "energies": [
+   3.1215834018545867,
+   2.5147222451491023
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.3696939252660525,
+  "energies": [
+   2.547999995886998,
+   2.191387854645107
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.613692737977413,
+  "energies": [
+   2.258014095309716,
+   2.96937138064511
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.898230388230556,
+  "energies": [
+   3.86262512639687,
+   3.9338356500642426
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.151038463540753,
+  "energies": [
+   3.01615415235488,
+   3.2859227747266258
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.710096714249766,
+  "energies": [
+   2.214039602942932,
+   3.2061538255566004
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.837823438635406,
+  "energies": [
+   2.268031849524405,
+   3.407615027746407
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.1193372382639857,
+  "energies": [
+   2.410446412821139,
+   3.8282280637068324
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.606622860960619,
+  "energies": [
+   3.724603090570378,
+   3.4886426313508596
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.01",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.01
+  },
+  "median_energy": 2.086689225042243,
+  "energies": [
+   1.6183754651141085,
+   2.5550029849703773
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.7307378302164715,
+  "energies": [
+   1.7831215373166422,
+   1.678354123116301
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.624686735754489,
+  "energies": [
+   2.5656624387321623,
+   2.683711032776815
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da0.1_le0.15_ma0.03",
+  "values": {
+   "learning_rate": 0.15,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 1.9850486216325742,
+  "energies": [
+   1.9893018867859633,
+   1.980795356479185
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "spring",
+  "setting": "da1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.230369426469566,
+  "energies": [
+   1.6729687018038861,
+   2.787770151135246
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.2600055094860885,
+  "energies": [
+   4.63714975298292,
+   3.882861265989257
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.7575133444375615,
+  "energies": [
+   4.97794422198807,
+   4.537082466887053
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.628599251372229,
+  "energies": [
+   3.5287387624483224,
+   3.7284597402961355
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.8296341913000855,
+  "energies": [
+   4.137091603128801,
+   3.52217677947137
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.2800597026648273,
+  "energies": [
+   3.293732049913449,
+   3.2663873554162057
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.8815903883515155,
+  "energies": [
+   2.7948669676456586,
+   2.9683138090573724
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9316830529186806,
+  "energies": [
+   4.4795373995646335,
+   3.3838287062727272
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9215220456066306,
+  "energies": [
+   2.048927227455401,
+   1.7941168637578602
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.3",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.3
+  },
+  "median_energy": 3.852395227153468,
+  "energies": [
+   4.078451639521826,
+   3.62633881478511
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 5.1297457140215865,
+  "energies": [
+   5.544731916421164,
+   4.714759511622009
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.011464252728657,
+  "energies": [
+   2.9623782855866367,
+   3.0605502198706764
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.2704060337988885,
+  "energies": [
+   3.9863452470706906,
+   4.554466820527086
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "M",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.834806490789327,
+  "energies": [
+   2.483014018699746,
+   3.186598962878908
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0001_ma0.03",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.255305759024083,
+  "energies": [
+   4.392192919800347,
+   4.1184185982478185
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0001_ma0.1",
+  "values": {
+   "learning_rate": 0.0001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.210352710411422,
+  "energies": [
+   4.3022868323297025,
+   4.118418588493141
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0003_ma0.03",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.1067759105582953,
+  "energies": [
+   2.912830393538083,
+   3.300721427578507
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.0003_ma0.1",
+  "values": {
+   "learning_rate": 0.0003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.698142061710983,
+  "energies": [
+   3.982264406234605,
+   3.4140197171873607
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.001_ma0.03",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.693867788322028,
+  "energies": [
+   3.389626917942927,
+   3.9981086587011294
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.001_ma0.1",
+  "values": {
+   "learning_rate": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.5873040420368625,
+  "energies": [
+   4.802216462694673,
+   2.3723916213790512
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.5409249848958972,
+  "energies": [
+   2.3804743357753426,
+   2.701375634016452
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.437525972784787,
+  "energies": [
+   4.925202352170158,
+   3.9498495933994158
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.8775185229870326,
+  "energies": [
+   3.02911142461181,
+   2.725925621362255
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.049727300768623,
+  "energies": [
+   4.427326680826836,
+   5.672127920710411
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.7682072432304454,
+  "energies": [
+   2.3957739917238214,
+   3.1406404947370694
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "adam",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 5.155486044586585,
+  "energies": [
+   5.058027598880281,
+   5.252944490292888
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9272155387588388,
+  "energies": [
+   4.296818181085308,
+   3.5576128964323703
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.6575409319564725,
+  "energies": [
+   4.235181442598495,
+   3.0799004213144503
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9633512417279886,
+  "energies": [
+   3.801830297055948,
+   2.124872186400029
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.1080233495841294,
+  "energies": [
+   3.107499328289618,
+   3.108547370878641
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.695817567208855,
+  "energies": [
+   4.12539457084239,
+   3.26624056357532
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.833531965627413,
+  "energies": [
+   4.186010899188313,
+   3.481053032066513
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.812074312833354,
+  "energies": [
+   3.3685601183170224,
+   2.2555885073496853
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 1.9579084533805342,
+  "energies": [
+   2.093742559119753,
+   1.8220743476413157
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.05_ma0.3",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.3
+  },
+  "median_energy": 2.4092652385208497,
+  "energies": [
+   2.6304587606806353,
+   2.188071716361064
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.01_le0.15_ma0.1",
+  "values": {
+   "learning_rate": 0.15,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.289629159447016,
+  "energies": [
+   2.3616150156887383,
+   2.2176433032052936
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.5492437485186406,
+  "energies": [
+   4.1610740709278335,
+   2.937413426109447
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.5524582704886734,
+  "energies": [
+   4.167503114863217,
+   2.93741342611413
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.9768689193909603,
+  "energies": [
+   3.7740117041650207,
+   2.1797261346169003
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "minsr",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.4642238270037744,
+  "energies": [
+   2.26587425740696,
+   2.6625733966005884
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.362006540010568,
+  "energies": [
+   3.485814356519991,
+   3.238198723501145
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.702057820400894,
+  "energies": [
+   2.570559511773085,
+   2.833556129028702
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.420767128362142,
+  "energies": [
+   3.3384680695016424,
+   5.503066187222642
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.001_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.001,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.658401586247488,
+  "energies": [
+   4.622337551041332,
+   4.694465621453645
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.8132690793365525,
+  "energies": [
+   3.2657039254395652,
+   2.36083423323354
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.171923040393936,
+  "energies": [
+   2.119588255178357,
+   2.2242578256095147
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.605628206366278,
+  "energies": [
+   3.071403210178729,
+   2.1398532025538275
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.01_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.267756605597345,
+  "energies": [
+   4.131319339860727,
+   4.404193871333963
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 2.7110651939954513,
+  "energies": [
+   3.5954413387675572,
+   1.8266890492233454
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.626092289832476,
+  "energies": [
+   3.0419212268069846,
+   2.210263352857968
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.03",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.0024320931044355,
+  "energies": [
+   2.365322998318394,
+   3.639541187890477
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "spring",
+  "setting": "da0.1_le0.05_ma0.1",
+  "values": {
+   "learning_rate": 0.05,
+   "damping": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 4.529674548412633,
+  "energies": [
+   4.637411186499795,
+   4.421937910325469
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.03",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.8187204218731408,
+  "energies": [
+   4.334766657496737,
+   3.302674186249545
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.003_ma0.1",
+  "values": {
+   "learning_rate": 0.003,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.9906441591675597,
+  "energies": [
+   3.9880507492772446,
+   3.9932375690578743
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.03",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.8253356680507724,
+  "energies": [
+   4.068609951002748,
+   3.582061385098797
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.01_ma0.1",
+  "values": {
+   "learning_rate": 0.01,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.481617473782146,
+  "energies": [
+   2.786449136469237,
+   2.176785811095055
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.03",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.03
+  },
+  "median_energy": 4.14430148828763,
+  "energies": [
+   4.031670331424308,
+   4.256932645150953
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.03_ma0.1",
+  "values": {
+   "learning_rate": 0.03,
+   "max_norm": 0.1
+  },
+  "median_energy": 2.041732661079409,
+  "energies": [
+   2.383477536934782,
+   1.6999877852240362
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.03",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.541604526897979,
+  "energies": [
+   4.068962611305248,
+   3.01424644249071
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.1_ma0.1",
+  "values": {
+   "learning_rate": 0.1,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.348261919840601,
+  "energies": [
+   3.1748112296743,
+   3.521712610006902
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.03",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.8844745132985405,
+  "energies": [
+   4.100399729141299,
+   3.6685492974557823
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le0.3_ma0.1",
+  "values": {
+   "learning_rate": 0.3,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.076031325451761,
+  "energies": [
+   3.2369980192927263,
+   2.915064631610796
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.03",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.03
+  },
+  "median_energy": 3.9844644446082587,
+  "energies": [
+   4.053357063317045,
+   3.9155718258994727
+  ]
+ },
+ {
+  "family": "transformer",
+  "size": "S",
+  "method": "vmc_sgd",
+  "setting": "le1_ma0.1",
+  "values": {
+   "learning_rate": 1.0,
+   "max_norm": 0.1
+  },
+  "median_energy": 3.686168753472545,
+  "energies": [
+   3.565194575200003,
+   3.8071429317450876
+  ]
+ }
+]
