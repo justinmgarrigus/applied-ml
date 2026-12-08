@@ -44,6 +44,22 @@ PUBLISHED_BORN_TRAINERS = (
     'b84819c082f6aaa16f422c58a63b2545ac8030c1a77cc75627c61d9854625aad',
     '458b058ee64c6c17717c7fa1b480905b1d8a8b4e4f301d76356e0b906cfcd815',
 )
+# Sources of the Cartesian/Born trainer published on main before the transformer/GNN, Adam,
+# momentum, RMSProp and sampling-floor additions. Those additions leave every existing
+# configuration's numerics unchanged (checked bit for bit by tests/test_resume_from_main.py),
+# so runs signed by that implementation may continue with this one.
+PREVIOUS_MAIN_SOURCES = {
+    'fqh_spring/train.py': 'c5cf974c3e136e0aa716169013a7fc43f681a072344eaf5e8122b9884da2a8fb',
+    'fqh_spring/model.py': '513b2027ebfb3f7fd79d7bf1a0490c888fd27f6446c4a508a85672a30f16f325',
+    'fqh_spring/optimizer.py': '729f1d45a3860e111cad2b1d126562a49482f59537b5a06a8dd5af14757ec875',
+    'fqh_spring/cartesian.py': '9d20bea87d438ef85ec04047197687ce5f9b9893a822741eaa0285e2eb96af6e',
+}
+FIRST_ORDER_LABELS = {
+    'vmc_sgd': 'optax.sgd + update-radius clipping',
+    'adam': 'optax.scale_by_adam direction; step min(lr, cap/|d|) d',
+    'momentum': 'optax.trace(decay=0.9) heavy-ball direction; step min(lr, cap/|d|) d',
+    'rmsprop': 'optax.scale_by_rms(decay=0.9) direction; step min(lr, cap/|d|) d',
+}
 
 
 def digest(path):
@@ -152,17 +168,30 @@ def _legacy_born_invariant(invariant):
     return legacy
 
 
+def _previous_main_invariant(invariant):
+    previous = dict(invariant)
+    previous['implementation_sha256'] = {
+        name: PREVIOUS_MAIN_SOURCES.get(name, value) for name, value in invariant['implementation_sha256'].items()}
+    return previous
+
+
 def _resume_invariant(invariant, recorded):
-    """Accept exact prior signatures only for the exponential/Born path."""
-    if invariant['amplitude_map'] != 'exponential':
+    """Accept exact prior signatures: the previous main trainer (any amplitude map, Born sampling)
+    and, for the exponential/Born path, the older published trainers."""
+    candidates = []
+    if 'sampling_floor' not in invariant:
+        candidates.append(_previous_main_invariant(invariant))
+    if invariant['amplitude_map'] == 'exponential':
+        for base in (invariant, _previous_main_invariant(invariant)):
+            candidates.append(_legacy_born_invariant(base))
+            for fingerprint in PUBLISHED_BORN_TRAINERS:
+                previous = dict(base, sampling_floor=0.0)
+                previous['implementation_sha256'] = base['implementation_sha256'] | {
+                    'fqh_spring/train.py': fingerprint,
+                }
+                candidates.append(previous)
+    if not candidates:
         return invariant, _scientific_signature(invariant)
-    candidates = [_legacy_born_invariant(invariant)]
-    for fingerprint in PUBLISHED_BORN_TRAINERS:
-        previous = dict(invariant, sampling_floor=0.0)
-        previous['implementation_sha256'] = invariant['implementation_sha256'] | {
-            'fqh_spring/train.py': fingerprint,
-        }
-        candidates.append(previous)
     allowed_runtime_sources = [invariant['implementation_sha256'],
                                *(candidate['implementation_sha256'] for candidate in candidates)]
     for candidate in candidates:
@@ -207,8 +236,10 @@ def run(config, *, resume=False):
     source_hash = digest(config['source']) if config['source'] is not None else None
     invariant = {name: value for name, value in config.items() if name not in OPERATIONAL and name != 'source'}
     invariant['source_sha256'] = source_hash
-    runtime_names = ('__init__', 'physics', 'base_model', 'legacy_model', 'structured_model', 'arch_models', 'model',
+    runtime_names = ('__init__', 'physics', 'base_model', 'legacy_model', 'structured_model', 'model',
                      'sampler', 'local_energy', 'optimizer', 'checkpoint', 'train')
+    if config['variant'] in ('transformer', 'gnn'):
+        runtime_names += ('arch_models',)
     if cartesian:
         runtime_names += ('cartesian',)
     source_hashes = {f'fqh_spring/{name}.py': digest(Path(__file__).parent / f'{name}.py')
@@ -333,9 +364,11 @@ def run(config, *, resume=False):
                     norm_cap='max_norm is radius sqrt(C), not C',
                     many_body_matrix_constructed=False, no_ed_data_in_training=True,
                     method=config['method'],
-                    optimizer=(f"optax.{'adam' if config['method']=='adam' else 'sgd'} + update-radius clipping" if first_order else robust_sr.__module__),
+                    optimizer=FIRST_ORDER_LABELS[config['method']] if first_order else robust_sr.__module__,
                     optimizer_source_sha256=digest(Path(__import__('inspect').getfile(optax.sgd if first_order else robust_sr))),
-                    method_convention='VMC-SGD and Adam use full physical gradient=2force; SPRING/MinSR use half-gradient force; MinSR has no carried direction',
+                    method_convention=('VMC-SGD uses full physical gradient=2force; SPRING/MinSR use half-gradient force; MinSR has no carried direction'
+                                       if config['method'] in ('vmc_sgd', 'spring', 'minsr') else
+                                       'VMC-SGD, Adam, momentum and RMSProp use full physical gradient=2force; SPRING/MinSR use half-gradient force; MinSR has no carried direction'),
                     minsr_regularization='positive damping; no eigenvalue cutoff or Moore-Penrose pseudoinverse',
                     versions={name: importlib.metadata.version(name) for name in ('jax', 'jaxlib', 'numpy', 'scipy', 'optax')},
                     device=str(jax.devices()[0]), devices=[str(device) for device in jax.devices()],
@@ -345,7 +378,8 @@ def run(config, *, resume=False):
             frozen_anchor_sha256=invariant['frozen_anchor_sha256'],
             sampling=('Direct Born |u|^2 using the anchored Cartesian amplitude' if not floor else
                       'Metropolis target |u|^2 + sampling_floor, with self-normalized inverse target weights'),
-            force_convention='Projected amplitude Jacobian adjoint times weighted residual, half the physical energy gradient',
+            force_convention=('Born projected amplitude Jacobian adjoint times residual, half the physical energy gradient' if not floor else
+                              'Projected amplitude Jacobian adjoint times weighted residual, half the physical energy gradient'),
         )
     if floor:
         metadata['sampling_floor'] = floor
