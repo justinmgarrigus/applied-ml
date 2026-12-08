@@ -1,0 +1,67 @@
+\documentclass{article}
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hyperfootnotes=false,hypertexnames=false]{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+% The official style shows author names only in its accepted mode.
+% This is a named final-project report. The author-order note below replaces
+% the conference affiliation/publication notice; style files are unmodified.
+\usepackage[accepted]{icml2025}
+\usepackage{amsmath,amssymb}
+
+\hypersetup{
+  pdftitle={Optimizing Neural Quantum States: From Ising to Fractional Quantum Hall Models},
+  pdfauthor={Justin Garrigus, Anzhuoer Li, Hao Sun, Yiming Xiong},
+  pdfsubject={Applied Machine Learning final project}
+}
+\icmltitlerunning{Optimizing Neural Quantum States}
+\newcommand{\draftnote}[1]{\par\noindent{\small\color{gray}\textit{Draft outline: #1}}\par}
+
+\begin{document}
+
+\twocolumn[
+\icmltitle{\texorpdfstring{Optimizing Neural Quantum States:\\
+           From Ising to Fractional Quantum Hall Models}{Optimizing Neural Quantum States: From Ising to Fractional Quantum Hall Models}}
+
+% Authors are ordered alphabetically by surname. No contribution ranking
+% or equal-contribution designation is implied.
+\begin{icmlauthorlist}
+\icmlauthor{Justin Garrigus}{}
+\icmlauthor{Anzhuoer Li}{}
+\icmlauthor{Hao Sun}{}
+\icmlauthor{Yiming Xiong}{}
+\end{icmlauthorlist}
+\icmlkeywords{neural quantum states, variational Monte Carlo, imaginary-time evolution, stochastic reconfiguration, SPRING}
+\vskip 0.3in
+]
+
+{\let\thefootnote\relax\footnotetext{Authors listed alphabetically by last name.\\
+Applied Machine Learning final project.}}
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\input{introduction}
+\input{methods}
+
+% Results remain an editing outline; Section 4 contains the conclusion
+% and discussion. Architecture-specific A100 settings remain blank.
+\input{outline}
+
+\bibliographystyle{icml2025}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{supplementary}
+
+% Add further appendices when the corresponding material is written:
+% \section{Imaginary-Time Projection and Update Conventions}
+% \section{Architecture and Hyperparameter Details}
+% \section{Additional Diagnostics and Results}
+
+\end{document}

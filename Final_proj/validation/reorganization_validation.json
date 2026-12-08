@@ -1,9 +1,13 @@
 {
-  "SOURCE_CATALOG_sha256": "fd0eae13abcf510b78e32f899473106da91a17e3b77435f9eb81ab713eb8ded8",
-  "curated_bytes": 28524441,
-  "curated_files": 463,
+  "SOURCE_CATALOG_sha256": "d853d8af821b322e9ff6659712642a8011c4e8a9d54e0c79da460869c1fe3409",
+  "curated_bytes": 32951248,
+  "curated_files": 595,
   "errors": [],
   "excluded_paths": [
+    {
+      "path": "documents/paper/build",
+      "reason": "cache/environment directory"
+    },
     {
       "path": "tools/__pycache__",
       "reason": "cache/environment directory"
@@ -12,10 +16,16 @@
   "legacy_index": "MIGRATION.md",
   "links": {
     "Markdown_anchor_fragments_checked": false,
-    "checked_local_paths": 166,
+    "checked_local_paths": 184,
     "errors": [],
     "historical_scope": "Frozen snapshot/vendor/ED/report-source documents are preserved, not rewritten as current launch instructions",
-    "historical_unresolved_links": [],
+    "historical_unresolved_links": [
+      {
+        "document": "documents/paper/README.md",
+        "exported_path": "documents/paper/build/main.pdf",
+        "target": "build/main.pdf"
+      }
+    ],
     "network_links_checked": false,
     "permitted_archive_index_links": []
   },

@@ -1,0 +1,156 @@
+\section{Neural Wavefunctions and Optimizer Comparisons}
+\label{sec:methods}
+
+\subsection{Cartesian Wavefunction Representation}
+\label{sec:wavefunction-representation}
+
+For a spin or occupation configuration $x\in\mathcal B$, we write the
+coefficient in Cartesian form,
+$\psi_\theta(x)=u_\theta(x)+iv_\theta(x)$, with real trainable
+parameters $\theta$ and real functions $u_\theta,v_\theta$.
+The anchored Cartesian implementation uses an auxiliary complex network
+output $f_\theta(x)$ and its frozen initial value $f_0(x)=f_{\theta_0}(x)$:
+\begin{equation}
+ \psi_\theta(x)=e^{f_0(x)}
+       \bigl[1+f_\theta(x)-f_0(x)\bigr].
+ \label{eq:neural-wavefunction}
+\end{equation}
+The trainable output enters affinely; its two channels are auxiliary
+real and imaginary outputs, not physical log magnitude and phase.
+The anchor stays fixed throughout training. Consequently,
+\begin{equation}
+ \begin{aligned}
+ \delta\psi&=J_\theta\delta\theta+O(\|\delta\theta\|^2),\\
+ J_{xj}&=e^{f_0(x)}\partial_{\theta_j}f_\theta(x).
+ \end{aligned}
+ \label{eq:cartesian-variation}
+\end{equation}
+Both signed real coefficients and complex coefficients are allowed.
+The normalized state and common physical objective are
+\begin{equation}
+ \begin{aligned}
+ Z_\theta&=\sum_x|\psi_\theta(x)|^2,\\
+ |\Phi_\theta\rangle&=Z_\theta^{-1/2}\sum_x\psi_\theta(x)|x\rangle,\\
+ E(\theta)&=\langle\Phi_\theta|H|\Phi_\theta\rangle.
+ \end{aligned}
+ \label{eq:variational-energy}
+\end{equation}
+The Hamiltonian and allowed configurations specify the physical model;
+this coefficient interface is shared by the optimizer formulations below.
+
+\subsection{Energy-Based VMC and Adam Updates}
+\label{sec:energy-updates}
+
+In energy-based training, variational Monte Carlo (VMC) supplies an
+estimate of the full energy gradient. Its Cartesian expression is
+\begin{equation}
+ g_j=\partial_{\theta_j}E
+ =\frac{2}{Z_\theta}\operatorname{Re}
+   \sum_x J_{xj}^{*}\bigl[(H-E)\psi_\theta\bigr]_x.
+ \label{eq:cartesian-energy-gradient}
+\end{equation}
+Thus $\delta E=g^{\mathsf T}\delta\theta+O(\|\delta\theta\|^2)$.
+For a sampled estimate $\widehat g_k$, the nominal parameter variations
+before any configured norm cap are
+\begin{equation}
+ \begin{aligned}
+ \Delta\theta_k^{\rm SGD}&=-\eta_k\widehat g_k,\\
+ \Delta\theta_k^{\rm Adam}
+   &=-\eta_k\frac{\widehat m_k}{\sqrt{\widehat v_k}+\epsilon}.
+ \end{aligned}
+ \label{eq:energy-parameter-updates}
+\end{equation}
+Adam uses bias-corrected first and second moments of this same energy
+gradient, with elementwise division \citep{kingma2015}; their definitions
+are given in Appendix~\ref{sec:adam-details}. These are choices of
+optimizer inside VMC, not different physical objectives.
+
+\subsection{Vector-Distance MinSR and SPRING Updates}
+\label{sec:shared-optimizers}
+
+MinSR and SPRING choose a parameter variation by fitting the
+wavefunction-vector change prescribed by an infinitesimal imaginary-time
+step. At the current parameters, define
+\begin{equation}
+ \begin{aligned}
+ r&=(H-E)\Phi,\\
+ T&=(I-|\Phi\rangle\langle\Phi|)J/\sqrt Z.
+ \end{aligned}
+ \label{eq:cartesian-tangent-residual}
+\end{equation}
+Here $T$ removes normalization and global-phase directions. A step
+$\Delta\theta=-\alpha d$ produces the phase-aligned variation
+$-\alpha Td$ to first order, which is fitted to $-\alpha r$.
+The resulting direction loss is
+\begin{equation}
+ \mathcal L_{\rm vec}(d)=\|Td-r\|^2.
+ \label{eq:vector-distance-loss}
+\end{equation}
+With $S=\operatorname{Re}(T^\dagger T)$,
+$f=\operatorname{Re}(T^\dagger r)=g/2$, and damping $\lambda>0$,
+our two direction choices, initialized with $d_0=0$, satisfy
+\begin{equation}
+ \begin{aligned}
+ (S_k+\lambda I)d_k^{\rm MinSR}&=f_k,\\
+ (S_k+\lambda I)d_k^{\rm SPRING}
+   &=f_k+\lambda\mu d_{k-1}^{\rm SPRING}.
+ \end{aligned}
+ \label{eq:distance-direction-equations}
+\end{equation}
+The first minimizes $\mathcal L_{\rm vec}(d)+\lambda\|d\|^2$;
+the second minimizes
+$\mathcal L_{\rm vec}(d)+\lambda\|d-\mu d_{k-1}\|^2$.
+Our MinSR control is memory-free and uses positive damping; it does not
+reproduce the spectral filtering of the original MinSR implementation
+\citep{chen2024}. SPRING retains a decayed raw direction
+\citep{goldshlager2024}, with $0\le\mu<1$ controlling the retained memory.
+Both use
+\begin{equation}
+ \begin{aligned}
+ \Delta\theta_k&=-\alpha_kd_k,\\
+ \alpha_k&=\min\!\left(\eta_k,
+       \frac{R_{\max}}{\|d_k\|+\epsilon_{\rm cap}}\right).
+ \end{aligned}
+ \label{eq:distance-parameter-update}
+\end{equation}
+$\eta_k>0$ is the nominal step multiplier, $R_{\max}>0$ is the applied
+step radius, and $\epsilon_{\rm cap}>0$ stabilizes the denominator.
+SPRING stores $d_k$ before this scaling. In practice, sampled weighted
+inner products replace the exact
+ones, and an equivalent sample-space solve is used
+(Appendix~\ref{sec:cartesian-sampled-fit}). All methods seek the same
+low-energy state: the energy-based updates use $g$, while the
+vector-distance updates fit a prescribed change in the state.
+
+\subsection{Wavefunction Parameter Settings}
+\label{sec:wavefunction-settings}
+
+The planned architecture comparison includes MLPs, Transformers, and GNNs.
+Using Eq.~\eqref{eq:neural-wavefunction} as their common coefficient map
+requires verification of each model's output interface. These mappings
+and the architecture settings remain to be documented in
+Table~\ref{tab:wavefunction-settings}.
+
+\begin{table}[ht]
+ \caption{Wavefunction parameter settings. Entries are intentionally
+ left blank pending the A100 configurations.}
+ \label{tab:wavefunction-settings}
+ \centering
+ \footnotesize
+ \begin{tabular}{@{}lccc@{}}
+  \toprule
+  Setting & MLP & Transformer & GNN \\
+  \midrule
+  Input encoding & & & \\
+  Depth / blocks & & & \\
+  Hidden width & & & \\
+  Attention heads & & & \\
+  Message-passing steps & & & \\
+  Activation & & & \\
+  Readout / pooling & & & \\
+  Real / imaginary outputs & & & \\
+  Initialization & & & \\
+  Trainable parameters & & & \\
+  \bottomrule
+ \end{tabular}
+\end{table}

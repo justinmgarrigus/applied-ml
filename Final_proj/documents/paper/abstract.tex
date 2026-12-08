@@ -1,0 +1,17 @@
+% Results-independent working abstract. The final version must state the
+% main measured finding after the experimental comparisons are selected.
+Cartesian neural quantum states provide flexible representations of many-body
+wavefunctions, but learning accurate ground states depends on how their
+parameters are optimized. We study this optimization problem within
+variational Monte Carlo for the transverse-field Ising model and a fractional
+quantum Hall model in the lowest Landau level. Imaginary-time evolution
+provides the physical starting point: stochastic reconfiguration approximates
+an infinitesimal evolution step within the tangent space of a neural
+wavefunction. We formulate a comparison of energy-based VMC updates, including Adam, a memory-free damped
+stochastic-reconfiguration baseline (MinSR control), and SPRING, which retains
+information from previous sampled update directions. Multilayer perceptrons,
+Transformers, and graph neural networks define the planned architecture
+comparison. The proposed evaluation protocol combines energy error, energy
+variance, ground-state fidelity where exact references are available, and
+computational cost, with matched architecture and sampling settings required
+within each optimizer comparison.

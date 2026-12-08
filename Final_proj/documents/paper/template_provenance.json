@@ -1,0 +1,29 @@
+{
+  "source_url": "https://media.icml.cc/Conferences/ICML2025/Styles/icml2025.zip",
+  "author_instructions_url": "https://icml.cc/Conferences/2025/AuthorInstructions",
+  "retrieved_date": "2026-12-02",
+  "archive_sha256": "9fe6c79d886fb20bacdbdcf53c4370d6604f5546b5f8383ae39e9d2c219e65d2",
+  "files": {
+    "icml2025.sty": {
+      "sha256": "a176cdb6c9a39dde2cba05731d79ac02d2fe078b8c5edad1a2b8ddac4fd43d36",
+      "bytes": 28139
+    },
+    "icml2025.bst": {
+      "sha256": "0ec3d5eb9b02efb7e0b44a32f3775882f42a743d0bdc618f34e6936309b98764",
+      "bytes": 27147
+    },
+    "fancyhdr.sty": {
+      "sha256": "b2fe599152ac8018b4fb9fd15d23a2a4333edc43b6289200afa3199b13048f54",
+      "bytes": 21006
+    },
+    "algorithm.sty": {
+      "sha256": "ab166def454ffae005796a1fbe46f52932a07476d64ea82f3c837a70a3ec71c2",
+      "bytes": 2302
+    },
+    "algorithmic.sty": {
+      "sha256": "cefd7a1195973a8404b12f201ead97af3e6983dac32d5b54efb976f54cda31d5",
+      "bytes": 7615
+    }
+  },
+  "note": "Official style files copied without modification. Working-draft notice and author display are configured in main.tex."
+}
