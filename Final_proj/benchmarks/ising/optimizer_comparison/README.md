@@ -5,6 +5,23 @@ Setup: periodic transverse-field Ising ring, `N=6`, `J=h=1`, RBM with 12 hidden 
 ED energy is evaluation only. Sampled methods use 250 updates x 128 IID Born draws;
 SA uses 10,000 exact-energy proposals (roughly equal wall time, not equal work).
 
+## Figures
+
+| Figure | Scope |
+|---|---|
+| [Seven-optimizer convergence](ising_convergence.pdf) | Stage 3 settings, with a damped MinSR control added. Curves show the median and min–max range across seeds 7–16. The six gradient methods run for 1,000 updates. SA shows its best-so-far error over the first 1,000 proposals of its original 10,000-proposal schedule. Errors below `1e-14 J` are clipped for display. |
+| [Training-time comparison](equal_time_summary.png) | Six methods across seeds 7–11. Calibration targeted 3 seconds, then assigned a fixed step count per method. Observed median training times span 1.23–3.20 seconds, excluding JIT and evaluation. |
+| [Sampled versus exact energy](train_vs_exact.png) | Seed 7 diagnostic. Orange traces show sampled batch energies for gradient methods, and blue traces show exact energies over all 64 configurations. The SA panel shows current and best visited exact energies. |
+
+Rebuild the convergence PDF with `python plot_ising_convergence.py` from this
+directory. It reads [the per-seed errors](ising_convergence_data.npz), with seeds
+and steps on the first and second axes. See the [MinSR settings](ising_convergence_minsr_settings.json)
+and [the other six settings](stage3_selected.json).
+
+The training-time experiment includes its [runner](equal_time_comparison.py),
+[calibration](fast_calibration.json), [tuning results](fast_tune_results.json),
+[selected settings](fast_selected.json) and [evaluation traces](fast_final_results.json).
+
 ## Stage 3 protocol (`fair_comparison.py`)
 
 - 40 random-search trials per method, same tuning seeds 101-105, continuous log-uniform

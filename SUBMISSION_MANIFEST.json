@@ -1,5 +1,5 @@
 {
-  "bytes_excluding_manifest": 46573405,
+  "bytes_excluding_manifest": 51891645,
   "contributor_handle": "PassengerAn",
   "excluded_local_content": [
     "legacy raw research trees",
@@ -8,7 +8,7 @@
     "secret/private paths",
     "files >=50 MB"
   ],
-  "file_count_excluding_manifest": 566,
+  "file_count_excluding_manifest": 832,
   "files": {
     ".gitignore": {
       "bytes": 328,
@@ -21,6 +21,30 @@
     "Final_proj/AGENTS.md": {
       "bytes": 3277,
       "sha256": "8c699737f3ddda8c8301794f0e7d1e29dead979f439483bd9542198fabbfc277"
+    },
+    "Final_proj/Adam/Ising/PHYSICS.md": {
+      "bytes": 140,
+      "sha256": "8cc43cf5649cae992549a4c75a086dc2a45c8674752c80af3078841f5f68d3fb"
+    },
+    "Final_proj/Adam/Ising/RUN_TRAINING.md": {
+      "bytes": 700,
+      "sha256": "22f3bd76fec7b4ba8a5dbcc67d33614a88f32d574c0de450d4ed20ba8f8192a4"
+    },
+    "Final_proj/Adam/Ising/results/README.md": {
+      "bytes": 205,
+      "sha256": "39e4dc95683bc14f5ca5057d2f8051ff1db0c1cc6a16a416548520df44e72528"
+    },
+    "Final_proj/Adam/Ising/training/PARAMETERS.md": {
+      "bytes": 544,
+      "sha256": "969cf9c3bbb7e5d87080c2ecafdad46e2459128bbf1c10ab76b872448f2517ef"
+    },
+    "Final_proj/Adam/Ising/training/run.py": {
+      "bytes": 324,
+      "sha256": "68d922c3c1b0038fc7a3b34d30821eca790d4fa04eac73c52fcc1cc8aa92387f"
+    },
+    "Final_proj/Adam/README.md": {
+      "bytes": 1065,
+      "sha256": "7aca777d28acbab082d373d31231446eb2ba03906712d943359f38d3758c36db"
     },
     "Final_proj/BUILD_REPORTS.txt": {
       "bytes": 5298,
@@ -166,9 +190,57 @@
       "bytes": 2085,
       "sha256": "486cf28214300b492a86e89ab795a9987368426c93dff8ba13c499f94b4a0af9"
     },
+    "Final_proj/Momentum/Ising/PHYSICS.md": {
+      "bytes": 153,
+      "sha256": "29b6c97929cc4124415eb18e4ff3381b4a2331236471ea53cbf2381cae6b0f7e"
+    },
+    "Final_proj/Momentum/Ising/RUN_TRAINING.md": {
+      "bytes": 595,
+      "sha256": "7ae215123ff9340b2aa3a8e081c57848fa31adc84d30abad06d786e4891abf27"
+    },
+    "Final_proj/Momentum/Ising/results/README.md": {
+      "bytes": 165,
+      "sha256": "60e08e72c0f57732683a23d009cbbf09b8a67ce15e8561521bb07f32c791732b"
+    },
+    "Final_proj/Momentum/Ising/training/PARAMETERS.md": {
+      "bytes": 450,
+      "sha256": "c2bb7ecabd0e71ba2f85192a99774157df8ec20e49a1e632042ac62c4f9988e7"
+    },
+    "Final_proj/Momentum/Ising/training/run.py": {
+      "bytes": 343,
+      "sha256": "3eadae6eb151f08b9a681e0cb51004a81629ef535a2c76043fc5f5b85059f466"
+    },
+    "Final_proj/Momentum/README.md": {
+      "bytes": 804,
+      "sha256": "743a966be913d7b1fbde62177e61c2a063b67b6fd7e528f45cc72d71cdcf87e1"
+    },
     "Final_proj/README.md": {
-      "bytes": 3425,
-      "sha256": "b42ed622afffa6bd237a53978d3bad02b673fb6483d3ef81da9ad1c700680329"
+      "bytes": 3904,
+      "sha256": "dc8c431033c519044315eeef7e7c2a4dab966ecf7a85bfcf98419db856103157"
+    },
+    "Final_proj/RMSProp/Ising/PHYSICS.md": {
+      "bytes": 143,
+      "sha256": "3e21c9bdffc56f505b471aea22bbb1d853fc7fd09bd69727b4b47d5b5870f384"
+    },
+    "Final_proj/RMSProp/Ising/RUN_TRAINING.md": {
+      "bytes": 712,
+      "sha256": "dff6b615fd85b7c130d10b39057044a186b40823e16c0a3fac2bbcfcde4f3db4"
+    },
+    "Final_proj/RMSProp/Ising/results/README.md": {
+      "bytes": 208,
+      "sha256": "8a05f92fb717a2fe2c798ebb1b5fa6e8a3d00b80a26b3bf4628d50f8bdb8e220"
+    },
+    "Final_proj/RMSProp/Ising/training/PARAMETERS.md": {
+      "bytes": 569,
+      "sha256": "9767f77d9e02f494b47c30b0bd69ce0e92954e34f4e3f3fe8020b33ea8baf53b"
+    },
+    "Final_proj/RMSProp/Ising/training/run.py": {
+      "bytes": 330,
+      "sha256": "ad2faeaba683c393b8a0580186fbe0b980eb10e9caf514d5b4d8e632f6332838"
+    },
+    "Final_proj/RMSProp/README.md": {
+      "bytes": 1071,
+      "sha256": "40c8a008cf3d0f92d7908a405f55c618668ecbf3b5da4e386f3e15f3623cc5be"
     },
     "Final_proj/SA/Ising/PHYSICS.md": {
       "bytes": 1353,
@@ -179,8 +251,8 @@
       "sha256": "f3ebaba340620aef7c17e56407856967f032953f5918a5baa2b8d1834efd77c1"
     },
     "Final_proj/SA/Ising/results/README.md": {
-      "bytes": 1200,
-      "sha256": "5648c1e46b2a790e284b131bbc40b404a1fd2d68e100223552e8368ef313ff62"
+      "bytes": 1428,
+      "sha256": "14b2192133b3943545be433b09569167da38765e6a58c922e6b60b21af1b2c58"
     },
     "Final_proj/SA/Ising/results/check_cpu_n6/best_parameters.npz": {
       "bytes": 1074,
@@ -219,8 +291,8 @@
       "sha256": "94265192476e19ccc67137675bf4bfe1f42aaa496b867016853328a6280607b0"
     },
     "Final_proj/SOURCE_CATALOG.json": {
-      "bytes": 98453,
-      "sha256": "c3fcbe0a1068d82a2f447b68a15f0ec9d9dc2c002fc18fb7a253379d4169d9e3"
+      "bytes": 152660,
+      "sha256": "d36d0e60b049b2ef50f09cfa090974cf6b7829fed9e5266847ce766289ab8929"
     },
     "Final_proj/SPRING/FQHE/PHYSICS.md": {
       "bytes": 1961,
@@ -1458,6 +1530,998 @@
       "bytes": 21131,
       "sha256": "fee7566ff5df8b814c970e561fe936ed09081eb1be480700aef035ef6447a764"
     },
+    "Final_proj/benchmarks/ising/optimizer_comparison/README.md": {
+      "bytes": 7420,
+      "sha256": "2f6a764c364bb84bb0f2bf1ebef801242b45064b8d102ef5673c69a29304b3f9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/equal_time_comparison.py": {
+      "bytes": 9128,
+      "sha256": "5be94b3958784e7ea950af20e97824dd26d9f29713758781d09a6495429dae02"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/equal_time_summary.png": {
+      "bytes": 158168,
+      "sha256": "9384227af603bb5f609b6c96b9a0d95b5b6c7883feb0f22a057032edf10025f6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/fair_comparison.py": {
+      "bytes": 6163,
+      "sha256": "031e625abea62efb5d5d47a8efeb289c2973c30c27970595720941fad8f91402"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/fast_calibration.json": {
+      "bytes": 780,
+      "sha256": "5382ae0270c91910e80ea199a148148f3387520e85b5f04350f04a5fe44e4386"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/fast_final_results.json": {
+      "bytes": 91834,
+      "sha256": "227bc564128f55572edc63596a0b68920d310d97dc61f444cdc7542339997c6e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/fast_selected.json": {
+      "bytes": 1931,
+      "sha256": "201de8415bdcaef14b83be63f61cf3cb3860a9f5e34905dcbbb8542f7338c2b3"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/fast_tune_results.json": {
+      "bytes": 34900,
+      "sha256": "50207ee64e36613cdbf080f19d56a8177ab11483e319b1bf69690b1d58beaa84"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/ising_convergence.pdf": {
+      "bytes": 158313,
+      "sha256": "2add1d0f8116ee1a9bf579b6abb8f38a3c9b6539a83f9132223892da57e374a7"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/ising_convergence_data.npz": {
+      "bytes": 341398,
+      "sha256": "8055d4388eef7eaa367f6feeda0c1582a4343e3b33681a6b24e92b34b5c32a9e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/ising_convergence_minsr_settings.json": {
+      "bytes": 280,
+      "sha256": "7e6368b3e32b00ba7ea33e8fa8ede4ef870f9cd1fad2953ea116186fddb064f4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/plot_ising_convergence.py": {
+      "bytes": 1952,
+      "sha256": "8971e30853c64fcdb39963d581c5e43ca0aac2c9a9e8d204119199e0548d0a5a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/run_comparison.py": {
+      "bytes": 2740,
+      "sha256": "9cc1822f5123ffc86099154d196d916f0e94cc037ff86617c638cc88db8cea9d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/diagnostics.pdf": {
+      "bytes": 22875,
+      "sha256": "39f61807fc9426ef1e36f3aed2f9cafff20804ef46a719650459035f6a021554"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/diagnostics.png": {
+      "bytes": 115028,
+      "sha256": "94dd395eec77991b82fc9fc27ed6375800f34e7e4566d2567c901000bc4ef48a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3cf1aa8d9e3bb32c61a895bbca4803417ecca0d9ffb856edeb86d924a513592f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "dcdaf27a82add62fac30bcf62ae682982e49975b574a24076a4554b5b8711523"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/metrics.json": {
+      "bytes": 2679,
+      "sha256": "1682ccc1d5400b9b6e894b77cfef6236ac4a08cd175df0d4fac27e1129fac6e4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "188c7bbac103532d914d8236b658b29793aacc11395994fba5bcd1914ed44c35"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed10/training.csv": {
+      "bytes": 2046,
+      "sha256": "cbc43a3a53f297854fad95e7fccb0fe41e3ac7341aac8c6b2834d42be1bac035"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/diagnostics.pdf": {
+      "bytes": 21389,
+      "sha256": "a30be4795287219c4f72684b74d52d8cec7e370c465bde08f329aced1db323c1"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/diagnostics.png": {
+      "bytes": 109493,
+      "sha256": "80c710dc9437cb116c8bee09207e79daeb0b25c755ae1d0bf48776d320c341b4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/gradient_check.json": {
+      "bytes": 283,
+      "sha256": "bc86817672ca9ed8eb4343eb6ae1e5cae145e099505d6851ddfbb3266ef750ae"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "71d64545bd8bd9a47e4763b246ab4b0c3a3f04099a72dfd02eb63226244f46c3"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/metrics.json": {
+      "bytes": 2659,
+      "sha256": "06f3d3e23e35c8462cdacf22ab39a46ae9af7b4d647ba3311a7e856a55f79548"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "3b946926e0900dc1ed1a07a55cafe5843cbb7b0b48b40c251aff97af81ac98ee"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed11/training.csv": {
+      "bytes": 2040,
+      "sha256": "f8258f802482fda3912fdf952865ea44c4c3354333aa4b1570d8c54ad512a87d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/diagnostics.pdf": {
+      "bytes": 21645,
+      "sha256": "95ff933baa158de202a72cadc28b4800150dec589360f9671623bc0202672d03"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/diagnostics.png": {
+      "bytes": 112504,
+      "sha256": "2ccf06826db3b58ab0306f8b94f74cd77c6ec7e4d01e182129ba319b18738b72"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3c91ac8925dff7d4821e23f2631fb797877d35e0df9710b660d73de72553e5d6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "b74b5f204e91ef9c61e5e6e52858b459fd0c7cc647c496fa25eb39a053150071"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/metrics.json": {
+      "bytes": 2675,
+      "sha256": "bbf48031c934ce29e230396bf6a749cc24a3ff51100fcc478349406a944c532a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "aa62f7aad47f901e2fbfba9db8842bfb262ae73e7d6431cd8f8083aa1d928538"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed7/training.csv": {
+      "bytes": 2064,
+      "sha256": "f55ee3eeb0b97b2f64c9ae148c9e899203ed2c3f8bdedf0c65f1196081ebd6d5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/diagnostics.pdf": {
+      "bytes": 21769,
+      "sha256": "d80fe57fcc60aa8e48957bf09603983b114195dd6dce0b6a61796edb2494ee3b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/diagnostics.png": {
+      "bytes": 112657,
+      "sha256": "53f9eb34f6d6b1f26679d9fc31add1f6886ff9d68c6812dc9eb1d5a4c37801f6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/gradient_check.json": {
+      "bytes": 303,
+      "sha256": "872a686bc85edad3fb3312f10d7c96b87b083c783724af4fca5bf1ac6f30c854"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "35ff17434b59bf8114533933f672f061bf48c4c221aeaef580c139ffcbe54710"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/metrics.json": {
+      "bytes": 2680,
+      "sha256": "b6d87f2ba2344a717d77cf4299b5c16240fcf7c9914646f9aee7588ca29c9f93"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "25da142e58109ed2e91a21890da9656a6194328b9c3dd0203927e893cef5cbd0"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed8/training.csv": {
+      "bytes": 2055,
+      "sha256": "d5ed5d12d230c133af7678c1120327bc8b3e1d251474277688fc154cfcf1aa13"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/diagnostics.pdf": {
+      "bytes": 21412,
+      "sha256": "88bf4110ca56d9e9e261b669d08813e3af26e2227b89259088c15e0cbf79244d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/diagnostics.png": {
+      "bytes": 109711,
+      "sha256": "6673a2ad4be93d4a9fa7a5c5b7cd0c302ab5d2fdbfc25c12d6a3b4d60ae7a97c"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/gradient_check.json": {
+      "bytes": 302,
+      "sha256": "119a2d224b94df4bccfa135834e45acf8c408d44f19c11482b790e02a92ce0c5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "4b2126e7b9aa3aca1ead5ee9b6ed94443e33c092b0e469c8574f0fd932b82be8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/metrics.json": {
+      "bytes": 2678,
+      "sha256": "31cb26f6e8897b5519a3d3fc2b3c6a47ce283afefae467e1fbdf6d29f3b2f0b5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "e41ccd1e8aa0a935910f98c25f3df6cb285425b1e8eb641c55390f71c176906e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/adam_lr0.03_seed9/training.csv": {
+      "bytes": 2038,
+      "sha256": "d6123c90a2b22f50e94176c378f476a11a6bbae0235be563a566482933fdbc80"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/diagnostics.pdf": {
+      "bytes": 23192,
+      "sha256": "8ceba4579281bbf629613c7db8d04e67a81837bcdeeea9d32a21e63bc000f0f0"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/diagnostics.png": {
+      "bytes": 118382,
+      "sha256": "88e9ebe043f315ddd0262f9a9b78683dd99e021c2e41fdab725dc970c1f2a575"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3cf1aa8d9e3bb32c61a895bbca4803417ecca0d9ffb856edeb86d924a513592f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "dcdaf27a82add62fac30bcf62ae682982e49975b574a24076a4554b5b8711523"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/metrics.json": {
+      "bytes": 2682,
+      "sha256": "d734efe9a5f4588ed90c1e74c205aad4f2f833e8e1cc5d0276d6085acb5a40f9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "de57ffa0bbf534656a542b87a4ee6c6648516cb96fa03d0240ffed2ea1dca446"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed10/training.csv": {
+      "bytes": 2031,
+      "sha256": "2649c9080e92b97ae35d25ebe706f69a74bea1f283e6e4ff38d2f83458ef2862"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/diagnostics.pdf": {
+      "bytes": 21721,
+      "sha256": "3e615b5916d812e2716a7c92761f96cbdea3d7f8c3ad02be3f5989dfffd0db62"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/diagnostics.png": {
+      "bytes": 109505,
+      "sha256": "2a51a04415e10da8c4a985a8ecef9a786a334c51da9ada291ac572ecb3efad7a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/gradient_check.json": {
+      "bytes": 283,
+      "sha256": "bc86817672ca9ed8eb4343eb6ae1e5cae145e099505d6851ddfbb3266ef750ae"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "71d64545bd8bd9a47e4763b246ab4b0c3a3f04099a72dfd02eb63226244f46c3"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/metrics.json": {
+      "bytes": 2663,
+      "sha256": "cccab28faf5f2f9533a60181229358aef37ac9516460151f23ce32b580e74ab6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "0793dc20a055fb5023684a8debe57ebfb6e6289e0980219f30db94e54cf86ecb"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed11/training.csv": {
+      "bytes": 2031,
+      "sha256": "e105729364e58346eb333c51ce5cdbdcc07d31dcaa5a14abcb28c9d3099e6f45"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/diagnostics.pdf": {
+      "bytes": 22547,
+      "sha256": "61bc5727df4c9de268bbecaf4c04e1823f6928974305ae517dd06bc7604fd867"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/diagnostics.png": {
+      "bytes": 115294,
+      "sha256": "e5302f373d28d28490d3945a47650f805072abbcb9c5fcd004a59486d9629d69"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3c91ac8925dff7d4821e23f2631fb797877d35e0df9710b660d73de72553e5d6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "b74b5f204e91ef9c61e5e6e52858b459fd0c7cc647c496fa25eb39a053150071"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/metrics.json": {
+      "bytes": 2677,
+      "sha256": "279e9b5422ed2137c8f1525e1b1abb6618fc2e0c2ddf99e237a958a1cbdfd82d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "7ff6d8730045e53b98660e7c4e7f0dcb6c96b2d4598c43376db24b32acf7bbca"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed7/training.csv": {
+      "bytes": 2035,
+      "sha256": "2f8bae2c4ba62bf4cd722a5316c9a398d9327122dccd3ffd0ece3737d8625b5a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/diagnostics.pdf": {
+      "bytes": 22587,
+      "sha256": "b24fd71a37fa62f6c77826a2caa6b0417bbfffb4e76e91fe991abf51ffe89b21"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/diagnostics.png": {
+      "bytes": 111780,
+      "sha256": "29d5c6b32de911ce52023264fa81a92d4aaaad7262bc0ba7bb9ba9147d6fa0df"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/gradient_check.json": {
+      "bytes": 303,
+      "sha256": "872a686bc85edad3fb3312f10d7c96b87b083c783724af4fca5bf1ac6f30c854"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "35ff17434b59bf8114533933f672f061bf48c4c221aeaef580c139ffcbe54710"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/metrics.json": {
+      "bytes": 2685,
+      "sha256": "0a6fb5e04702edb2002a08b1a1e6e33d034a1031149b44b68b9f83faa221eb7c"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "eaa98680b8acfd3b39d4f62e74e14dacb858bc4d477ceecd76d52dd4d547ea5e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed8/training.csv": {
+      "bytes": 2041,
+      "sha256": "bd314def5eb42cd0852c71ca6fd464a0614a20590b4cb6452b78df16cad69466"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/diagnostics.pdf": {
+      "bytes": 22273,
+      "sha256": "c4e2248f7dbd08cbea9eee76fa9f32b2a1bbb4de35fe918ecf67d44587e44757"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/diagnostics.png": {
+      "bytes": 111828,
+      "sha256": "c909d1f3680bca2b39a10ad81968e84fccbe2dcc50354429e7c638a9f5c8dc9b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/gradient_check.json": {
+      "bytes": 302,
+      "sha256": "119a2d224b94df4bccfa135834e45acf8c408d44f19c11482b790e02a92ce0c5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "4b2126e7b9aa3aca1ead5ee9b6ed94443e33c092b0e469c8574f0fd932b82be8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/metrics.json": {
+      "bytes": 2678,
+      "sha256": "1b21c1ff6428fdf4ee1090a6cc3325ec0ae05b1f837ee02e3e4c7c29d103528b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "cf0c1020edb11c2bdc124924230046bd59e905799f9520578f6ea7a8e854f513"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/rmsprop_lr0.003_seed9/training.csv": {
+      "bytes": 2024,
+      "sha256": "96ecab3159ea00e78df32fcb8d7544ff8a13e553edcd9ef939feb2c327bdaac4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/diagnostics.pdf": {
+      "bytes": 22910,
+      "sha256": "465a8c3dfbe6d8c8cb1f03232aec06a3f5526d671a6013435138de89d80860a9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/diagnostics.png": {
+      "bytes": 111130,
+      "sha256": "3c8af1619a8a96990712435af8b1746477761cb6d5273dba8abd60b5ba67e115"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3cf1aa8d9e3bb32c61a895bbca4803417ecca0d9ffb856edeb86d924a513592f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "dcdaf27a82add62fac30bcf62ae682982e49975b574a24076a4554b5b8711523"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/metrics.json": {
+      "bytes": 2636,
+      "sha256": "d82cd468178c2c12e505fd2b73a46b25f366fed8fec787b4cb594a2981d7d988"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "7561733c36487d3c39672bc80140b458ed55900527dc924d54cfddccacc5faee"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed10/training.csv": {
+      "bytes": 2029,
+      "sha256": "c8ccf031f57262e4ae757cf794ab3d4df4e7e9722d0bcf84b0d1700f53ceb2df"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/diagnostics.pdf": {
+      "bytes": 21380,
+      "sha256": "3c810954d422423011d4c25d56413b5f3e64409d9d7d7763c103f821482f68fe"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/diagnostics.png": {
+      "bytes": 105664,
+      "sha256": "8d46194b6ed41b75337b5b7e0612ef3466b811771bdf5852d24170913437946f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/gradient_check.json": {
+      "bytes": 283,
+      "sha256": "bc86817672ca9ed8eb4343eb6ae1e5cae145e099505d6851ddfbb3266ef750ae"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "71d64545bd8bd9a47e4763b246ab4b0c3a3f04099a72dfd02eb63226244f46c3"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/metrics.json": {
+      "bytes": 2620,
+      "sha256": "63433cfdc5a87b8338c57f41d1ada1f5168278026cb84d39302b287d6b272caf"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "0bb7be13c9c2aa755977d5ec5dbb3f8f2899c6020dcf46da5f831cbdea928cf7"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed11/training.csv": {
+      "bytes": 2052,
+      "sha256": "6cd7bccf442667cd09814d7b3f8763282b5b1c3f13126066f11505c4b0606c4e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/diagnostics.pdf": {
+      "bytes": 21657,
+      "sha256": "5b0725d513a5d96a82bb0d4dd7fa6c65be995d925d5f2e8f7b4aa76b5fac01db"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/diagnostics.png": {
+      "bytes": 104879,
+      "sha256": "0059139dff57b254debeefc2a5d0e50b425e97595287836a08b3c425a9415cc7"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3c91ac8925dff7d4821e23f2631fb797877d35e0df9710b660d73de72553e5d6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "b74b5f204e91ef9c61e5e6e52858b459fd0c7cc647c496fa25eb39a053150071"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/metrics.json": {
+      "bytes": 2636,
+      "sha256": "74531be6fb3666feb4f94b7ba903f414dfa808277f2573eef42abd7059ff4d2a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "e8afa8bb88635a6c6ee6bda19e8eda1d52b72c4b611a4572b11beb322222e63e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed7/training.csv": {
+      "bytes": 2056,
+      "sha256": "2eac9e77473494c35395baf9faa4634403b16f9c6014c509c65a47a1ffea4915"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/diagnostics.pdf": {
+      "bytes": 21775,
+      "sha256": "d0a49763a4efee968ab539367144fdd1c5100d1da0b7308705a281a3bbf648bf"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/diagnostics.png": {
+      "bytes": 110839,
+      "sha256": "21b2556f5be84754c2524b65fd8998f24bac8b027d5e6712346847438a8f0d91"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/gradient_check.json": {
+      "bytes": 303,
+      "sha256": "872a686bc85edad3fb3312f10d7c96b87b083c783724af4fca5bf1ac6f30c854"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "35ff17434b59bf8114533933f672f061bf48c4c221aeaef580c139ffcbe54710"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/metrics.json": {
+      "bytes": 2639,
+      "sha256": "7a5b032f075a18596cb1b35c23449694f9840fdf95a4880b523d3fdcbc160334"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "7a2b6770d0a72b5c27d31ae83b602b5083f47171d06bef63ce5d47cc4ab76046"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed8/training.csv": {
+      "bytes": 2045,
+      "sha256": "451e4569758ab83951a02e1fa122a8f546dbbd602809eea8d05344a36838b1e8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/diagnostics.pdf": {
+      "bytes": 21424,
+      "sha256": "5306120f48876e0b0f9d232aaffcc88f2b8b2ea2fa08ef8401dfe0a30b27dd0a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/diagnostics.png": {
+      "bytes": 106867,
+      "sha256": "ad4e85dee32e616fc3a5f90639572f8b4a517957bb7b51b1f66e3c0cf1939add"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/gradient_check.json": {
+      "bytes": 302,
+      "sha256": "119a2d224b94df4bccfa135834e45acf8c408d44f19c11482b790e02a92ce0c5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "4b2126e7b9aa3aca1ead5ee9b6ed94443e33c092b0e469c8574f0fd932b82be8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/metrics.json": {
+      "bytes": 2635,
+      "sha256": "9a01d3609bf4be8a12814af9901ae44c7f916f1e5e7a8a39f53a7f812a21ee9c"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "68e2148cd29b7779536ab285d91c8ead1afbe6a7784b4cc15331ffb00ba0537d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/sgd_lr0.1_seed9/training.csv": {
+      "bytes": 2040,
+      "sha256": "7241f4957d2a8800f6900a93fb6a99ebe8a7431b4b43e9b752ab639cc1a74a0b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/diagnostics.pdf": {
+      "bytes": 24664,
+      "sha256": "06ab099053193c62ff48b44a817e0691cf68b06a15e4cf6e0958b9f8063afc18"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/diagnostics.png": {
+      "bytes": 126725,
+      "sha256": "9f5c082d0bd60b416743705ae78d733d2e7041095fad63f7ccc281e0fcaae04a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3cf1aa8d9e3bb32c61a895bbca4803417ecca0d9ffb856edeb86d924a513592f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "dcdaf27a82add62fac30bcf62ae682982e49975b574a24076a4554b5b8711523"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/metrics.json": {
+      "bytes": 2632,
+      "sha256": "228e6692aead422244f388ccb84925700d6923bd6e742feeea9ab33e68ca9974"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "a0897a3873030632b7dd999d067c6220e3eb8fb6f0422eed007f6ad061b017e7"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed10/training.csv": {
+      "bytes": 2073,
+      "sha256": "3b420c884b18e55162fc85b0ae9e869633b3408976eb03977ecbe65166d49b3f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/diagnostics.pdf": {
+      "bytes": 24524,
+      "sha256": "1ea0e5126b70fa11591efc7ade57f5fb4d5a3154010c7198423dc2fd7370b154"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/diagnostics.png": {
+      "bytes": 124751,
+      "sha256": "03a5a12ec958399643f6275ff60820cfd8b378510c576420e18dd9a1eb8a9447"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/gradient_check.json": {
+      "bytes": 283,
+      "sha256": "bc86817672ca9ed8eb4343eb6ae1e5cae145e099505d6851ddfbb3266ef750ae"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "71d64545bd8bd9a47e4763b246ab4b0c3a3f04099a72dfd02eb63226244f46c3"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/metrics.json": {
+      "bytes": 2612,
+      "sha256": "dd9ea2e4796ce65e1f08e36e8b2be03bab40231355c82c30700d5caa7c383752"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "c448f661dc37458c968f6ba8eb37605f5b496108cb64f63092395c6d259bf452"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed11/training.csv": {
+      "bytes": 2077,
+      "sha256": "5f88fcd7268a70ba5b4a8463f0bc7b2c507480a62af5cecd4e92710c0166a06c"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/diagnostics.pdf": {
+      "bytes": 23026,
+      "sha256": "4ff7348be51ca2460c9cd23b6b66a7634d878be0e3105bf8108997e76151d78b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/diagnostics.png": {
+      "bytes": 116770,
+      "sha256": "62c4173192e687c11abf66ddac2481741a31da148edac414e5c415528216c857"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/gradient_check.json": {
+      "bytes": 301,
+      "sha256": "3c91ac8925dff7d4821e23f2631fb797877d35e0df9710b660d73de72553e5d6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "b74b5f204e91ef9c61e5e6e52858b459fd0c7cc647c496fa25eb39a053150071"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/metrics.json": {
+      "bytes": 2624,
+      "sha256": "14c4c1f37502fda2a9d370682935974b94566abbca1aa13092f2e8740819408a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "ef8bcd9cae0c56433ed192a75d4fbdddea0c93485e0af222380a36cb72e5c58e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed7/training.csv": {
+      "bytes": 2055,
+      "sha256": "240cc117db096473594b44f1570b4cf849796a7ed20eede786c29ed83b0c8148"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/diagnostics.pdf": {
+      "bytes": 23096,
+      "sha256": "5cf8bc065077d5ceafb1b28dad40544ff6f8cb4a964f4497e46f67597cc2464e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/diagnostics.png": {
+      "bytes": 120184,
+      "sha256": "a866288aea2ef683426cd66681e92645a3a73d28a727f73a1c6903aaa4ebb815"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/gradient_check.json": {
+      "bytes": 303,
+      "sha256": "872a686bc85edad3fb3312f10d7c96b87b083c783724af4fca5bf1ac6f30c854"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "35ff17434b59bf8114533933f672f061bf48c4c221aeaef580c139ffcbe54710"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/metrics.json": {
+      "bytes": 2628,
+      "sha256": "d54c39f91ba215c194f9cfacf17e2068b0c3dcd59572a0ad690d5ddcf4b5c2b8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "1987d91cec779f900cf83e033d60f1f549f0c1517199f25a45933e1ca41e07f2"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed8/training.csv": {
+      "bytes": 2066,
+      "sha256": "c918aac1d7459f0ad5957cecaf45a36577275d3c09dc76ff51919fd8cd6ef8e5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/diagnostics.pdf": {
+      "bytes": 22238,
+      "sha256": "5967688ca4d8672d1fa0a0f72845cdef04cfdc2082cae9fe3a6a47e72f86c1a1"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/diagnostics.png": {
+      "bytes": 112499,
+      "sha256": "deeb6564575957f6d3acc69621c5fba97637fa682735cf6ab0fe5dd310cf688b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/gradient_check.json": {
+      "bytes": 302,
+      "sha256": "119a2d224b94df4bccfa135834e45acf8c408d44f19c11482b790e02a92ce0c5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/gradient_check.npz": {
+      "bytes": 3430,
+      "sha256": "4b2126e7b9aa3aca1ead5ee9b6ed94443e33c092b0e469c8574f0fd932b82be8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/metrics.json": {
+      "bytes": 2633,
+      "sha256": "3d87e6ccc36c185e9222d408f06caa1bc211ef152491c14db1381528e6dfe942"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/trained_parameters.npz": {
+      "bytes": 1074,
+      "sha256": "e25331306572246a8cd1ff8b7fafc76d92f04f7ec68e2593804b7dca69474f2f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final/spring_lr0.1_seed9/training.csv": {
+      "bytes": 2077,
+      "sha256": "74d93deb0f15ad0c51310642e968a9d8a31865efb2ff1abf74de148c2ed6c79a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_final_results.json": {
+      "bytes": 4064,
+      "sha256": "a82487c0646cb9cf7dfb6bdd43660f0f3be77137bbff71e5c08b70eb845acafb"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage1_tune_results.json": {
+      "bytes": 9764,
+      "sha256": "f470c5387d7d551b41edf7109b04e72c72b78413d13278d9103a46bbb05dafaa"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/adam_beta20.999_lr0.1_max_norm1000_seed10/metrics.json": {
+      "bytes": 2923,
+      "sha256": "14623cd41ef65012db0fb354d54b7977b89399cc7d51e28c1d970e31cb043c39"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/adam_beta20.999_lr0.1_max_norm1000_seed11/metrics.json": {
+      "bytes": 2905,
+      "sha256": "429308403991df3da3d5a810290c944d12a6db3cd80fcebb47928273fb938d2c"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/adam_beta20.999_lr0.1_max_norm1000_seed7/metrics.json": {
+      "bytes": 2924,
+      "sha256": "e78557b3a3519ed97d83b1ec5776b2bd561021611679282cd85796b4465c2ccd"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/adam_beta20.999_lr0.1_max_norm1000_seed8/metrics.json": {
+      "bytes": 2929,
+      "sha256": "65aba5a458550c589aa977222406dc8ae4dcd621a7740ce396163f302ecb318a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/adam_beta20.999_lr0.1_max_norm1000_seed9/metrics.json": {
+      "bytes": 2925,
+      "sha256": "99ab88b65c0cf3d356a3425a1426895f4b33c4b21aa541bfef7e413533aae115"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/rmsprop_decay0.999_lr0.003_max_norm1000_seed10/metrics.json": {
+      "bytes": 2938,
+      "sha256": "8a9edb7f3805e9fb153cb84b2244e679d6e47a0ae7c1ba838fac66c045d3c5cd"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/rmsprop_decay0.999_lr0.003_max_norm1000_seed11/metrics.json": {
+      "bytes": 2920,
+      "sha256": "74cfc93a0f8fb9fd2fad3cfadf5f656c30e9909b156a552e0317f8835537dea1"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/rmsprop_decay0.999_lr0.003_max_norm1000_seed7/metrics.json": {
+      "bytes": 2931,
+      "sha256": "d50ebae4c40449ee3cd4158ec67548ba9b636da0b180b95dab9d28d3b21d2fd9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/rmsprop_decay0.999_lr0.003_max_norm1000_seed8/metrics.json": {
+      "bytes": 2940,
+      "sha256": "cb7ca6dcc90d392ec035be39858ec46638fa46a1504e2ee35006248a2d3902c8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/rmsprop_decay0.999_lr0.003_max_norm1000_seed9/metrics.json": {
+      "bytes": 2934,
+      "sha256": "3e122b2f2a0304dbeb55bc0897132bd22ed907beca3d673bf1043bca2901f247"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sa_final_proposal_scale0.012723_final_temperature7.33e-06_proposal_scale0.09918_temperature0.002364_seed10/metrics.json": {
+      "bytes": 2584,
+      "sha256": "3093cdc97b1fa2befd411cb271cb1b262fe0f17c3ee43a60506bf05159bceebf"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sa_final_proposal_scale0.012723_final_temperature7.33e-06_proposal_scale0.09918_temperature0.002364_seed11/metrics.json": {
+      "bytes": 2582,
+      "sha256": "ff7a536100272b6c2677659cdfd562e51b6ddfb793e502a97a587d3d87d0c258"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sa_final_proposal_scale0.012723_final_temperature7.33e-06_proposal_scale0.09918_temperature0.002364_seed7/metrics.json": {
+      "bytes": 2580,
+      "sha256": "4f88f8c1efab05f977b43a7788f14d5fc0a6d77087d7a97f91c636366d9145e4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sa_final_proposal_scale0.012723_final_temperature7.33e-06_proposal_scale0.09918_temperature0.002364_seed8/metrics.json": {
+      "bytes": 2582,
+      "sha256": "8b10c85e6af33c82e51de376a55f8a5e64e23ef248107fc5904938f614719d20"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sa_final_proposal_scale0.012723_final_temperature7.33e-06_proposal_scale0.09918_temperature0.002364_seed9/metrics.json": {
+      "bytes": 2581,
+      "sha256": "06e3e6de67cdf30a441081ba2593c43b56d05854bbfdc5134ce1cd299adc3374"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sgd_lr0.1_max_norm0.3_seed10/metrics.json": {
+      "bytes": 2864,
+      "sha256": "e1c62cb74eb59154c3e8842a107f3808a6c051cc5bd97c8a4af94edb2e0048fb"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sgd_lr0.1_max_norm0.3_seed11/metrics.json": {
+      "bytes": 2847,
+      "sha256": "8260048a4773a60189bf04497f5a53d422b4b3305abf9538a32e6f2ed89cb539"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sgd_lr0.1_max_norm0.3_seed7/metrics.json": {
+      "bytes": 2863,
+      "sha256": "4b939c3197c5a42aa3b963112f2fc5a390712ce5c08b3f2709225880178871e4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sgd_lr0.1_max_norm0.3_seed8/metrics.json": {
+      "bytes": 2868,
+      "sha256": "43b786ad31257e979f13d72ac57932acb4f69d5a18decb898f0e200fe829b492"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/sgd_lr0.1_max_norm0.3_seed9/metrics.json": {
+      "bytes": 2860,
+      "sha256": "d12bc5d1e5e00c551d133ce0df54b309b90d0dd0b0402e85fc09304bac62cab3"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/spring_damping0.0001_lr0.03_max_norm0.3_seed10/metrics.json": {
+      "bytes": 2880,
+      "sha256": "5c682998b1783b7af62b477517cd7f5f4dd2f03bc9759d567fdf390e45192bb2"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/spring_damping0.0001_lr0.03_max_norm0.3_seed11/metrics.json": {
+      "bytes": 2860,
+      "sha256": "92aea8a7ab5824706f8a199d1c3162e56930fb682986682d9d0a073e0c0907d9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/spring_damping0.0001_lr0.03_max_norm0.3_seed7/metrics.json": {
+      "bytes": 2872,
+      "sha256": "d675917827990ee2b4be716d118f86495a8953417c89c76b15ff4fe2eb39b96f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/spring_damping0.0001_lr0.03_max_norm0.3_seed8/metrics.json": {
+      "bytes": 2881,
+      "sha256": "968092734db7ff01bd5a5676b0ac7895f69592a903ec789bd7fd3c8b15dacde5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final/spring_damping0.0001_lr0.03_max_norm0.3_seed9/metrics.json": {
+      "bytes": 2875,
+      "sha256": "9d61f24d9ee5f5f3e366d2ca934cdfd8ae96fdd9206b6422be6e9d82578f69e4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_final_results.json": {
+      "bytes": 8132,
+      "sha256": "25090242dadf34b9d62cb795721fae97cf38d93076e41981bfb25d01df7659d9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_selected.json": {
+      "bytes": 1108,
+      "sha256": "8ce720a2835d4d6e9984aed8301c98f421011eceed97c21e8ce7f948ad1a66d6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage2_tune_results.json": {
+      "bytes": 194064,
+      "sha256": "2425d8aacdf68415200a384136785adf3591793a871b3e1e67df298b9b32c004"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_56088532_seed10/metrics.json": {
+      "bytes": 2925,
+      "sha256": "e79fd42355b82195108a450c9012a638addf1e8801bdd3f1a98043e32de2479d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_56088532_seed14/metrics.json": {
+      "bytes": 2927,
+      "sha256": "020572d76260ab9530b4cb61a35bc020a32a68b0f6cd2f1dd5f0b1f764cb192d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_64620604_seed13/metrics.json": {
+      "bytes": 2924,
+      "sha256": "164752d66cb8872df126066f2994995f91c9e8068f41f09f1535047586c46a07"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_64620604_seed9/metrics.json": {
+      "bytes": 2924,
+      "sha256": "7c741eb31906f4ddd8e895021cf3fea4e9624fa5fa1271c5ab274263a7d42a08"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_7207218_seed12/metrics.json": {
+      "bytes": 2928,
+      "sha256": "a41ecb79d1b2ea96edc25dafdbf16e0546e7a485e7599fe471578b7f7fc019e5"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_7207218_seed16/metrics.json": {
+      "bytes": 2926,
+      "sha256": "f3a21602af837057e5496ea693dcaecac24053f5691a7a572a3073a619f08ee1"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_7207218_seed8/metrics.json": {
+      "bytes": 2927,
+      "sha256": "84ef5a76f4b4ae7a4be17c62b006a6a55e3b34750ee7c6508241468511cdf567"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_964061_seed11/metrics.json": {
+      "bytes": 2908,
+      "sha256": "ca75341fd2d2051909063c240f32dcbea22cdfba1cb9c94441cc7f4262351b3e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_964061_seed15/metrics.json": {
+      "bytes": 2928,
+      "sha256": "940fe2f8408bc86a7d19d8a7dae4796482b67f250c4174eec764dd56a326ec33"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/adam_964061_seed7/metrics.json": {
+      "bytes": 2922,
+      "sha256": "f12612f50fc408a556e5ae3041db094ed5f153eb05dd2cdf3149d308b4cb26d7"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_39287609_seed10/metrics.json": {
+      "bytes": 2931,
+      "sha256": "418b2e7c043a2ca19a45c781163250a1d9abcc56317bdf4bc763f70a69fab4d4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_39287609_seed14/metrics.json": {
+      "bytes": 2934,
+      "sha256": "e51336e1a43f503c9eff812510fe734baecc94fd163c8a498b63e3710f07bbfe"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_53719763_seed13/metrics.json": {
+      "bytes": 2934,
+      "sha256": "c2f7e44c3ea854cdc1201a5a7dd900314c121bb3a2eb1d04a3b5782d1c0310e1"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_53719763_seed9/metrics.json": {
+      "bytes": 2936,
+      "sha256": "7e7baf71bb251113abb9d8312ae5a1777cb362f30e6030d228e6998e81185acd"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_73240405_seed11/metrics.json": {
+      "bytes": 2915,
+      "sha256": "6f39c92490bdc289b893edfc3d8b89adc48be527d0ae1083def179cc2573fbbe"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_73240405_seed16/metrics.json": {
+      "bytes": 2935,
+      "sha256": "5122949a3d906bfc997f68df2461d352f1a3da8a0606312aa1b10631b405cd00"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_73240405_seed7/metrics.json": {
+      "bytes": 2929,
+      "sha256": "6af14b7d038a280a910371f23e9f8333c634d2d4956a98d8cb2a57c7dd291442"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_99270191_seed12/metrics.json": {
+      "bytes": 2935,
+      "sha256": "6bcf31e9da506e9df7806f6459eb00a532937569637a48dc6b1e1bfb92fecf37"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_99270191_seed15/metrics.json": {
+      "bytes": 2923,
+      "sha256": "35369bbfd147194fe8b6a25ce4d2b3af510d91ee7982c465a77abbfe620f5df1"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/momentum_99270191_seed8/metrics.json": {
+      "bytes": 2932,
+      "sha256": "36af4147fe73c2f9a66af29fd82abb3af6116cfaf082de6d313e7a3f93fbad9e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_11005802_seed12/metrics.json": {
+      "bytes": 2935,
+      "sha256": "ad3090d07576afd372ca1a4be101e1bb6aa1483c7f2932561b42ec5705ae0560"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_11005802_seed16/metrics.json": {
+      "bytes": 2935,
+      "sha256": "e2476b7e23c7a7d8bc9f1d8ae41acf77ca14e343dcb301cdcf5d1580d0396372"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_11005802_seed8/metrics.json": {
+      "bytes": 2934,
+      "sha256": "64e6bd52ba5df2a69fa51a74fca911554d8810c994d99cac458f49a2fc1483ac"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_19709426_seed13/metrics.json": {
+      "bytes": 2928,
+      "sha256": "0a746cb1781ebbcd8b620af5de56e5420f43d46c77011d33e9975193122bc0cb"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_19709426_seed9/metrics.json": {
+      "bytes": 2930,
+      "sha256": "ee065953157157358d3085a5488fa1b10c77526a722876a4ef706e19d2383df6"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_48571794_seed11/metrics.json": {
+      "bytes": 2916,
+      "sha256": "283bde871b0bd0f77a3039d8620da45feb7275c3a821647a3946e9c38c9c4c17"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_48571794_seed15/metrics.json": {
+      "bytes": 2935,
+      "sha256": "7727a6d6b56df8f61ac573cae85a3e7906d47aaa7cab55f29ef1c3db3d8022ff"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_48571794_seed7/metrics.json": {
+      "bytes": 2928,
+      "sha256": "c376749fd3f31110b595a2d3d295d2522ce9c674418406b0f4c5ac97f8987b3a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_79341772_seed10/metrics.json": {
+      "bytes": 2932,
+      "sha256": "2daf414d709217bdc6147d5af3b6151149c734523af6695d477bb254a59f2892"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/rmsprop_79341772_seed14/metrics.json": {
+      "bytes": 2930,
+      "sha256": "9b61684228a7c0a1481227b741ee2853900edcd516b64ae3b1af383ce6080680"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_20840295_seed13/metrics.json": {
+      "bytes": 2494,
+      "sha256": "3a48f527eecf48fe7ea4fd31b09d4bf7499f83ad5c050b766f406f7f9d4d0b14"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_20840295_seed9/metrics.json": {
+      "bytes": 2491,
+      "sha256": "9321f9e9c5066b5f6cd284b7ec40829ef32f2699b6879c869cf5fccfabec94d9"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_21470913_seed10/metrics.json": {
+      "bytes": 2493,
+      "sha256": "e6ce801aeda7393f82a70ae09f329e30d31dfa47b3780403418bf28334c90bf4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_21470913_seed14/metrics.json": {
+      "bytes": 2491,
+      "sha256": "7c70a6bd367762ce52dc80332044ee55a1f611dfb0bafe2e91157afaf469f753"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_76544400_seed11/metrics.json": {
+      "bytes": 2493,
+      "sha256": "4482ea2f1aea35f87f95d6eb29546c5f6e573733b897cce5c568eb3699ae08e4"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_76544400_seed15/metrics.json": {
+      "bytes": 2493,
+      "sha256": "4ed137152ed4200d132791029c6015aa1cb3ea482207cdcf68773b0940a63a74"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_76544400_seed7/metrics.json": {
+      "bytes": 2489,
+      "sha256": "4f942eb9c170d69adda3bb03323a1100cc0330ce60b36ac9922f108285be8174"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_83684539_seed12/metrics.json": {
+      "bytes": 2491,
+      "sha256": "1f8a3c5df629032a1d4faf45df4f7900219b455ae79915885d493de192f2e63d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_83684539_seed16/metrics.json": {
+      "bytes": 2494,
+      "sha256": "c8ebec1a7ceab1357a555dcf0b92ba2a7d0a0bf67d18be7b3f7451cf5d075f65"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sa_83684539_seed8/metrics.json": {
+      "bytes": 2493,
+      "sha256": "7ae2e4d2894f57f7247061eb05a29a2ded8ec160bd0dce305f445c36f47ca987"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_36869476_seed10/metrics.json": {
+      "bytes": 2880,
+      "sha256": "c76ccd67b6d135c37cd76e5a7c0a06a495449ab0a7f201530c4ad8522d7b5b3d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_36869476_seed14/metrics.json": {
+      "bytes": 2881,
+      "sha256": "f7a79d816846e2c641b61f9fdbdaee629855f0d0c83da57361e53cb5fc141692"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_64362593_seed13/metrics.json": {
+      "bytes": 2881,
+      "sha256": "1fafaf4a7e8981c75712a4ae00ba261aa96acdd86f017ea9174c2fa6174d6eda"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_64362593_seed7/metrics.json": {
+      "bytes": 2879,
+      "sha256": "e74bf47e30dac67535772e322d38c08dcebf618df81f6e4b1882d35f5d8f7a41"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_64362593_seed9/metrics.json": {
+      "bytes": 2879,
+      "sha256": "4063420ea05ae94a4d1f72e04613f836bcf2696e53ac92563ad10af3cbfc84e0"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_93810425_seed12/metrics.json": {
+      "bytes": 2880,
+      "sha256": "d244190b7c5d5fa5fedd9a5a85abe4d76daa4a498007bd932ab948ae55305495"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_93810425_seed16/metrics.json": {
+      "bytes": 2882,
+      "sha256": "bc962cdf4d8cdc2764da74247c850ea389d3ebe71974a338b3f02fae5d35071f"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_95504686_seed11/metrics.json": {
+      "bytes": 2863,
+      "sha256": "1cc4cd8bf5c262b1b67c665a596e44d893483d87905b66e614f87f0287042522"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_95504686_seed15/metrics.json": {
+      "bytes": 2880,
+      "sha256": "93f14e6b1615192b9d3a0fd0db2eff479eb319039ec2ab07e48064ee4ef1f52a"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/sgd_95504686_seed8/metrics.json": {
+      "bytes": 2884,
+      "sha256": "88675af40cdef44be73fe4d017d7bfb2854776dd23a12eb720f3ed7da85f353e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_19050025_seed10/metrics.json": {
+      "bytes": 2880,
+      "sha256": "a3e73a41c5536dfeed13acdb19acaeab9fce647b845c1339e4ccda7f52388710"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_19050025_seed14/metrics.json": {
+      "bytes": 2880,
+      "sha256": "fc46e9e9fd50ad2d1b3a147fe80d3c96ad6fbc35a7bd837492016648cc40566b"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_31974012_seed12/metrics.json": {
+      "bytes": 2878,
+      "sha256": "f5484b0b5e2ff543a9831b125d17c322510676c42fc9fd1b20e876b89e7cad1e"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_31974012_seed15/metrics.json": {
+      "bytes": 2881,
+      "sha256": "60fa08318046c7a850ce12b4dba6a9cf0a848044dfb615655afa0a9f3ffb2a63"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_31974012_seed8/metrics.json": {
+      "bytes": 2880,
+      "sha256": "b8b6024ec9eee33a8c84b3bc7714315724af1d159ffbb183e95e063ad1811e29"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_40438245_seed13/metrics.json": {
+      "bytes": 2882,
+      "sha256": "3fd634039372f50d8d68c2f672f8cab5330e40656c52fe4f33fdfc05db0a5265"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_40438245_seed16/metrics.json": {
+      "bytes": 2882,
+      "sha256": "72b03cd760dfad7a4c8560e33dc2ccc0cc72131b1e23c8c1199ce4730ef94606"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_40438245_seed7/metrics.json": {
+      "bytes": 2874,
+      "sha256": "187b870602eab1beafca0132dfe81bf99ddae8067f7f37bd881b2e1a1c41e669"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_91121902_seed11/metrics.json": {
+      "bytes": 2862,
+      "sha256": "1b4d9a842aa3edbf33b94b7774c8dc428915afa68f78da4eec401ac54cb695ea"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final/spring_91121902_seed9/metrics.json": {
+      "bytes": 2881,
+      "sha256": "ac14eee7c48a085c6f0e13954c37c9c7e42be464ca3f9c5cce7872620249263d"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_final_results.json": {
+      "bytes": 19400,
+      "sha256": "5b55e9aa2ee57bc341e5ce959dbe5fd4de4a952e982147aeed570ffa4a5be4ed"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_selected.json": {
+      "bytes": 1900,
+      "sha256": "3af37e213d14d333c78e214e84c5f983c327977a71cd12b7eb69afe020bbf974"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/stage3_tune_results.json": {
+      "bytes": 386748,
+      "sha256": "a55be31fa4291e11490d4de1dc342e3e053e49114efc22f8cb320d82ad897e37"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/train_vs_exact.png": {
+      "bytes": 660217,
+      "sha256": "57df23fb628fce855c9769289a4677bcdf2576f75cbe1ff98962c87c2376f8b8"
+    },
+    "Final_proj/benchmarks/ising/optimizer_comparison/tune_and_compare.py": {
+      "bytes": 5410,
+      "sha256": "5ee28767d71def5cc73e72b8a54c2ebd266f408f80ce4bf0fa9188a2b412d0ea"
+    },
     "Final_proj/benchmarks/ising_tests.xml": {
       "bytes": 2288,
       "sha256": "e39399fe008a2d55cb803d5a71938a4b73702816a593a9771aacfd990b1848a8"
@@ -2123,8 +3187,8 @@
       "sha256": "6383473db4fb4166fc9900c5a814a9327e1e8fc2478a08606e17333b0b6fe560"
     },
     "Final_proj/shared/ising_backend.py": {
-      "bytes": 17719,
-      "sha256": "26f9e3c46d8195c9b39f0619f397d8d2d6c452028f183bfb9b8135822868ed5c"
+      "bytes": 19940,
+      "sha256": "85c3588619007971ef45de3a1e43ff26727c25fdf3d5b896bd1fd4e071000fe1"
     },
     "Final_proj/shared/ising_backend_provenance.json": {
       "bytes": 743,
@@ -2171,12 +3235,12 @@
       "sha256": "e410e85d712dda729bf011b5ad88124c747fd184f8f9c15c02a8a4d9970d84ac"
     },
     "Final_proj/shared/tests/test_ising_entrypoints.py": {
-      "bytes": 1697,
-      "sha256": "9bd6f6d3defd4896dcc329b57cd47882fa5b383130eb52dc85a2f1f1a7c4283f"
+      "bytes": 1749,
+      "sha256": "ba51265752c701b726bfe414c0598185d0d093364a31c2bd378fad131ac508dc"
     },
     "Final_proj/shared/tests/test_ising_optimizer.py": {
-      "bytes": 4096,
-      "sha256": "b50745e720152cc1ac88e3f12638f581119ee053dd11b7aca24bcfdf93bb1263"
+      "bytes": 5843,
+      "sha256": "a7178dc4ccaca1cf149da6ef053d844d2c747add73414d397436e479ba2f038d"
     },
     "Final_proj/shared/tests/test_ising_physics.py": {
       "bytes": 7293,
@@ -2239,8 +3303,8 @@
       "sha256": "2c77e165f113bb38467702fec5eef58703f31b4c02990f0bb6737c9045c9480b"
     },
     "Final_proj/tools/validate_reorganization.py": {
-      "bytes": 14489,
-      "sha256": "f9a35e250eb3c1bfa47f21d5b66bf9a4f0bece097084474ffa8d029aaf557053"
+      "bytes": 14585,
+      "sha256": "7e1974c91915cbf71fd0d03899400104fc14b87ecbba4cecaab037016a3a447c"
     },
     "Final_proj/tools/validation/independent_reorganization_review.json": {
       "bytes": 950,
@@ -2267,8 +3331,8 @@
       "sha256": "c451f7271dad6c19cf13fff0d6648a5917ac06764662f102d4303c3791db3f69"
     },
     "Final_proj/validation/reorganization_validation.json": {
-      "bytes": 1904,
-      "sha256": "89535bbca425a324e4ca83473c9b9ab1893ea79a8ff00faadf8ed7aa0814912d"
+      "bytes": 934,
+      "sha256": "a03d5383dc879b1bbd0db77ea8c7f7da5260cff49996cfde3e9b0c9e70451735"
     },
     "README.md": {
       "bytes": 1186,

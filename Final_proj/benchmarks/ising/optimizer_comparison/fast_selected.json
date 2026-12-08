@@ -1,0 +1,99 @@
+{
+  "spring": {
+    "params": {
+      "damping": 0.0109935,
+      "lr": 0.328194,
+      "max_norm": 0.03,
+      "mu": 0.9
+    },
+    "worst_tuning_error": -2.6645352591003757e-15,
+    "mean_tuning_error": -3.848773152033876e-15,
+    "tuning_seeds": [
+      101,
+      102,
+      103
+    ],
+    "trials": 8,
+    "budget_seconds": 3.0
+  },
+  "sgd": {
+    "params": {
+      "lr": 0.10045,
+      "max_norm": 1.0
+    },
+    "worst_tuning_error": 4.498911221606505e-05,
+    "mean_tuning_error": 2.8290872292835445e-05,
+    "tuning_seeds": [
+      101,
+      102,
+      103
+    ],
+    "trials": 8,
+    "budget_seconds": 3.0
+  },
+  "momentum": {
+    "params": {
+      "lr": 0.05251,
+      "max_norm": 1000.0,
+      "momentum": 0.9
+    },
+    "worst_tuning_error": 1.2383368245494353e-05,
+    "mean_tuning_error": 4.72066504434802e-06,
+    "tuning_seeds": [
+      101,
+      102,
+      103
+    ],
+    "trials": 8,
+    "budget_seconds": 3.0
+  },
+  "adam": {
+    "params": {
+      "beta2": 0.9,
+      "lr": 0.002325,
+      "max_norm": 0.1
+    },
+    "worst_tuning_error": 8.918737320584569e-05,
+    "mean_tuning_error": 5.296703294573509e-05,
+    "tuning_seeds": [
+      101,
+      102,
+      103
+    ],
+    "trials": 8,
+    "budget_seconds": 3.0
+  },
+  "rmsprop": {
+    "params": {
+      "decay": 0.9,
+      "lr": 0.000547,
+      "max_norm": 1.0
+    },
+    "worst_tuning_error": 8.812356838472368e-05,
+    "mean_tuning_error": 6.249520409025895e-05,
+    "tuning_seeds": [
+      101,
+      102,
+      103
+    ],
+    "trials": 8,
+    "budget_seconds": 3.0
+  },
+  "sa": {
+    "params": {
+      "final_proposal_scale": 0.001396,
+      "final_temperature": 1.06e-06,
+      "proposal_scale": 0.08945,
+      "temperature": 0.003322
+    },
+    "worst_tuning_error": 1.5492736493705195e-05,
+    "mean_tuning_error": 1.1599587139402937e-05,
+    "tuning_seeds": [
+      101,
+      102,
+      103
+    ],
+    "trials": 8,
+    "budget_seconds": 3.0
+  }
+}
