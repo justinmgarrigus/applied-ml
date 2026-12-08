@@ -12,6 +12,7 @@ presentation and the report can reuse them. All numbers come from exact evaluati
 | `ne8_floor/` | Ne = 8 (floor a = 1/3), 102k updates each: 4 MinSR runs and 2 SPRING runs from the same initial weights; curves, metrics, final parameters |
 | `ne8_floor/analysis/model_selection.csv` | Choosing a checkpoint by its sampled training energy vs its exact energy (Q&A backup) |
 | `slides/` | `make_figures.py` and the figures used on the slides |
+| `report_figures/` | `make_report_figures.py` and the MinSR figures made for the report (`figures/`) |
 
 ## Ising (slide 1)
 
@@ -58,8 +59,14 @@ Per run: `curve.csv` and `metrics.json` (exact energy and fidelity every 250 upd
 1,000 updates for the four MinSR runs (used for the 10x-lr backup figure).
 
 The scripts (`harness.py`, `study.py` for MinSR, `spring_study.py` for SPRING, `partial_eval.py`, `smoke.py`) are the ones that produced these runs and
-expect a local copy of the SPRING code at `17622b5` in `source/`. To rerun on other GPUs, use the self-contained
-package in `../ne8_floor_compute/` (branch `minsr/ne8-floor-compute`, PR #7), which adds more seeds.
+expect a local copy of the SPRING code at `17622b5` in `source/`, which can be made from this repository:
+
+```bash
+cd ne8_floor && mkdir -p source && git archive 17622b5 Final_proj | tar -x -C source && git rev-parse 17622b5 > source/COMMIT
+```
+
+The intermediate checkpoints (one every 250 updates, about 225 MB per run) are not in the repository;
+only the final parameters are.
 
 ## Sampled vs exact energy (model selection)
 
@@ -81,3 +88,19 @@ estimates is biased low; chosen models must be re-evaluated with fresh samples (
 ```bash
 cd slides && python make_figures.py   # needs numpy and matplotlib; writes figures/*.png
 ```
+
+## Report figures
+
+```bash
+cd report_figures && python make_report_figures.py figures   # needs numpy and matplotlib; writes figures/*.pdf
+```
+
+| Figure | What it shows | Data |
+|---|---|---|
+| `fqhe_memory.pdf` | SPRING vs MinSR (same settings, and MinSR at 10x lr) from identical weights, Ne = 8; mean of seeds 71 and 137 | `ne8_floor/runs/*/curve.csv` |
+| `ising_median.pdf` | median exact Ising error of each optimizer over the 10 test seeds | `ising_summary.csv` |
+| `optimizers.pdf` | how the optimizers choose a step, on two-parameter toy problems (not data) | none |
+| `data_drift.pdf` | how far the sampling distribution moves during SPRING training, and the distance to the exact ground state | `data_drift.json` |
+
+`data_drift.json` was computed by `compute_data_drift.py` from the intermediate SPRING checkpoints, which are
+not in the repository (see above); rerunning it needs those checkpoints.
