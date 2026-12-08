@@ -10,10 +10,10 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import sweep
 
-ROOT = Path('/raid/jmg22237/applied-ml-runs/report-data/extra-optimizers')
-PY = '/raid/jmg22237/applied-ml-runs/venv-gpu/bin/python'
-REF = str(HERE.parents[1].parents[0] / 'Final_proj')  # unused
-REFERENCE = '/raid/jmg22237/applied-ml-arch/Final_proj/benchmarks/fqhe/references/ne8'
+import paths
+ROOT = paths.EXTRA
+PY = paths.PYTHON
+REFERENCE = str(paths.FQHE_REFERENCE)
 GPUS, PER_GPU = (4, 5, 6, 7), 5
 # Reduced for the deadline: 4 settings each, bracketing the frozen SGD (lr 0.03, cap 0.1) and Adam (lr 1e-3, cap 0.03).
 GRIDS = {'momentum': [dict(learning_rate=lr, max_norm=c) for lr in (0.01, 0.03) for c in (0.03, 0.1)],

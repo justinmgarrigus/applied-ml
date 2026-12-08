@@ -23,8 +23,9 @@ from fqh_spring import model
 from fqh_spring.cartesian import make_amplitude
 from fqh_spring.references import load_reference
 
-ROOT = Path('/raid/jmg22237/applied-ml-runs/report-data/extra-optimizers/sa')
-REF = Path('/raid/jmg22237/applied-ml-arch/Final_proj/benchmarks/fqhe/references/ne8')
+import paths  # noqa: E402
+ROOT = paths.EXTRA / 'sa'
+REF = paths.FQHE_REFERENCE
 TUNE_SEEDS, TEST_SEEDS = (7, 11), (17, 29, 43, 59, 83)
 
 

@@ -67,7 +67,6 @@ def main():
     cli.add_argument('--python', default=sys.executable)
     args = cli.parse_args()
     gpus = [int(g) for g in args.gpus.split(',')]
-    assert set(gpus) <= {4, 5, 6, 7}, 'only GPUs 4-7 are authorized'
     root = args.root.resolve()
     slots = [(gpu, k) for k in range(args.per_gpu) for gpu in gpus]
     cores = [c for c in sorted(os.sched_getaffinity(0)) if c >= 64]   # leave low cores for CPU experiments

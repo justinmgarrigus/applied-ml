@@ -18,7 +18,9 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path[:0] = ['/raid/jmg22237/applied-ml-arch/Final_proj/shared']
+sys.path[:0] = [str(Path(__file__).resolve().parents[1])]
+import paths  # noqa: E402
+sys.path[:0] = [str(paths.SHARED)]
 import jax
 jax.config.update('jax_enable_x64', True)
 import jax.numpy as jnp
@@ -27,7 +29,7 @@ from fqh_spring import model
 from fqh_spring.evaluate import _read_parameter_payload, read_parameters
 from fqh_spring.references import load_reference
 
-REF = Path('/raid/jmg22237/applied-ml-arch/Final_proj/benchmarks/fqhe/references/ne8')
+REF = paths.FQHE_REFERENCE
 BATCHES = (8, 16, 32, 64, 128, 256, 512, 1024, 2048)
 K = 24
 FLOOR = 1 / 3

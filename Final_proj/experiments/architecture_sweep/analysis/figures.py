@@ -1,21 +1,24 @@
 """Report figures. Rerun at any time: each figure uses whatever data exists and skips itself otherwise.
 
-Output: /raid/jmg22237/applied-ml-runs/report-data/figures/*.png and *.pdf, plus numbers.json
+Output: $APPLIED_ML_RUNS/report-data/figures/*.png and *.pdf, plus numbers.json
 (every plotted number, so the text can quote them exactly).
 """
 import csv
 import json
 import statistics as st
-import subprocess
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
 
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-RUNS = Path('/raid/jmg22237/applied-ml-runs')
-DATA = RUNS / 'report-data'
+RUNS = paths.RUNS
+DATA = paths.REPORT
 OUT = DATA / 'figures'
 OUT.mkdir(exist_ok=True)
 METHODS = ['vmc_sgd', 'adam', 'minsr', 'spring']
@@ -110,9 +113,7 @@ def ising_main():
     out = {m: [r['error'] for r in rows if r['method'] == ISING_KEY[m]] for m in METHODS}
     if all(len(v) == 10 for v in out.values()):
         return out, rows, 'E2 baseline (N=6, 12 hidden, B=128, 1,000 updates, 10 test seeds)'
-    ref = json.loads(subprocess.check_output(
-        ['git', '-C', '/raid/jmg22237/applied-ml', 'show',
-         'origin/Yiming-dev:Final_proj/benchmarks/ising/optimizer_comparison/stage3_final_results.json']))
+    ref = json.loads((paths.ISING_COMPARISON / 'stage3_final_results.json').read_text())
     mine = json.loads((RUNS / 'ising-minsr/work/minsr_results.json').read_text())
     out = {m: [r['final_error'] for r in ref if r['method'] == ISING_KEY[m]] for m in ('vmc_sgd', 'adam', 'spring')}
     out['minsr'] = [r['final_error'] for r in mine['final']]

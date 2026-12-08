@@ -1,9 +1,11 @@
 """Rescore E6 (exponential-map) runs with the corrected evaluator, from the kept 5k checkpoints."""
 import csv, sys
 from pathlib import Path
-sys.path[:0] = ['/raid/jmg22237/applied-ml-arch/Final_proj/shared', '/raid/jmg22237/applied-ml-arch/Final_proj/experiments/architecture_sweep']
+sys.path[:0] = [str(Path(__file__).resolve().parents[1])]
+import paths  # noqa: E402
+sys.path[:0] = [str(paths.SHARED), str(paths.EXPERIMENT)]
 from job import evaluate_checkpoints
-REF = '/raid/jmg22237/applied-ml-arch/Final_proj/benchmarks/fqhe/references/ne8'
+REF = str(paths.FQHE_REFERENCE)
 run = Path(sys.argv[1])
 steps = sorted(int(p.stem.split('_')[1]) for p in (run / 'train/checkpoints').glob('step_*.npz'))
 rows = evaluate_checkpoints(run / 'train', steps, REF)

@@ -1,18 +1,21 @@
 """Export the two-panel main result (Ising | quantum Hall at batch 512) as CSV. Rerunnable.
 
-Output: /raid/jmg22237/applied-ml-runs/report-data/main_results.csv
+Output: $APPLIED_ML_RUNS/report-data/main_results.csv
 One row per (subplot, optimizer): mean final energy error (bar), std across seeds (error bar), n, and
 context columns. Energies are exact. Lower is better; 0 is the exact ground state.
 """
 import csv
 import json
-import subprocess
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
 
 import numpy as np
 
-RUNS = Path('/raid/jmg22237/applied-ml-runs')
-DATA = RUNS / 'report-data'
+RUNS = paths.RUNS
+DATA = paths.REPORT
 OPTIMIZERS = [('SGD', 'vmc_sgd', 'sgd'), ('SGD + momentum', 'momentum', 'momentum'), ('Adam', 'adam', 'adam'),
               ('RMSProp', 'rmsprop', 'rmsprop'), ('MinSR', 'minsr', 'damped-minsr'), ('SPRING', 'spring', 'spring'),
               ('Simulated annealing', 'sa', 'sa')]
@@ -41,9 +44,7 @@ def ising_rows():
         tests += [json.loads(p.read_text()) for p in (RUNS / 'ising-e2' / sub / 'test').glob('*.json')]
     for label, _, key in OPTIMIZERS:
         if key == 'sa':
-            ref = json.loads(subprocess.check_output(
-                ['git', '-C', '/raid/jmg22237/applied-ml', 'show',
-                 'origin/Yiming-dev:Final_proj/benchmarks/ising/optimizer_comparison/stage3_final_results.json']))
+            ref = json.loads((paths.ISING_COMPARISON / 'stage3_final_results.json').read_text())
             values = [r['best_error'] for r in ref if r['method'] == 'sa']
             note = ("Yiming's stage-3 protocol: 10,000 exact-energy proposals, best visited state, 10 seeds; "
                     "not the E2 protocol used for the other rows")

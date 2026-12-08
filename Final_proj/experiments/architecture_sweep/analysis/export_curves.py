@@ -1,6 +1,6 @@
 """Export per-step energy-error curves for the two-panel figure (Ising | quantum Hall at batch 512).
 
-Outputs (in /raid/jmg22237/applied-ml-runs/report-data/):
+Outputs (in $APPLIED_ML_RUNS/report-data/):
   curves_long.csv     one row per (subplot, optimizer, seed, step): exact energy error
   curves_summary.csv  one row per (subplot, optimizer, step): n, median, q25, q75, mean
   curves_preview.png  quick-look plot (median lines, interquartile bands)
@@ -8,12 +8,16 @@ Rerunnable; runs still in progress are included up to the step they have reached
 Ising simulated annealing is re-run here (Yiming's selected schedule and seeds) because the committed
 results contain only endpoints; its x-axis counts proposals (10,000), not updates.
 """
-import contextlib, csv, io, json, subprocess, sys
+import contextlib, csv, io, json, sys
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
 import numpy as np
 
-RUNS = Path('/raid/jmg22237/applied-ml-runs')
-DATA = RUNS / 'report-data'
+RUNS = paths.RUNS
+DATA = paths.REPORT
 FLOOR = 1e-15
 OPTIMIZERS = [('SGD', 'vmc_sgd', 'sgd'), ('SGD + momentum', 'momentum', 'momentum'), ('Adam', 'adam', 'adam'),
               ('RMSProp', 'rmsprop', 'rmsprop'), ('MinSR', 'minsr', 'damped-minsr'), ('SPRING', 'spring', 'spring'),
@@ -23,11 +27,9 @@ ISING_E0 = -7.727406610312549
 
 def ising_sa_histories():
     """Re-run Yiming's selected Ising SA on seeds 7-16 (10,000 exact-energy proposals) and keep best-so-far."""
-    sys.path.insert(0, str(RUNS / 'ising-minsr/src/Final_proj/shared'))
+    sys.path.insert(0, str(paths.SHARED))
     import ising_annealing as sa
-    params = json.loads(subprocess.check_output(
-        ['git', '-C', '/raid/jmg22237/applied-ml', 'show',
-         'origin/Yiming-dev:Final_proj/benchmarks/ising/optimizer_comparison/stage3_selected.json']))['sa']['params']
+    params = json.loads((paths.ISING_COMPARISON / 'stage3_selected.json').read_text())['sa']['params']
     out = {}
     for seed in range(7, 17):
         work = RUNS / 'ising-e2/sa_history' / f'seed{seed}'

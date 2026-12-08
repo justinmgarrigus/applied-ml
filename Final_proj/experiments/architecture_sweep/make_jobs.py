@@ -3,7 +3,7 @@ import json, sys
 from pathlib import Path
 import sweep
 
-RUNS = Path('/raid/jmg22237/applied-ml-runs')
+from paths import RUNS
 ROOT = RUNS / 'report-data'
 FROZEN = RUNS / 'long-sweep' / 'frozen'
 METHODS = ['vmc_sgd', 'adam', 'minsr', 'spring']

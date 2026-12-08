@@ -9,7 +9,9 @@ import contextlib, io, json, sys
 from pathlib import Path
 import numpy as np
 
-sys.path.insert(0, '/raid/jmg22237/applied-ml-runs/ising-minsr/src/Final_proj/shared')
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
+sys.path.insert(0, str(paths.SHARED))
 sys.path.insert(0, str(Path(__file__).parent))
 import jax
 jax.config.update('jax_enable_x64', True)

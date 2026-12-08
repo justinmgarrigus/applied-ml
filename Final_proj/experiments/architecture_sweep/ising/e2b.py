@@ -12,8 +12,10 @@ from itertools import product
 from pathlib import Path
 import numpy as np
 
-sys.path.insert(0, '/raid/jmg22237/applied-ml-runs/ising-minsr/src/Final_proj/shared')
-HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
+sys.path.insert(0, str(paths.SHARED))
+HERE = paths.ISING          # outputs live in the run-data directory
 RESULTS = HERE / 'results_small_batch'
 TRIALS, STEPS = 16, 1000
 TUNE_SEEDS, TEST_SEEDS = (101, 102, 103), tuple(range(7, 17))

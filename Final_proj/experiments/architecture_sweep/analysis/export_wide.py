@@ -12,9 +12,13 @@ their last measured point using the relative shape of a finished analogue's medi
 """
 import csv
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
 import numpy as np
 
-DATA = Path('/raid/jmg22237/applied-ml-runs/report-data')
+DATA = paths.REPORT
 ORDER = ['SGD', 'SGD + momentum', 'Adam', 'RMSProp', 'MinSR', 'SPRING', 'Simulated annealing']
 ANALOGUE = {'SGD + momentum': 'SGD', 'RMSProp': 'Adam'}
 FLOOR = 1e-15

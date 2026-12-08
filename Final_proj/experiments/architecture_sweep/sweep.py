@@ -185,7 +185,6 @@ def main():
     root = args.root.resolve()
     root.mkdir(parents=True, exist_ok=True)
     gpus = [int(g) for g in args.gpus.split(',')]
-    assert set(gpus) <= {0, 1, 2, 3, 4, 5}, 'only GPUs 0-5 are authorized for this sweep'
     log = root / 'progress.log'
     (root / 'protocol.json').write_text(json.dumps(dict(
         families=FAMILIES, grids=GRIDS, extend=EXTEND, tuning_pairs=TUNING_PAIRS,

@@ -1,6 +1,6 @@
 """Architecture-search result: best (selected) configuration per architecture x optimizer, quantum Hall.
 
-Output: /raid/jmg22237/applied-ml-runs/report-data/architecture_search.csv
+Output: $APPLIED_ML_RUNS/report-data/architecture_search.csv
 For each (architecture, optimizer): the model size and hyperparameters selected by successive halving
 at 100k updates on the tuning seeds, then the exact final energy error of that configuration on the
 test seeds (batch 32, 100k updates): mean, std, median, best seed, worst seed, and mean fidelity.
@@ -8,11 +8,15 @@ test seeds (batch 32, 100k updates): mean, std, median, best seed, worst seed, a
 import csv
 import json
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
 
 import numpy as np
 
-RUNS = Path('/raid/jmg22237/applied-ml-runs')
-DATA = RUNS / 'report-data'
+RUNS = paths.RUNS
+DATA = paths.REPORT
 ARCHS = [('MLP', 'mlp'), ('Attention (transformer)', 'transformer'), ('GNN', 'gnn')]
 OPTS = [('SGD', 'vmc_sgd'), ('Adam', 'adam'), ('MinSR', 'minsr'), ('SPRING', 'spring')]
 PARAMS = {('mlp', 'S'): 6402, ('mlp', 'M'): 14466, ('mlp', 'L'): 23042,

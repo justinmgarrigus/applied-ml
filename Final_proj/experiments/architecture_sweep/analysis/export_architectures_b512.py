@@ -1,7 +1,7 @@
 """Architecture x optimizer at batch 512 (quantum Hall), compared at the furthest step all four optimizers
 reached within each architecture, next to the batch-32 result of the same configurations at that step.
 
-Output: /raid/jmg22237/applied-ml-runs/report-data/architecture_search_batch512.csv
+Output: $APPLIED_ML_RUNS/report-data/architecture_search_batch512.csv
 Each optimizer uses the configuration selected for it at batch 32 (architecture search); only the
 batch changes. MLP: 100k updates. GNN and attention: large-batch runs are slow and were stopped early,
 so they are compared at 10k (GNN) and 4k (attention) updates.
@@ -9,11 +9,15 @@ so they are compared at 10k (GNN) and 4k (attention) updates.
 import csv
 import json
 from pathlib import Path
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+import paths  # noqa: E402
 
 import numpy as np
 
-RUNS = Path('/raid/jmg22237/applied-ml-runs')
-DATA = RUNS / 'report-data'
+RUNS = paths.RUNS
+DATA = paths.REPORT
 ARCHS = [('MLP', 'mlp', 100000), ('Attention (transformer)', 'transformer', 4000), ('GNN', 'gnn', 10000)]
 OPTS = [('SGD', 'vmc_sgd'), ('SGD + momentum', 'momentum'), ('Adam', 'adam'), ('RMSProp', 'rmsprop'),
         ('MinSR', 'minsr'), ('SPRING', 'spring'), ('Simulated annealing', 'sa')]

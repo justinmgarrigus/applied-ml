@@ -1,5 +1,5 @@
 {
- "run": "/raid/jmg22237/applied-ml-runs/long-sweep/produce/mlp/spring/M_da0.001_le0.01_ma0.03/i17-s171",
+ "run": "$APPLIED_ML_RUNS/long-sweep/produce/mlp/spring/M_da0.001_le0.01_ma0.03/i17-s171",
  "step": 20000,
  "parameters": 14466,
  "damping": 0.001,

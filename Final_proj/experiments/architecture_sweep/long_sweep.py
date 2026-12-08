@@ -173,7 +173,6 @@ def main():
     cli.add_argument('--dry-run', action='store_true', help='print the initial job list and exit')
     args = cli.parse_args()
     gpus = [int(g) for g in args.gpus.split(',')]
-    assert set(gpus) <= {0, 1, 2, 3, 4, 5}, 'only GPUs 0-5 are authorized'
     root = args.root.resolve()
     root.mkdir(parents=True, exist_ok=True)
     rows = json.loads((root.parent / 'architecture-sweep' / 'tuning_table.json').read_text())

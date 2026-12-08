@@ -44,21 +44,34 @@ RMSProp, opt-in floor sampling) with tests in `Final_proj/shared/tests/test_arch
 
 ## Running and reproducing
 
-The scripts were run on the course A100 machine and contain absolute paths to its data directory
-(`/raid/jmg22237/applied-ml-runs/...`) and to a Python 3.12 environment with
-`Final_proj/shared/requirements-cpu.txt` plus `jax[cuda12]==0.9.1`. To rerun elsewhere, change the
-`RUNS` / `ROOT` constants at the top of each script. Raw run directories (checkpoints, per-run
-curves, logs; several GB) are not committed; this folder keeps the curated outputs needed to
-regenerate every figure and table.
+No script contains a machine-specific path. Repository locations come from `paths.py`, relative to
+the checkout. Run data (checkpoints, per-run curves, logs, exports; several GB, not committed) goes
+in one directory set by environment variables:
 
-Example (from this folder, with the environment active):
+| Variable | Meaning | Default |
+|---|---|---|
+| `APPLIED_ML_RUNS` | run-data directory | `applied-ml-runs/` next to the repository checkout |
+| `APPLIED_ML_PYTHON` | interpreter for launched jobs | the interpreter running the script |
+
+Environment: Python 3.12 with `Final_proj/shared/requirements-cpu.txt` plus `jax[cuda12]==0.9.1` for
+GPUs. The Ising scripts use the repository's `shared/ising_backend.py` and the stage-3 Ising results
+in `benchmarks/ising/optimizer_comparison/`.
+
+Example (from this folder):
 
 ```bash
-python sweep.py --root RUNS/architecture-sweep --gpus 0,1,2,3 --per-gpu 8          # stage 1
-python long_sweep.py --root RUNS/long-sweep --gpus 0,1,2,3 --per-gpu 8             # stage 2 + production
-python make_jobs.py && python queue_runner.py --root RUNS/report-data --gpus 4,5,6,7
-python analysis/figures.py && python analysis/export_main_csv.py                   # figures, CSVs
+export APPLIED_ML_RUNS=/path/to/applied-ml-runs
+python sweep.py --root "$APPLIED_ML_RUNS/architecture-sweep" --gpus 0,1,2,3 --per-gpu 8   # stage 1
+python long_sweep.py --root "$APPLIED_ML_RUNS/long-sweep" --gpus 0,1,2,3 --per-gpu 8      # stage 2 + production
+python make_jobs.py && python queue_runner.py --root "$APPLIED_ML_RUNS/report-data" --gpus 4,5,6,7
+python analysis/export_curves.py && python analysis/export_wide.py                       # per-step curves
+python analysis/export_main_csv.py && python analysis/figures.py                         # main CSV, figures
 ```
+
+Choose GPUs with `--gpus` (comma-separated indices) and jobs per GPU with `--per-gpu`.
+
+The curated `results/` folder was regenerated from the run data with these scripts; rerunning the
+analysis scripts on the same run data reproduces its CSVs and `numbers.json` byte for byte.
 
 ## Known limitations
 
