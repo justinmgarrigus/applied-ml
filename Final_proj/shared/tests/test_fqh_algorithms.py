@@ -82,7 +82,7 @@ def test_vmc_uses_full_physical_gradient_and_common_applied_radius():
 
 
 def test_unimplemented_optimizers_cannot_be_selected():
-    for method in ('adam','kfac','unknown'):
+    for method in ('kfac','unknown'):
         with pytest.raises(ValueError,match='Unknown method'):make_optimizer(method)
 
 @pytest.mark.parametrize('algorithm,method',[('SPRING','spring'),('VMC','vmc_sgd'),('MinSR','minsr')])

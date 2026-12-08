@@ -1,4 +1,12 @@
-"""Anchored complex amplitudes and projective fitting with Born samples."""
+"""Anchored complex amplitudes and projective fitting.
+
+sampling_floor=0 samples the Born distribution |u|^2 (the course default).
+sampling_floor=a>0 samples q(n) proportional to |u(n)|^2 + a and reweights
+each row by p/q with self-normalized weights, as in commit 17622b5 (the
+presentation's "floor sampling").  The objective is unchanged.
+"""
+import math
+
 import jax
 import jax.numpy as jnp
 from jax.flatten_util import ravel_pytree
@@ -16,15 +24,26 @@ def make_amplitude(anchor):
     return amplitude
 
 
-def make_proposal(amplitude):
-    """Return a log coefficient whose squared modulus defines the Born target."""
+def _check_floor(floor):
+    if isinstance(floor, bool) or not math.isfinite(floor) or floor < 0.0:
+        raise ValueError("The Cartesian sampling floor must be finite and nonnegative")
+
+
+def make_proposal(amplitude, floor=0.0):
+    """Return a log coefficient whose squared modulus defines the sampling target."""
+    _check_floor(floor)
+    if floor == 0.0:
+        def log_proposal(params, occupation):
+            return jnp.log(jnp.abs(amplitude(params, occupation)))
+        return log_proposal
+
     def log_proposal(params, occupation):
-        return jnp.log(jnp.abs(amplitude(params, occupation)))
+        return 0.5 * jnp.log(jnp.abs(amplitude(params, occupation))**2 + floor)
 
     return log_proposal
 
 
-def make_fit(anchor, *, metric_rows=True):
+def make_fit(anchor, floor=0.0, *, metric_rows=True):
     """Build the projected amplitude fit for ordinary Born samples.
 
     The input `acted` is the physical Hamiltonian action on the raw amplitude.
@@ -32,14 +51,24 @@ def make_fit(anchor, *, metric_rows=True):
     and Monte Carlo diagnostics. VMC-SGD sets metric_rows=False
     to compute its force without preparing a metric solve.
     """
+    _check_floor(floor)
+
     def fit(params, occupations, amplitudes, acted):
         density = jnp.abs(amplitudes)**2
-        valid = density > 0.0
-        count = jnp.sum(valid)
-        # Born samples give equal estimator weight to nonzero amplitudes.
-        # A node has zero probability and contributes zero if present in a batch.
-        inverse_density = jnp.where(valid, 1.0 / jnp.where(valid, density, 1.0), 0.0)
-        weights = inverse_density / count
+        if floor == 0.0:
+            valid = density > 0.0
+            count = jnp.sum(valid)
+            # Born samples give equal estimator weight to nonzero amplitudes.
+            # A node has zero probability and contributes zero if present in a batch.
+            inverse_density = jnp.where(valid, 1.0 / jnp.where(valid, density, 1.0), 0.0)
+            weights = inverse_density / count
+            sample_diagnostic = dict(valid_born_rows=count)
+        else:
+            inverse_target = 1.0 / (density + floor)
+            norm_contributions = inverse_target * density
+            norm = jnp.sum(norm_contributions)
+            weights = inverse_target / norm
+            sample_diagnostic = dict(importance_ess=norm**2 / jnp.sum(norm_contributions**2))
         root_weights = jnp.sqrt(weights)
 
         anchor_amplitudes = jnp.exp(model.batch_log_psi(anchor, occupations))
@@ -69,7 +98,7 @@ def make_fit(anchor, *, metric_rows=True):
             energy_estimate=energy.real,
             energy_imaginary_estimate=energy.imag,
             local_energy_variance=jnp.vdot(residual, residual).real,
-            valid_born_rows=count,
+            **sample_diagnostic,
         )
         return unravel(force), optimizer_rows, diagnostics
 

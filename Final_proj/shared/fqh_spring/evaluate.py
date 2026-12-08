@@ -199,7 +199,8 @@ def evaluate(checkpoint, reference, output, *, batch=256, save_psi=False, angula
     info = model.architecture(params)
     data = load_reference(reference)
     metadata = data["metadata"]
-    if params["W"].shape[0] != int(metadata["flux"]) + 1:
+    orbitals = info.get("orbitals") or params["W"].shape[0]
+    if orbitals != int(metadata["flux"]) + 1:
         raise ValueError("Neural input size disagrees with reference orbitals")
     config_file = _find_run_config(checkpoint, run_dir)
     run_metadata, config = {}, {}

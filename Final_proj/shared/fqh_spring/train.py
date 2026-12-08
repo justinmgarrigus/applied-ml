@@ -24,7 +24,7 @@ import time
 
 DEFAULTS = dict(method='spring', ne=8, flux=None, v3=0., two_lz=0, width=64, layers=6,
                 variant='mlp', readout='final', amplitude_map='exponential',
-                source=None, seed=71, init_seed=1729,
+                sampling_floor=0., source=None, seed=71, init_seed=1729,
                 steps=200000, batch=32, sweeps=2, learning_rate=.01,
                 damping=.01, mu=.9, max_norm=.03, refresh_every=25,
                 burn_sweeps=500, pair_chunk=2, checkpoint_every=1000,
@@ -71,16 +71,27 @@ def load_config(path, overrides=None):
             raise ValueError(f'{name} must be positive and finite')
     if not math.isfinite(config['v3']) or not 0 <= config['mu'] < 1:
         raise ValueError('Require finite v3 and 0 <= mu < 1')
-    if config['method'] not in ('spring', 'vmc_sgd', 'minsr'):
-        raise ValueError('Implemented methods are spring, vmc_sgd, minsr')
-    mode = config['amplitude_map']
+    if config['method'] not in ('spring', 'vmc_sgd', 'minsr', 'adam'):
+        raise ValueError('Implemented methods are spring, vmc_sgd, minsr, adam')
+    mode, floor = config['amplitude_map'], config['sampling_floor']
     if mode not in ('exponential', 'cartesian'):
         raise ValueError('amplitude_map must be exponential or cartesian')
-    if config['variant'] not in ('mlp', 'dense', 'attention') or config['backend'] not in ('auto', 'cpu', 'gpu'):
+    if isinstance(floor, bool) or not isinstance(floor, (int, float)) or not math.isfinite(floor) or floor < 0:
+        raise ValueError('sampling_floor must be a finite nonnegative number')
+    if floor > 0 and mode != 'cartesian':
+        raise ValueError('sampling_floor > 0 requires amplitude_map="cartesian"')
+    if floor:
+        config['sampling_floor'] = float(floor)
+    else:
+        # Born runs record exactly the configuration they had before this option existed.
+        del config['sampling_floor']
+    if config['variant'] in ('transformer', 'gnn') and config['readout'] != 'final':
+        raise ValueError('transformer and gnn models require readout="final"')
+    if config['variant'] not in ('mlp', 'dense', 'attention', 'transformer', 'gnn') or config['backend'] not in ('auto', 'cpu', 'gpu'):
         raise ValueError('Unknown architecture or JAX backend')
     if config['readout'] not in ('final', 'legacy_additive'):
         raise ValueError('Unknown readout architecture')
-    if config['readout'] == 'final' and config['variant'] != 'mlp':
+    if config['readout'] == 'final' and config['variant'] in ('dense', 'attention'):
         raise ValueError('Final readout requires variant="mlp"; dense/attention corrections are legacy models')
     if config['cpus'] is not None and (not isinstance(config['cpus'], int) or config['cpus'] < 1):
         raise ValueError('cpus must be a positive integer')
@@ -166,6 +177,10 @@ def _resume_invariant(invariant, recorded):
 
 def run(config, *, resume=False):
     config = {'amplitude_map': 'exponential', **config}
+    if not config.get('sampling_floor'):
+        config.pop('sampling_floor', None)
+    floor = config.get('sampling_floor', 0.)
+    first_order = config['method'] in ('vmc_sgd', 'adam')
     _set_runtime(config)
     import jax
     jax.config.update('jax_enable_x64', True)
@@ -192,7 +207,7 @@ def run(config, *, resume=False):
     source_hash = digest(config['source']) if config['source'] is not None else None
     invariant = {name: value for name, value in config.items() if name not in OPERATIONAL and name != 'source'}
     invariant['source_sha256'] = source_hash
-    runtime_names = ('__init__', 'physics', 'base_model', 'legacy_model', 'structured_model', 'model',
+    runtime_names = ('__init__', 'physics', 'base_model', 'legacy_model', 'structured_model', 'arch_models', 'model',
                      'sampler', 'local_energy', 'optimizer', 'checkpoint', 'train')
     if cartesian:
         runtime_names += ('cartesian',)
@@ -236,15 +251,15 @@ def run(config, *, resume=False):
         from .local_energy import make_hamiltonian_action
 
         amplitude = make_amplitude(initial)
-        log_target = make_proposal(amplitude)
+        log_target = make_proposal(amplitude, floor)
         local = make_hamiltonian_action(operator, amplitude, pair_chunk_size=config['pair_chunk'])
-        fit = make_fit(initial, metric_rows=config['method'] != 'vmc_sgd')
+        fit = make_fit(initial, floor, metric_rows=not first_order)
     else:
         log_target = model.log_psi
         local = make_local_energy(operator, log_target, pair_chunk_size=config['pair_chunk'])
     sampler = make_sampler(log_target, operator.ne, operator.flux)
     prefix = 'dense_' if config['variant'] == 'dense' else 'attn_'
-    correction_keys = tuple(name for name in initial if name.startswith(prefix)) if config['variant'] != 'mlp' else ()
+    correction_keys = tuple(name for name in initial if name.startswith(prefix)) if config['variant'] in ('dense', 'attention') else ()
     readout_keys = tuple(name for name in correction_keys if name.startswith(prefix + 'head_'))
     hidden_keys = tuple(name for name in correction_keys if name not in readout_keys)
     radius, eta = config['max_norm'], config['learning_rate']
@@ -260,15 +275,21 @@ def run(config, *, resume=False):
             residual = energies - jnp.mean(energies)
             scores = model.score_tree(params, walkers)
             force = jax.tree.map(lambda score: jnp.mean(residual.reshape((-1,) + (1,) * (score.ndim - 1)) * score.conj(), axis=0).real, scores)
-            if config['method'] != 'vmc_sgd':
+            if not first_order:
                 rows = score_data(params, scores)
             estimates = dict(energy_estimate=jnp.mean(energies).real,
                              energy_imaginary_estimate=jnp.mean(energies).imag,
                              local_energy_variance=jnp.mean(jnp.abs(residual)**2))
-        if config['method'] == 'vmc_sgd':
+        if first_order:
             physical_gradient = jax.tree.map(lambda value: 2.*value, force)
-            direction = ravel_pytree(physical_gradient)[0]
-            updates, state = optimizer.update(physical_gradient, state, params)
+            if config['method'] == 'adam':
+                raw, state = optimizer.update(physical_gradient, state, params)
+                direction = ravel_pytree(raw)[0]
+                adam_scale = jnp.minimum(eta, radius / (jnp.linalg.norm(direction) + 1e-8))
+                updates = jax.tree.map(lambda value: -adam_scale * value, raw)
+            else:
+                direction = ravel_pytree(physical_gradient)[0]
+                updates, state = optimizer.update(physical_gradient, state, params)
         else:
             updates, state = optimizer.update(force, state, params, data=rows)
             direction = state[0].prev_delta
@@ -312,9 +333,9 @@ def run(config, *, resume=False):
                     norm_cap='max_norm is radius sqrt(C), not C',
                     many_body_matrix_constructed=False, no_ed_data_in_training=True,
                     method=config['method'],
-                    optimizer='optax.sgd + update-radius clipping' if config['method']=='vmc_sgd' else robust_sr.__module__,
-                    optimizer_source_sha256=digest(Path(__import__('inspect').getfile(optax.sgd if config['method']=='vmc_sgd' else robust_sr))),
-                    method_convention='VMC-SGD uses full physical gradient=2force; SPRING/MinSR use half-gradient force; MinSR has no carried direction',
+                    optimizer=(f"optax.{'adam' if config['method']=='adam' else 'sgd'} + update-radius clipping" if first_order else robust_sr.__module__),
+                    optimizer_source_sha256=digest(Path(__import__('inspect').getfile(optax.sgd if first_order else robust_sr))),
+                    method_convention='VMC-SGD and Adam use full physical gradient=2force; SPRING/MinSR use half-gradient force; MinSR has no carried direction',
                     minsr_regularization='positive damping; no eigenvalue cutoff or Moore-Penrose pseudoinverse',
                     versions={name: importlib.metadata.version(name) for name in ('jax', 'jaxlib', 'numpy', 'scipy', 'optax')},
                     device=str(jax.devices()[0]), devices=[str(device) for device in jax.devices()],
@@ -322,9 +343,12 @@ def run(config, *, resume=False):
     if cartesian:
         metadata.update(
             frozen_anchor_sha256=invariant['frozen_anchor_sha256'],
-            sampling='Direct Born |u|^2 using the anchored Cartesian amplitude',
-            force_convention='Born projected amplitude Jacobian adjoint times residual, half the physical energy gradient',
+            sampling=('Direct Born |u|^2 using the anchored Cartesian amplitude' if not floor else
+                      'Metropolis target |u|^2 + sampling_floor, with self-normalized inverse target weights'),
+            force_convention='Projected amplitude Jacobian adjoint times weighted residual, half the physical energy gradient',
         )
+    if floor:
+        metadata['sampling_floor'] = floor
     if invariant['implementation_sha256'] != source_hashes:
         metadata['runtime_implementation_sha256'] = source_hashes
     atomic_json(output / 'run_config.json', metadata)
