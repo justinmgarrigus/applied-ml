@@ -10,7 +10,7 @@ final-report optimizer study. The headline findings are summarized in
 On the 6-spin Ising chain SPRING reaches machine precision while first-order methods stall at
 1e-4 to 1e-3 J. On the 8-electron quantum Hall problem with 32 samples per update, Adam and RMSProp
 beat SPRING by 2-3x; with 512 samples per update SPRING is best again (0.0017 V1, 6x below Adam,
-winning every paired seed). Exact measurements show why: the curvature-aware SPRING/MinSR step needs
+lower on every test seed). Exact measurements show why: the curvature-aware SPRING/MinSR step needs
 far more samples per parameter to estimate than the gradient, and SPRING's memory recovers part of
 that accuracy across batches. Tuning on short (5k-update) runs selected the wrong settings; final
 settings were selected at the 100k evaluation horizon.
@@ -74,6 +74,9 @@ The curated `results/` folder was regenerated from the run data with these scrip
 analysis scripts on the same run data reproduces its CSVs and `numbers.json` byte for byte.
 
 ## Known limitations
+
+- Seed-paired comparisons share seed numbers; initial weights match only between optimizers that
+  selected the same model size (on the MLP: SGD, SPRING, momentum, RMSProp at M; Adam L; MinSR S).
 
 - One quantum Hall system size (8 electrons).
 - SGD+momentum and RMSProp were tuned more lightly (4 settings, selected at 20k updates); their

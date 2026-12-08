@@ -1,7 +1,8 @@
 """Quick FQHE study for SGD+momentum and RMSProp (MLP, size M, batch 32, Cartesian + floor sampling).
 
-Tuning: 8 settings x tuning pairs (7,71), (11,111), to 30k updates; select by median exact energy at 30k.
-Production: the selected setting on test pairs (17,171) ... (83,831) to 100k (same seeds as the main study).
+Tuning: 4 settings x tuning pairs (7,71), (11,111), to TUNE_STEPS = 20k updates; select by median exact
+energy at 20k. Test: the selected setting on test pairs (17,171) ... (83,831) to TEST_STEPS = 30k
+(extra_phase2.py then continues these and five more seeds to 100k).
 Both optimizers use the shared step cap: theta -= min(lr, cap/|d|) d, as for Adam.
 """
 import json, os, subprocess, sys, threading, statistics
@@ -28,8 +29,8 @@ def spec(method, values, pair, horizon, segment, phase):
 
 
 def done_steps(run_dir):
-    s = Path(run_dir) / 'train/training_summary.json'
-    return json.loads(s.read_text())['completed_steps'] if s.exists() else 0
+    from job import checkpoint_step
+    return checkpoint_step(Path(run_dir) / 'train')
 
 
 def run_all(jobs):

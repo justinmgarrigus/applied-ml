@@ -9,6 +9,7 @@ Appends rows to RUN/curve.csv and writes RUN/segments/<target>.json.
 """
 import csv
 import json
+import shutil
 import sys
 import time
 import traceback
@@ -26,20 +27,24 @@ def main(spec_path):
     run_dir, start, target = Path(spec['run_dir']), spec['start'], spec['target']
     train_dir = run_dir / 'train'
     from fqh_spring.train import load_config, run
-    from job import evaluate_checkpoints
+    from job import checkpoint_step, evaluate_checkpoints
 
     config_path = run_dir / f'config_{target}.json'
     config_path.write_text(json.dumps(dict(spec['config'], steps=target, checkpoint_every=spec['eval_every'],
                                            log_every=spec['eval_every'], keep_checkpoints=100000), indent=1))
     config = load_config(config_path)
     config['output'] = str(train_dir)
-    if start:
-        summary = json.loads((train_dir / 'training_summary.json').read_text())
-        if summary.get('completed_steps') != start:
-            raise RuntimeError(f'expected a checkpoint at {start}, found {summary.get("completed_steps")}')
+    # Resume from the checkpoint actually on disk. After a hard crash mid-segment it lies between
+    # `start` (the last completed segment) and `target`; the crashed segment's checkpoints were not
+    # pruned yet, so they are scored below together with the new ones.
+    resume_from = checkpoint_step(train_dir)
+    if resume_from < start:
+        raise RuntimeError(f'expected a checkpoint at or after {start}, found {resume_from}')
+    if resume_from == 0 and train_dir.exists():
+        shutil.rmtree(train_dir)        # crashed before any update: initialization is deterministic, start over
     status, error, begin = 'completed', None, time.perf_counter()
     try:
-        run(config, resume=bool(start))
+        run(config, resume=bool(resume_from))
     except (FloatingPointError, RuntimeError, ArithmeticError) as exc:
         status, error = 'diverged', f'{type(exc).__name__}: {exc}'
         traceback.print_exc()

@@ -39,6 +39,9 @@ def main(run_dir, step, out):
     run_dir = Path(run_dir)
     config = json.loads((run_dir / 'train/run_config.json').read_text())['configuration']
     lam = float(config['damping'])
+    if config.get('amplitude_map') != 'cartesian' or abs(float(config.get('sampling_floor', 0.0)) - FLOOR) > 1e-12:
+        raise ValueError('This analysis assumes the Cartesian amplitude with floor sampling a=1/3; '
+                         f"run uses amplitude_map={config.get('amplitude_map')}, sampling_floor={config.get('sampling_floor', 0.0)}")
     anchor = {k: jnp.asarray(v) for k, v in read_parameters(run_dir / 'train/initial_parameters.npz').items()}
     params, _ = _read_parameter_payload(run_dir / 'train/checkpoints' / f'step_{step:012d}.npz')
     params = {k: jnp.asarray(v) for k, v in params.items()}

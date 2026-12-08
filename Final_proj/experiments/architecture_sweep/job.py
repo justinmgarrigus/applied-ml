@@ -16,6 +16,20 @@ SHARED = Path(__file__).resolve().parents[2] / 'shared'
 sys.path[:0] = [str(SHARED), str(SHARED / 'vendor/jaqmc_spring/src')]
 
 
+def checkpoint_step(train_dir):
+    """Update count of the run's resumable checkpoint (0 if there is none).
+
+    Read from the checkpoint itself, not training_summary.json: the summary is only written when
+    run() returns, so after a hard crash (SIGKILL, out of memory) it is missing or stale.
+    """
+    import numpy as np
+    path = Path(train_dir) / 'checkpoint_latest.npz'
+    if not path.exists():
+        return 0
+    with np.load(path, allow_pickle=False) as archive:
+        return int(json.loads(str(archive['metadata']))['step'])
+
+
 def evaluate_checkpoints(run_dir, steps, reference_dir):
     import jax
     jax.config.update('jax_enable_x64', True)

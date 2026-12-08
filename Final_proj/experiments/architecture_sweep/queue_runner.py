@@ -18,6 +18,8 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from job import checkpoint_step  # noqa: E402
 REFERENCE = HERE.parents[1] / 'benchmarks/fqhe/references/ne8'
 
 
@@ -38,8 +40,7 @@ def state(job):
         for marker in segments.glob('*.json'):
             if json.loads(marker.read_text()).get('status') in ('diverged', 'failed'):
                 return 'dead', None
-    summary = run_dir / 'train' / 'training_summary.json'
-    done = json.loads(summary.read_text()).get('completed_steps', 0) if summary.exists() else 0
+    done = checkpoint_step(run_dir / 'train')       # robust to a crash that left no training summary
     if done >= job['horizon']:
         return 'done', None
     reference = job.get('reference', str(REFERENCE))

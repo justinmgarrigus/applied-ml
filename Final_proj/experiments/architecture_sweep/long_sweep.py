@@ -129,10 +129,14 @@ class Cell:
         if self.production is None:
             size, values, energy = self.frozen()
             (self.root / 'frozen').mkdir(exist_ok=True)
-            (self.root / 'frozen' / f'{self.family}_{self.method}.json').write_text(
-                json.dumps(dict(size=size, values=values, median_energy_100k=energy), indent=1))
-            self.production = [Run(self.root, 'produce', self.family, self.method, size, values, pair)
-                               for pair in sweep.PRODUCTION_PAIRS]
+            viable = energy != float('inf')
+            (self.root / 'frozen' / f'{self.family}_{self.method}.json').write_text(json.dumps(
+                dict(size=size, values=values, median_energy_100k=energy if viable else None,
+                     status='frozen' if viable else 'no viable candidate: every candidate failed or diverged'),
+                indent=1))
+            # Production only for a viable selection; a cell whose candidates all failed is reported, not run.
+            self.production = ([Run(self.root, 'produce', self.family, self.method, size, values, pair)
+                                for pair in sweep.PRODUCTION_PAIRS] if viable else [])
         return [r for r in self.production if r.done_steps() is not None and r.done_steps() < HORIZON
                 and r.dir not in running]
 

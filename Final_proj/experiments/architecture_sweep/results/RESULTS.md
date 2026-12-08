@@ -82,7 +82,8 @@ Cosine with the exact step after 60 batches:
 | 512 | 0.069 | 0.298 | 0.490 |
 
 Memory improves the step 4-13x at the same batch size, consistent with SPRING beating MinSR on
-every paired seed in production.
+every production seed (same seed numbers; the two selected different MLP sizes, so their initial
+weights differ).
 
 ## 5. Tuning on a short horizon overfits the schedule
 
@@ -148,8 +149,8 @@ fixed this. This is the report's overfitting / model-selection story.
 
 ## 7b. Six optimizers on quantum Hall (adds SGD+momentum, RMSProp, simulated annealing)
 
-`fig_all_optimizers`. MLP, batch 32, Cartesian + floor sampling, same initial weights and test
-seeds as the main study; 100k updates (SA: 100k proposals). Final energy error, mean +/- std:
+`fig_all_optimizers`. MLP, batch 32, Cartesian + floor sampling, same test seed numbers as the main
+study (initial weights are identical only between optimizers that selected the same MLP size); 100k updates (SA: 100k proposals). Final energy error, mean +/- std:
 
 | Optimizer | Mean +/- std (V1) | Best seed | Seeds |
 |---|---|---|---|
@@ -194,6 +195,10 @@ adds almost nothing; the network evaluation dominates.
   and figures in this folder.
 
 ## 10. Caveats to state in the report
+
+- "Paired" comparisons use the same seed numbers. Initial weights depend on the model size, so they
+  are identical only between optimizers that selected the same size: on the MLP, SGD, SPRING,
+  SGD+momentum and RMSProp (size M); Adam selected L and MinSR S.
 
 - One evaluation bug was found and fixed: the exponential-map ablation was first scored with the
   Cartesian formula; those 12 runs were rescored from saved checkpoints (training was unaffected,

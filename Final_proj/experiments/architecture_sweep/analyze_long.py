@@ -1,6 +1,7 @@
 """Tables and figures for the 100k-update long sweep.
 
 Usage: python analyze_long.py LONG_ROOT [SHORT_ROOT]
+Seed pairs share seed numbers; initial weights match only when both optimizers selected the same size.
 Writes LONG_ROOT/analysis/{summary.csv, paired_wins.csv, rankings.json, REPORT.md,
 learning_curves.png/pdf, horizon_comparison.csv}. SHORT_ROOT (the 5k-tuned/20k sweep)
 is optional and adds the horizon comparison.
@@ -80,7 +81,8 @@ def main(root, short_root=None):
             seeds = sorted(set(final[a]) & set(final[b]))
             if seeds:
                 wins = sum(final[a][s] < final[b][s] for s in seeds)
-                paired.append(dict(family=family, a=a, b=b, seeds=len(seeds), a_wins=wins, b_wins=len(seeds) - wins,
+                losses = sum(final[b][s] < final[a][s] for s in seeds)       # exact ties count for neither
+                paired.append(dict(family=family, a=a, b=b, seeds=len(seeds), a_wins=wins, b_wins=losses,
                                    median_difference=statistics.median(final[a][s] - final[b][s] for s in seeds)))
         medians = {r['method']: r['energy_median'] for r in rows if r['family'] == family}
         if medians:

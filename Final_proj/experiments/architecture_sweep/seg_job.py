@@ -9,6 +9,7 @@ writes RUN/segments/<target>.json.
 """
 import csv
 import json
+import shutil
 import sys
 import time
 import traceback
@@ -21,26 +22,21 @@ sys.path[:0] = [str(SHARED), str(SHARED / 'vendor/jaqmc_spring/src'), str(HERE)]
 FIELDS = ['step', 'energy', 'fidelity', 'variance', 'effective_support', 'L0_probability']
 
 
-def completed_steps(train_dir):
-    summary = train_dir / 'training_summary.json'
-    return json.loads(summary.read_text()).get('completed_steps', 0) if summary.exists() else 0
-
-
 def main(spec_path):
     spec = json.loads(Path(spec_path).read_text())
     run_dir, target, every = Path(spec['run_dir']), spec['target'], spec['eval_every']
     train_dir = run_dir / 'train'
     from fqh_spring.train import load_config, run
-    from job import evaluate_checkpoints
+    from job import checkpoint_step, evaluate_checkpoints
 
-    start = completed_steps(train_dir) if (train_dir / 'checkpoint_latest.npz').exists() else 0
+    start = checkpoint_step(train_dir)
     config_path = run_dir / f'config_{target}.json'
     config_path.write_text(json.dumps(dict(spec['config'], steps=target, checkpoint_every=every,
                                            log_every=every, keep_checkpoints=100000), indent=1))
     config = load_config(config_path)
     config['output'] = str(train_dir)
     if start == 0 and train_dir.exists():
-        raise RuntimeError(f'{train_dir} exists without a resumable checkpoint')
+        shutil.rmtree(train_dir)        # crashed before any update: initialization is deterministic, start over
     status, error, begin = 'completed', None, time.perf_counter()
     try:
         run(config, resume=bool(start))
@@ -48,7 +44,7 @@ def main(spec_path):
         status, error = 'diverged', f'{type(exc).__name__}: {exc}'
         traceback.print_exc()
     wall = time.perf_counter() - begin
-    reached = completed_steps(train_dir)
+    reached = checkpoint_step(train_dir)
 
     curve = run_dir / 'curve.csv'
     have = set()
