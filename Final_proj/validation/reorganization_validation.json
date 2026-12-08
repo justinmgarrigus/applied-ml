@@ -1,9 +1,37 @@
 {
-  "SOURCE_CATALOG_sha256": "d853d8af821b322e9ff6659712642a8011c4e8a9d54e0c79da460869c1fe3409",
-  "curated_bytes": 32951248,
-  "curated_files": 595,
+  "SOURCE_CATALOG_sha256": "2406007fa715383e5aae37ed06176bd776d3d36d9c4d3a4d16436c2372b94bda",
+  "curated_bytes": 38263508,
+  "curated_files": 875,
   "errors": [],
   "excluded_paths": [
+    {
+      "path": "shared/__pycache__",
+      "reason": "cache/environment directory"
+    },
+    {
+      "path": "shared/fqh_spring/__pycache__",
+      "reason": "cache/environment directory"
+    },
+    {
+      "path": "shared/tests/__pycache__",
+      "reason": "cache/environment directory"
+    },
+    {
+      "path": "shared/vendor/jaqmc_spring/src/jaqmc/__pycache__",
+      "reason": "cache/environment directory"
+    },
+    {
+      "path": "shared/vendor/jaqmc_spring/src/jaqmc/optimizer/__pycache__",
+      "reason": "cache/environment directory"
+    },
+    {
+      "path": "shared/vendor/jaqmc_spring/src/jaqmc/optimizer/sr/__pycache__",
+      "reason": "cache/environment directory"
+    },
+    {
+      "path": "shared/vendor/jaqmc_spring/src/jaqmc/utils/__pycache__",
+      "reason": "cache/environment directory"
+    },
     {
       "path": "documents/paper/build",
       "reason": "cache/environment directory"
@@ -16,7 +44,7 @@
   "legacy_index": "MIGRATION.md",
   "links": {
     "Markdown_anchor_fragments_checked": false,
-    "checked_local_paths": 184,
+    "checked_local_paths": 247,
     "errors": [],
     "historical_scope": "Frozen snapshot/vendor/ED/report-source documents are preserved, not rewritten as current launch instructions",
     "historical_unresolved_links": [

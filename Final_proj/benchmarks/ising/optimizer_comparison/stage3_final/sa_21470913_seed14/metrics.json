@@ -1,0 +1,66 @@
+{
+  "configuration": {
+    "n": 6,
+    "hidden": 12,
+    "J": 1.0,
+    "h": 1.0,
+    "steps": 10000,
+    "temperature": 0.00103,
+    "final_temperature": 1.535e-05,
+    "proposal_scale": 0.04859,
+    "final_proposal_scale": 0.01068,
+    "seed": 14,
+    "search_seed": 15,
+    "output": "/private/tmp/claude-501/-Users-yimingxiong-Library-Application-Support-Claude-scratch-workspaces-85147977-ecb2-4fa9-97fb-4da6ebffea6a-732502bb-cc1a-47bf-b6a5-c51405266b83-scratch-2026-11-28-c13b9e/f2219678-4fac-464e-95d0-b63942aa6989/scratchpad/final3/final/sa_21470913_seed14"
+  },
+  "optimizer": "simulated_annealing",
+  "objective": "exact full-basis Rayleigh energy; no sampled loss",
+  "proposal": "symmetric Gaussian on W; per-weight std=proposal_scale/sqrt(W.size)",
+  "schedule": "geometric endpoints, first attempt uses initial temperature and scale",
+  "normalization_parameter": "c fixed at shared initialization",
+  "parameter_count": 73,
+  "searched_parameters": 72,
+  "exact_ground_energy": -7.727406610312549,
+  "initial": {
+    "energy": -5.995293716184748,
+    "energy_error": 1.732112894127801,
+    "variance": 5.142839743982907,
+    "fidelity": 0.4783753843028497
+  },
+  "final": {
+    "energy": -7.726701398129519,
+    "energy_error": 0.0007052121830302127,
+    "variance": 0.006449363797058799,
+    "fidelity": 0.9999150911120948
+  },
+  "best": {
+    "energy": -7.726843164626345,
+    "energy_error": 0.0005634456862040338,
+    "variance": 0.005302723306294966,
+    "fidelity": 0.999934094569625
+  },
+  "accepted_proposals": 3367,
+  "acceptance_rate": 0.3367,
+  "search_objective_evaluations": 10001,
+  "compilation_objective_evaluations": 1,
+  "endpoint_diagnostic_evaluations": 3,
+  "training_seconds": 1.1326522910385393,
+  "compilation_seconds": 0.1322098330128938,
+  "no_gradient_used": true,
+  "no_ed_labels_in_training": true,
+  "exact_resume_supported": false,
+  "versions": {
+    "jax": "0.9.1",
+    "jaxlib": "0.9.1",
+    "numpy": "2.5.4"
+  },
+  "code_sha256": {
+    "ising_annealing.py": "6383473db4fb4166fc9900c5a814a9327e1e8fc2478a08606e17333b0b6fe560",
+    "ising_backend.py": "85c3588619007971ef45de3a1e43ff26727c25fdf3d5b896bd1fd4e071000fe1"
+  },
+  "parameter_sha256": {
+    "initial_parameters.npz": "6077e600cd8c2b7808932cf468ddf1329cbb077868916047e2635749e89f4d71",
+    "trained_parameters.npz": "a976df04fd141b1afc373c2e36305da6f9674a0c305aa5c60a9b72d032db55cc",
+    "best_parameters.npz": "33bac30bb7a865f4bef180759316bbf69a6fdb61b254863e4ddada5092607295"
+  }
+}
