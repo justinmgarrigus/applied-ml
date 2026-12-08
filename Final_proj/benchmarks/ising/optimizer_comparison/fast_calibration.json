@@ -1,0 +1,38 @@
+{
+  "spring": {
+    "steps_per_wall_second": 909.4160301023438,
+    "chunk": 68,
+    "steps": 2720,
+    "budget_seconds": 3.0
+  },
+  "sgd": {
+    "steps_per_wall_second": 2994.4176068441875,
+    "chunk": 224,
+    "steps": 8960,
+    "budget_seconds": 3.0
+  },
+  "momentum": {
+    "steps_per_wall_second": 3025.115216596529,
+    "chunk": 226,
+    "steps": 9040,
+    "budget_seconds": 3.0
+  },
+  "adam": {
+    "steps_per_wall_second": 1936.535259516401,
+    "chunk": 145,
+    "steps": 5800,
+    "budget_seconds": 3.0
+  },
+  "rmsprop": {
+    "steps_per_wall_second": 3066.7601065841955,
+    "chunk": 230,
+    "steps": 9200,
+    "budget_seconds": 3.0
+  },
+  "sa": {
+    "steps_per_wall_second": 48093.77007041399,
+    "chunk": 3607,
+    "steps": 144280,
+    "budget_seconds": 3.0
+  }
+}
